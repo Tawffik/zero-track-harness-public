@@ -1,0 +1,45 @@
+$ /usr/bin/python3 scripts/zt_scope.py --repo . --all
+# exit 0 in 0.17s
+
+## stdout
+OK ably: 6 asset row(s), 8 in-scope host(s), 1 out; platform 'none', reference 'https://ably.com/disclosure', read 2026-12-09; wrote programmes/ably/scope.json
+OK aiven: 6 asset row(s), 13 in-scope host(s), 8 out; platform 'Bugcrowd', reference 'https://bugcrowd.com/engagements/aiven-mbb-og', read 2026-12-09; wrote programmes/aiven/scope.json
+OK ankr: 7 asset row(s), 2 in-scope host(s), 0 out; platform 'Immunefi', reference 'https://immunefi.com/bug-bounty/ankr/', read 2026-12-09; wrote programmes/ankr/scope.json
+OK aswatson: 4 asset row(s), 87 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/aswatson/watsons/detail', read 2026-12-09; wrote programmes/aswatson/scope.json; 1 token(s) dropped as not-a-TLD: *.marionnaud.paris
+OK automattic: 7 asset row(s), 27 in-scope host(s), 17 out; platform 'HackerOne', reference 'https://hackerone.com/automattic', read 2026-12-09; wrote programmes/automattic/scope.json; 4 token(s) dropped as not-a-TLD: clay.earth, com.clay.ios, com.tumblr, com.tumblr.tumblr
+OK bitwarden: 5 asset row(s), 22 in-scope host(s), 0 out; platform 'HackerOne', reference 'https://hackerone.com/bitwarden', read 2026-12-09; wrote programmes/bitwarden/scope.json; 3 token(s) dropped as not-a-TLD: com.8bit.bitwarden, com.bitwarden.authenticator, com.x8bit.bitwarden
+OK capital: 5 asset row(s), 14 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/capitalcom/capitalcom/detail', read 2026-12-09; wrote programmes/capital/scope.json
+OK cloudinary: 5 asset row(s), 5 in-scope host(s), 2 out; platform 'Bugcrowd', reference 'https://bugcrowd.com/engagements/cloudinary', read 2026-12-07; wrote programmes/cloudinary/scope.json; 5 row(s) not read as hosts: https://api.cloudinary.com, https://cloudinary.com/console, https://dimensions.cloudinary.com, https://mediaflows.cloudinary.com, https://res.cloudinary.com
+OK doctolib: 9 asset row(s), 14 in-scope host(s), 35 out; platform 'YesWeHack', reference 'https://yeswehack.com/programs/doctolib-public-bug-bounty-program', read 2026-12-09; wrote programmes/doctolib/scope.json; 4 row(s) not read as hosts: http://play.google.com/store/apps/details?id=fr.doctolib.www, https://apps.apple.com/fr/app/doctolib/id925339063, https://apps.apple.com/ie/app/doctolib-siilo/id1083002150, https://play.google.com/store/apps/details?id=com.siilo.android; 2 token(s) dropped as not-a-TLD: com.siilo.android, fr.doctolib.www
+REFUSED doit: two scope files with different content: SCOPE.md, scope.md
+OK gitlab: 0 asset row(s), 0 in-scope host(s), 0 out; platform 'HackerOne', reference 'https://hackerone.com/gitlab/', read 2026-12-01; wrote programmes/gitlab/scope.json
+OK google-vrp: 0 asset row(s), 11 in-scope host(s), 3 out; platform 'none', reference 'https://bughunters.google.com/about/rules/google-friends/google-and-alphabet-vulnerability-reward-program-vrp-rules', read 2026-12-09; wrote programmes/google-vrp/scope.json
+OK hookdeck: 7 asset row(s), 8 in-scope host(s), 0 out; platform 'none', reference 'security@hookdeck.com', read 2026-12-09; wrote programmes/hookdeck/scope.json
+OK hubstaff: 2 asset row(s), 6 in-scope host(s), 0 out; platform 'none', reference 'security@hubstaff.com', read 2026-12-09; wrote programmes/hubstaff/scope.json; 2 row(s) not read as hosts: https://hubstaff.com/.well-known/security.txt, https://hubstaff.com/bug-bounty
+OK iciparisxl: 3 asset row(s), 20 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/aswatson/iciparisxl/detail', read 2026-12-09; wrote programmes/iciparisxl/scope.json
+OK intigriti: 3 asset row(s), 3 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/intigriti/intigriti/detail', read 2026-12-09; wrote programmes/intigriti/scope.json; 2 token(s) dropped as not-a-TLD: app.pwn.intigriti.rocks, login.pwn.intigriti.rocks
+OK litellm: 3 asset row(s), 0 in-scope host(s), 0 out; platform 'HackerOne', reference 'security.litellm.ai/vdp', read 2026-12-09; wrote programmes/litellm/scope.json
+OK make-com: 0 asset row(s), 1 in-scope host(s), 0 out; platform 'none', reference 'https://www.make.com/en/security', read 2026-12-09; wrote programmes/make-com/scope.json
+OK marionnaud: 5 asset row(s), 57 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/aswatson/marionnaud/detail', read 2026-12-09; wrote programmes/marionnaud/scope.json; 1 token(s) dropped as not-a-TLD: *.marionnaud.paris
+OK mattermost: 2 asset row(s), 1 in-scope host(s), 1 out; platform 'Bugcrowd', reference 'https://bugcrowd.com/engagements/mattermost-mbb-public', read 2026-11-30; wrote programmes/mattermost/scope.json
+OK mcp-use: 0 asset row(s), 1 in-scope host(s), 0 out; platform 'none', reference 'https://github.com/mcp-use/mcp-use/security/policy', read 2026-12-09; wrote programmes/mcp-use/scope.json
+OK okx: 10 asset row(s), 16 in-scope host(s), 0 out; platform 'HackerOne', reference 'https://hackerone.com/okg/policy_scopes', read 2026-12-07; wrote programmes/okx/scope.json; 1 row(s) not read as hosts: https://github.com/okx/go-wallet-sdk; 1 token(s) dropped as not-a-TLD: csv.csv
+OK ovhcloud: 3 asset row(s), 7 in-scope host(s), 0 out; platform 'YesWeHack', reference 'https://yeswehack.com/programs/ovh', read 2026-12-09; wrote programmes/ovhcloud/scope.json
+OK perlego: 3 asset row(s), 3 in-scope host(s), 0 out; platform 'none', reference 'https://security.perlego.com/VRP.pdf', read 2026-12-09; wrote programmes/perlego/scope.json
+OK rowi: 4 asset row(s), 5 in-scope host(s), 0 out; platform 'Standoff 365', reference 'https://bugbounty.standoff365.com/en-US/programs/rowi/', read 2026-12-09; wrote programmes/rowi/scope.json; 2 row(s) not read as hosts: *-rowi.tbank.ru, rowi-*.tbank.ru; in scope by implication only: rowi.com (programmes/rowi/scope.md:22)
+OK shopify: 26 asset row(s), 26 in-scope host(s), 0 out; platform 'HackerOne', reference 'https://hackerone.com/shopify/', read 2026-12-01; wrote programmes/shopify/scope.json; 1 row(s) not read as hosts: shopify.plus; 2 token(s) dropped as not-a-TLD: shopify.photo, shopify.plus
+OK ssv: 3 asset row(s), 1 in-scope host(s), 1 out; platform 'Immunefi', reference 'https://immunefi.com/bug-bounty/ssvnetwork/', read 2026-12-09; wrote programmes/ssv/scope.json
+OK superdrug: 28 asset row(s), 30 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/aswatson/superdrug/detail', read 2026-12-06; wrote programmes/superdrug/scope.json; 1 token(s) dropped as not-a-TLD: published-scope-2026-12-06.tsv
+OK temu: 6 asset row(s), 5 in-scope host(s), 0 out; platform 'HackerOne', reference 'https://hackerone.com/temu', read 2026-12-09; wrote programmes/temu/scope.json; 1 row(s) not read as hosts: com.einnovation.temu; 1 token(s) dropped as not-a-TLD: com.einnovation.temu
+OK theperfumeshop: 3 asset row(s), 7 in-scope host(s), 0 out; platform 'Intigriti', reference 'https://app.intigriti.com/programs/aswatson/theperfumeshop/detail', read 2026-12-09; wrote programmes/theperfumeshop/scope.json
+OK tiktok: 34 asset row(s), 31 in-scope host(s), 12 out; platform 'HackerOne', reference 'https://hackerone.com/tiktok', read 2026-12-09; wrote programmes/tiktok/scope.json; 5 row(s) not read as hosts: com.ss.android.ugc.now, com.ss.android.ugc.trill, com.tiktokshop.seller, com.zhiliao.musically.livewallpaper, com.zhiliaoapp.musically; 7 token(s) dropped as not-a-TLD: com.ss.android.ttmd.video, com.ss.android.ugc.now, com.ss.android.ugc.trill, com.tiktokshop.seller ...
+OK vercel: 8 asset row(s), 9 in-scope host(s), 6 out; platform 'HackerOne', reference 'https://hackerone.com/vercel', read 2026-12-06; wrote programmes/vercel/scope.json; 4 row(s) not read as hosts: https://github.com/sveltejs/kit, https://github.com/vercel/chat, https://github.com/vercel/eve, https://github.com/vercel/ms; 2 token(s) dropped as not-a-TLD: *.vercel.build, dist-tags.latest
+OK vinted: 16 asset row(s), 14 in-scope host(s), 1 out; platform 'Bugcrowd', reference 'https://bugcrowd.com/engagements/vinted-uab-mbb', read 2026-12-06; wrote programmes/vinted/scope.json; 1 token(s) dropped as not-a-TLD: fr.vinted
+OK volkis: 3 asset row(s), 4 in-scope host(s), 1 out; platform 'none', reference 'https://www.volkis.com.au/vulnerability-disclosure/', read 2026-12-09; wrote programmes/volkis/scope.json
+OK wordpress-plugins: 0 asset row(s), 2 in-scope host(s), 0 out; platform 'none', reference 'https://www.wordfence.com/threat-intel/bug-bounty-program/', read 2026-12-09; wrote programmes/wordpress-plugins/scope.json
+
+35 programme(s): 34 written, 0 refused for a missing field, 1 with no scope file
+not covered by a scope object: doit
+
+## stderr
+

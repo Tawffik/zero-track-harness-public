@@ -1,0 +1,21 @@
+{
+  "path": "_shared/TIMELINE.md",
+  "title": "TIMELINE - the working relationship, one row per turning point",
+  "drive_file_id": "1fiW05uANoSnMx9HVBB3d8kUcldKgFw6R",
+  "drive_url": "https://docs.google.com/document/d/1fiW05uANoSnMx9HVBB3d8kUcldKgFw6R/edit?usp=drivesdk&ouid=117098196404376142922&rtpof=true&sd=true&authuser=kerollussoleman2%40gmail.com",
+  "drive_account": "kerollussoleman2@gmail.com",
+  "uploaded_at": "2026-12-12T12:02:31+02:00",
+  "bytes": 434427,
+  "lines": 1402,
+  "authority": "The repository file is the authority. The Drive copy is a byte-for-byte upload of it, made so he can open the timeline on Drive; it is regenerated from this path, never edited there and never read back as the source.",
+  "why": "He asked for every lane, agent, model and room to reach the timeline by one path. This file names that path once, so no second copy of the path can drift: scripts/timeline-path.py prints it and refuses a second file claiming it.",
+  "sha256": "db190dfaecbce4b1fb8d1c12a8e8fa4c2d39d94a240c568f27a31e040ce45957",
+  "refresh": {
+    "when": "whenever _shared/TIMELINE.md changes, in the same landing that changes it",
+    "owner": "the lifecycle lane",
+    "step": "python3 scripts/timeline-path.py --repo . --check  (it says STALE and prints the command)",
+    "command": "tools google-drive update --file-id 1fiW05uANoSnMx9HVBB3d8kUcldKgFw6R --file-path <repo>/_shared/TIMELINE.md --mime-type text/markdown",
+    "then": "python3 scripts/timeline-path.py --repo . --record  (stamps sha256, bytes, lines, uploaded_at)",
+    "why": "the copy cannot drift: the gate compares the file's sha256 against this record and fails until the upload and the stamp both happen"
+  }
+}

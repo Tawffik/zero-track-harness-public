@@ -1,0 +1,206 @@
+{
+ "failed": 0,
+ "proved": 23,
+ "repo": "/tmp/bt",
+ "schema": "zt-gate-seeds/1",
+ "seeds": [
+  {
+   "command": "python scripts/gen_start_here.py --repo . --check",
+   "control_exit": 0,
+   "gate": "start-here",
+   "kind": "mutated",
+   "mutated_exit": 2,
+   "proved": true,
+   "subject": "_shared/START-HERE.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/gen_resume.py --repo . --check",
+   "control_exit": 0,
+   "gate": "resume",
+   "kind": "mutated",
+   "mutated_exit": 1,
+   "proved": true,
+   "subject": "RESUME.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/gen_state_now.py --repo . --check",
+   "control_exit": 0,
+   "gate": "state-now-stamp",
+   "kind": "mutated",
+   "mutated_exit": 2,
+   "proved": true,
+   "subject": "STATE-NOW.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/state-now-check.py --root .",
+   "control_exit": 0,
+   "gate": "state-now-direct",
+   "kind": "mutated",
+   "mutated_exit": 1,
+   "proved": true,
+   "subject": "STATE-NOW.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/state-now-gate.py --repo .",
+   "control_exit": 0,
+   "gate": "state-now",
+   "kind": "mutated",
+   "mutated_exit": 1,
+   "proved": true,
+   "subject": "STATE-NOW.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/gen_state.py --repo . --check",
+   "control_exit": 0,
+   "gate": "state-facts",
+   "kind": "mutated",
+   "mutated_exit": 1,
+   "proved": true,
+   "subject": "_shared/STATE.md",
+   "why": "the gate refused the planted line"
+  },
+  {
+   "command": "python scripts/heard_stamp.py --repo . --check",
+   "control_exit": 0,
+   "gate": "heard-stamp",
+   "kind": "retired",
+   "proved": true,
+   "why": "retired in its own words and exits 0"
+  },
+  {
+   "command": "python scripts/skill-load.py --repo . --check",
+   "control_exit": 0,
+   "gate": "skill-receipt",
+   "kind": "bound",
+   "mutated_exit": 1,
+   "proved": true,
+   "subject": "_shared/SKILL-RECEIPT-DEBT.md",
+   "why": "the gate refused once the debt passed its bound"
+  },
+  {
+   "command": "python scripts/gen-state-selftest.py",
+   "control_exit": 0,
+   "gate": "state-facts-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/harness-run-selftest.py",
+   "control_exit": 0,
+   "gate": "harness-run-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/scope-authority-selftest.py",
+   "control_exit": 0,
+   "gate": "scope-authority-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/zt-evidence-seam-selftest.py",
+   "control_exit": 0,
+   "gate": "zt-evidence-seam-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/link-verdict-selftest.py",
+   "control_exit": 0,
+   "gate": "link-verdict-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/zt_scope_selftest.py",
+   "control_exit": 0,
+   "gate": "scope-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/scope-verdict-selftest.py",
+   "control_exit": 0,
+   "gate": "scope-verdict-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/scope-gate-selftest.py --repo .",
+   "control_exit": 0,
+   "gate": "scope-gate-selftest",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/lane-brief.py prove",
+   "control_exit": 0,
+   "gate": "lane-brief",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/attempt-verdict.py --repo . --prove",
+   "control_exit": 0,
+   "gate": "attempt-verdict",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/attempt-cite.py --repo . --prove-and-check",
+   "control_exit": 0,
+   "gate": "attempt-cite",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/findings-memory.py gate --repo .",
+   "control_exit": 0,
+   "gate": "findings-memory",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/recon/recon_gate.py --repo . --all-triage",
+   "control_exit": 0,
+   "gate": "recon-gate",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/check-r8-idle-programme.py --repo . --check",
+   "control_exit": 0,
+   "gate": "r8-idle-programme",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  },
+  {
+   "command": "python scripts/assign-loop.py --repo . --check",
+   "control_exit": 0,
+   "gate": "assign-loop",
+   "kind": "own-cases",
+   "proved": true,
+   "why": "the case table passes"
+  }
+ ]
+}

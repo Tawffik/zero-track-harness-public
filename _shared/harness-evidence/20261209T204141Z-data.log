@@ -1,0 +1,61 @@
+$ /usr/bin/python3 scripts/zt_gate.py --repo . --write
+# exit 3 in 0.98s
+
+## stdout
+zt-gate/1 sha256:62766630c4e24b4a  repo:/tmp/bt
+NO ALIASES       aiven: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       gitlab: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       mattermost: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+CLOSURES         mattermost: 2 closure row(s) read from submissions/OUTCOMES.md (O-16, O-17); a candidate that names none of them reads UNKNOWN-CLOSED
+NO ALIASES       mcp-use: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+CLOSURES         mcp-use: 1 closure row(s) read from submissions/OUTCOMES.md (O-22); a candidate that names none of them reads UNKNOWN-CLOSED
+NO ALIASES       okx: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       shopify: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       superdrug: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+CLOSURES         superdrug: 1 closure row(s) read from submissions/OUTCOMES.md (O-15); a candidate that names none of them reads UNKNOWN-CLOSED
+NO ALIASES       vinted: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+ledger: carried forward 1 block(s) this run does not generate: name_records
+NO ALIASES       wordpress-plugins: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+CLOSURES         wordpress-plugins: 1 closure row(s) read from submissions/OUTCOMES.md (O-14); a candidate that names none of them reads UNKNOWN-CLOSED
+  check ./programmes/ably/LEDGER.json: no host named, nothing to judge
+  check ./programmes/aiven/LEDGER.json: 2 host(s), all in scope
+  check ./programmes/ankr/LEDGER.json: no host named, nothing to judge
+  check ./programmes/aswatson/LEDGER.json: no host named, nothing to judge
+  check ./programmes/automattic/LEDGER.json: no host named, nothing to judge
+  check ./programmes/bitwarden/LEDGER.json: no host named, nothing to judge
+  check ./programmes/capital/LEDGER.json: no host named, nothing to judge
+  check ./programmes/cloudinary/LEDGER.json: no host named, nothing to judge
+  check ./programmes/doctolib/LEDGER.json: no host named, nothing to judge
+  check ./programmes/gitlab/LEDGER.json: no host named, nothing to judge
+  check ./programmes/google-vrp/LEDGER.json: no host named, nothing to judge
+  check ./programmes/hookdeck/LEDGER.json: no host named, nothing to judge
+  check ./programmes/hubstaff/LEDGER.json: no host named, nothing to judge
+  check ./programmes/iciparisxl/LEDGER.json: no host named, nothing to judge
+  check ./programmes/intigriti/LEDGER.json: no host named, nothing to judge
+  check ./programmes/litellm/LEDGER.json: no host named, nothing to judge
+  check ./programmes/make-com/LEDGER.json: no host named, nothing to judge
+  check ./programmes/marionnaud/LEDGER.json: no host named, nothing to judge
+  check ./programmes/mattermost/LEDGER.json: no host named, nothing to judge
+  check ./programmes/mcp-use/LEDGER.json: no host named, nothing to judge
+  check ./programmes/okx/LEDGER.json: 1 host(s), all in scope
+  check ./programmes/ovhcloud/LEDGER.json: no host named, nothing to judge
+  check ./programmes/perlego/LEDGER.json: no host named, nothing to judge
+  check ./programmes/rowi/LEDGER.json: 1 host(s), all in scope
+  check ./programmes/shopify/LEDGER.json: no host named, nothing to judge
+  check ./programmes/ssv/LEDGER.json: no host named, nothing to judge
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-05): backoffice.cmb8j9fjhz-emea3aswa1-p1-public.model-t.cc.commerce.ondemand.com - CNAME target of `ccs.superdrug.com`; resolver line at `05-lanes/wildcard-and-new-hosts.md:283`, recorded at `07-dossier/hosts.md:62`; never contacted
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-07): superdrugliveentra.ciamlogin.com - Microsoft Entra External ID tenant host read from the mobile bundle; `07-dossier/stack.md:27` and `05-lanes/mobile-app-analysis.md:51`; never contacted
+  check ./programmes/superdrug/LEDGER.json: 6 host(s), all in scope
+  check ./programmes/temu/LEDGER.json: no host named, nothing to judge
+  check ./programmes/theperfumeshop/LEDGER.json: 1 host(s), all in scope
+  check ./programmes/tiktok/LEDGER.json: no host named, nothing to judge
+  check ./programmes/vercel/LEDGER.json: no host named, nothing to judge
+  check ./programmes/vinted/LEDGER.json: no host named, nothing to judge
+  check ./programmes/volkis/LEDGER.json: no host named, nothing to judge
+  check ./programmes/wordpress-plugins/LEDGER.json: not judged (related, 2026-12-09): wordfence.com - programmes/wordpress-plugins/scope.md line 1: the programme page is https://www.wordfence.com/threat-intel/bug-bounty-program/ and the route is wordfence.com/threat-intel - the intake site, not a testing target. This programme's assets are plugin slugs, so no host in it is a work target.
+  check ./programmes/wordpress-plugins/LEDGER.json: no host named, nothing to judge
+
+## stderr
+::error::partial build: 34 of 35 programme(s) built - the figures below describe part of the estate, not the estate
+::error::not built: swisscom
+

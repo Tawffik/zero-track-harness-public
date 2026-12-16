@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "link": "dupe",
+  "command": [
+    "python3",
+    "scripts/dupe_gate.py",
+    "--check",
+    "--allow-own-record-gap"
+  ],
+  "status": "NOT-MEASURED",
+  "exit_code": 2,
+  "summary": "dupe-gate: 1 row(s) have no report to check - S-015 (declared absence) - so this check is not complete",
+  "stdout_sha256": "f959828c655d194928b319ac914ff646ac4a1487ec80500d6d07b0b28e548ed7",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recorded_at": "2026-12-11T08:21:07.886859+00:00"
+}

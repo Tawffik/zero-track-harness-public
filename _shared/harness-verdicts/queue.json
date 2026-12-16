@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "link": "queue",
+  "command": [
+    "python3",
+    "scripts/ahead.py",
+    "--fail-on-stale"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "summary": "  active targets: MU-1 (gated, measurement, lane unassigned)",
+  "stdout_sha256": "31fd625aa6fe6d02e87350e94d3ba3f3a8c4108e07fc56dd805302d49e2c60a9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recorded_at": "2026-12-10T03:43:04.941608+00:00"
+}

@@ -1,0 +1,8 @@
+$ /usr/bin/python3 scripts/knowledge-serve.py --repo .
+# exit 1 in 0.49s
+
+## stdout
+knowledge-serve/1  REFUSED  rows:243 anchors:351 resolving:303 entry points:5 pipelines:7 class files:15 attempts:92 landed:5 already:42 refused:42 debt:1 read:131 of 131
+
+## stderr
+

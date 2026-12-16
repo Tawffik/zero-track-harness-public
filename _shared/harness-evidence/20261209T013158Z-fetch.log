@@ -1,0 +1,10 @@
+$ /usr/bin/python3 scripts/zt_fetch.py --repo . --limit 0 --max-endpoint-hosts 25 --only cloudinary
+# exit 0 in 15.3s
+
+## stdout
+cloudinary           cloudinary.com               certspotter  ct=   56 new=  10 total=   71
+                     endpoints                    requests= 10 robots new=   9 total=   54  sitemap new=    0 total=     0
+source failures: cloudinary.com ct_crtsh: HTTPError
+
+## stderr
+

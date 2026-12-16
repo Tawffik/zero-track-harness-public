@@ -1,0 +1,295 @@
+{
+  "_print_exit_codes": "`--print` exits with the recorded run's verdict, because the `harness-run` gate in `gate-loop.py` reads it: 0 PASS, 1 a link failed and the chain stopped, 2 NOT-MEASURED, 3 BLOCKED. Until 2026-12-15 it returned 0 for PASS, NOT-MEASURED and BLOCKED alike, so a chain that measured nothing and a chain whose credential was missing both read green in the loop. The owner's decision on 2026-12-15 was to make the code say what the verdict says and accept the red until `dupe` can measure.",
+  "_exit_codes": "0 all runnable links passed; 1 a link failed and the chain stopped; 3 nothing ran - the links file is missing, a link's script is not there, or every link this run selected was held back. A link that exits 4 and prints ::blocked::credential absent is BLOCKED-CREDENTIAL; later links run, the chain summary is BLOCKED, and the runner exits 0 only if all other runnable links passed. A non-zero exit that no link declares is a FAIL whatever the number is, including 3: until 2026-12-15 every 3 was filed NOT-MEASURED with the reason 'the link exited 3 without saying why', which is how 'no programmes/ under .: this checkout is not the estate' and 'targets file parsed to zero rows' were recorded as a quiet measurement gap and a run of nothing but 3s exited 0.",
+  "_order": "fetch, data, cve, join, queue, structure, hunt, report, dupe, scope, knowledge. The six links in `_shared/BUILD.md` section 1 are fetch, data, cve, hunt, report and dupe; `join` and `queue` are the intake step `loop.yml` runs between the CVE link and the gates; `structure` is the check he asked for in voice note 08 on 7 December; `scope` is the validated-scope link, added with `scripts/zt_scope.py` on 2026-12-08, which writes `programmes/<slug>/scope.json` from the programme's own scope page; and `knowledge` is the reading link, added 2026-12-09 and appended last on purpose, so the ten link numbers a lane already knows do not move: it runs the return edge (`scripts/knowledge-return.py --write`) and the two knowledge gates, and writes what it read to `_shared/KNOWLEDGE-SERVE.md`.",
+  "_accepts": "A link may take a non-zero exit only by declaring both the code and a sentence the run must print. Two lists, because the state records two different claims. `accepts` means the code and the sentence are a result: `{\"exit\": 4, \"says\": \"::blocked::credential absent\"}` is BLOCKED-CREDENTIAL and `{\"exit\": n, \"says\": \"...\"}` with any other sentence is PASS. `unmeasured` means the code and the sentence say the link could not measure: the link is recorded NOT-MEASURED, which the state treats as never a pass. Both must match or the link fails, so exit 1 in the same link is still a failure, and the declared exit without that sentence is still a failure. Nothing here is a blanket allowance: a rule without a sentence is ignored, and a declaration is only as narrow as the words it names. The dupe link's exit 2 is in `unmeasured` and not in `accepts` because `dupe_gate.py` exits 2 for \"could not measure\" - one `_SUBMITTED.md` row whose report is a declared absence, so there is no report to check - and `scripts/link_verdict.py` writes that same run into `_shared/harness-verdicts/dupe.json` as NOT-MEASURED. Until 2026-12-15 the link was in `accepts`, so the state said PASS over an artifact that said NOT-MEASURED: two records of one link, disagreeing, committed in the same tree.",
+  "_what": "The harness chain as data: one row per link, the command that runs it, and the artifacts it must produce. `scripts/harness-run.py` reads this file; nothing else does. The commands are the estate's own, copied from the step that used to run them in `.github/workflows/loop.yml` and `.github/workflows/harness.yml` before the Actions runners went away on 2026-12-07 16:38Z. A link whose artifacts are listed passes only when the run created or changed one of them.",
+  "links": [
+    {
+      "argv": [
+        "python3",
+        "scripts/zt_fetch.py",
+        "--repo",
+        ".",
+        "--limit",
+        "0",
+        "--max-endpoint-hosts",
+        "25",
+        "--only",
+        "{scope}"
+      ],
+      "artifacts": [
+        "_shared/FETCH-LOG.md",
+        "_shared/FETCH-STATE.json",
+        "programmes/*/subdomains.txt",
+        "programmes/*/endpoints.txt",
+        "programmes/*/sitemap.txt"
+      ],
+      "needs": [
+        "_shared/FETCH-TARGETS.md",
+        "programmes/"
+      ],
+      "id": "fetch",
+      "proves": "new subdomains and endpoints landed in the estate's own files; the fetcher exits 2 when every source failed, which is red, and exit 0 with an untouched FETCH-LOG is reported EMPTY here for the same reason",
+      "third_party": true,
+      "timeout": 1800,
+      "title": "Fetch",
+      "why": "pulls new subdomains and endpoints from the sources the scope allows, so every later link reads something that was measured today rather than remembered"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/zt_gate.py",
+        "--repo",
+        ".",
+        "--write"
+      ],
+      "artifacts": [
+        "programmes/*/LEDGER.json",
+        "programmes/*/LANE-BRIEF.md",
+        "programmes/*/EXHAUSTION.md",
+        "programmes/*/FLOW-PAIRS.md"
+      ],
+      "needs": [
+        "programmes/"
+      ],
+      "id": "data",
+      "proves": "the derived files were regenerated by the compiler, not hand-edited",
+      "timeout": 900,
+      "title": "Data",
+      "why": "compiles the ledger, the lane brief and the flow pairs from what the fetch brought, so every other link reads one place"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/zt_cve.py",
+        "--repo",
+        ".",
+        "--run-id",
+        "{run_id}"
+      ],
+      "artifacts": [
+        "_shared/CVE-LEDGER.md"
+      ],
+      "accepts": [
+        {
+          "exit": 4,
+          "says": "::blocked::credential absent"
+        }
+      ],
+      "unmeasured": [
+        {
+          "exit": 3,
+          "says": "::notice::not measured, external"
+        }
+      ],
+      "needs": [],
+      "id": "cve",
+      "proves": "the ledger was rewritten from a live read; the feed exits 2 when the API answers nothing usable, because an empty ledger looks exactly like a quiet week",
+      "timeout": 300,
+      "title": "CVE",
+      "why": "keeps the CVE and KEV picture the classes depend on, from the public advisory database, with no key and no account"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/zt_triage.py",
+        "--repo",
+        ".",
+        "--run-id",
+        "{run_id}"
+      ],
+      "artifacts": [
+        "submissions/_QUEUE-TRIAGE.md"
+      ],
+      "needs": [
+        "programmes/"
+      ],
+      "id": "join",
+      "proves": "the join matched something: it exits 2 when it matches nothing out of a non-empty fetch, which is red, not quiet, and 0 new rows because every match was already queued is a steady state it reports as a pass with the funnel attached",
+      "timeout": 900,
+      "title": "Join",
+      "why": "turns what the fetch pulled into queue rows a lane can act on"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/link_verdict.py",
+        "--link",
+        "queue",
+        "--output",
+        "_shared/harness-verdicts/queue.json",
+        "--",
+        "python3",
+        "scripts/ahead.py",
+        "--fail-on-stale"
+      ],
+      "artifacts": [
+        "_shared/harness-verdicts/queue.json"
+      ],
+      "verdict_record": true,
+      "needs": [
+        "submissions/_SUBMITTED.md",
+        "submissions/_QUEUE.md"
+      ],
+      "id": "queue",
+      "proves": "the queue is not stale against the attempt headers and the filing record",
+      "timeout": 600,
+      "title": "Queue",
+      "why": "refuses a queue row that cannot pass its own claim, so a lane does not spend a request on something the estate already answered"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/target-structure.py",
+        "--repo",
+        ".",
+        "--all",
+        "--write"
+      ],
+      "artifacts": [
+        "_shared/TARGET-STRUCTURE.md"
+      ],
+      "needs": [
+        "programmes/"
+      ],
+      "id": "structure",
+      "proves": "every target in programmes/ has a row per part, and the parts it lacks are named with the patterns that were tried instead of being assumed present",
+      "timeout": 300,
+      "title": "Structure",
+      "why": "the target's own structure in the repo before anything is hunted on it: the scope, the endpoints, the JavaScript and its maps, the flows and the services he named on 7 December"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/link_verdict.py",
+        "--link",
+        "hunt",
+        "--output",
+        "_shared/harness-verdicts/hunt.json",
+        "--",
+        "python3",
+        "scripts/zt_gate.py",
+        "--repo",
+        "."
+      ],
+      "artifacts": [
+        "_shared/harness-verdicts/hunt.json"
+      ],
+      "verdict_record": true,
+      "needs": [
+        "programmes/"
+      ],
+      "id": "hunt",
+      "proves": "every attempt on the path to a report is bound to a primitive and a surface",
+      "timeout": 900,
+      "title": "Hunt",
+      "why": "the gate that decides whether a claim is admissible at all: an attempt needs a map row and a primitive, and its derived files have to be what the generator produces"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/link_verdict.py",
+        "--link",
+        "report",
+        "--output",
+        "_shared/harness-verdicts/report.json",
+        "--",
+        "python3",
+        "scripts/zt_evidence.py",
+        "--repo",
+        "."
+      ],
+      "artifacts": [
+        "_shared/harness-verdicts/report.json"
+      ],
+      "verdict_record": true,
+      "needs": [
+        "programmes/",
+        "submissions/_QUEUE.md",
+        "_shared/harness-verdicts/hunt.json"
+      ],
+      "id": "report",
+      "proves": "nothing is reported as proven on pasted output, and no candidate is written up without the hunt link's verdict on this tree being PASS (seam 7)",
+      "timeout": 900,
+      "title": "Report",
+      "why": "asks every candidate folder for a proof that replays without us: a control run, a test run one variable apart, and a connection to the declared asset"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/link_verdict.py",
+        "--link",
+        "dupe",
+        "--output",
+        "_shared/harness-verdicts/dupe.json",
+        "--",
+        "python3",
+        "scripts/dupe_gate.py",
+        "--check",
+        "--allow-own-record-gap"
+      ],
+      "unmeasured": [
+        {
+          "exit": 2,
+          "says": "have no report to check"
+        }
+      ],
+      "artifacts": [
+        "_shared/harness-verdicts/dupe.json"
+      ],
+      "verdict_record": true,
+      "needs": [
+        "programmes/",
+        "submissions/_SUBMITTED.md"
+      ],
+      "id": "dupe",
+      "proves": "no candidate is being written up on something a programme already answered",
+      "timeout": 600,
+      "title": "Duplicate guard",
+      "why": "stops re-work before it starts, against the record and the submissions history"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/zt_scope.py",
+        "--repo",
+        ".",
+        "--all"
+      ],
+      "artifacts": [
+        "programmes/*/scope.json"
+      ],
+      "needs": [
+        "programmes/"
+      ],
+      "id": "scope",
+      "proves": "every in-scope host was read from the programme's own scope page, with the page and its hash",
+      "timeout": 600,
+      "title": "Scope object",
+      "why": "a validated scope per programme, so a host in a ledger or a proof is a host the programme authorised"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/knowledge-serve.py",
+        "--repo",
+        ".",
+        "--prove"
+      ],
+      "artifacts": [
+        "_shared/KNOWLEDGE-SERVE.md"
+      ],
+      "needs": [
+        "_knowledge/",
+        "programmes/"
+      ],
+      "id": "knowledge",
+      "proves": "the chain read the library it is supposed to run on: the link's own fifteen planted cases held (a return edge that could not measure reads NOT MEASURED and not READ), the return edge landed the attempt verdicts it could, the lint resolved every anchor and the wiring found every entry point pointing at the index, and the counts were written to the artifact rather than asserted - a run that reads nothing writes nothing and is EMPTY here, which is red",
+      "third_party": false,
+      "timeout": 600,
+      "title": "Knowledge",
+      "why": "the library is only worth what the hunt reads out of it: this link runs the return edge, which writes an attempt's verdict into the class row it came from, and refuses a tree whose rows or whose pointers no longer hold"
+    }
+  ]
+}

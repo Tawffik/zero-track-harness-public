@@ -1,0 +1,10 @@
+{
+  "schema": "zt-instruments/1",
+  "what": "Where the instruments this estate's decisions depend on actually live. A pointer file, not a count: the values are repository names, which do not drift the way a number does, and every one of them is a place a reader can open.",
+  "instruments": {
+    "live-gate-repo": "Tawffik/live-gate",
+    "zero-track-harness-repo": "Tawffik/zero-track-harness",
+    "bugbountyci-repo": "Tawffik/BugBountyCI",
+    "bounty-targets-repo": "Tawffik/bounty-targets"
+  }
+}

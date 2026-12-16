@@ -1,0 +1,8 @@
+$ /usr/bin/python3 scripts/dupe_gate.py --check
+# exit 0 in 0.04s
+
+## stdout
+dupe-gate: 12 candidate folder(s) with a report, every one carrying a duplicate check (3 row(s) uncheckable, printed in --json)
+
+## stderr
+

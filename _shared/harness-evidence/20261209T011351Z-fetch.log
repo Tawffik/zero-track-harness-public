@@ -1,0 +1,10 @@
+$ /usr/bin/python3 scripts/zt_fetch.py --repo . --limit 0 --max-endpoint-hosts 25 --only superdrug
+# exit 0 in 24.01s
+
+## stdout
+superdrug            superdrug.com                certspotter  ct=   43 new=   0 total=   84
+                     endpoints                    requests= 38 robots new=  33 total=   39  sitemap new=    3 total=     3
+source failures: superdrug.com ct_crtsh: HTTPError
+
+## stderr
+

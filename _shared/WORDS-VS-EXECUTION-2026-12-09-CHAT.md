@@ -1,0 +1,93 @@
+# His words from 9 December, in chat, against what exists at this head
+
+**What this file is.** One row per thing he asked for in his own messages on 2026-12-09, read from the observation
+database (`chat-01M80KM62YCMQMEND5D2XVXATX`, `kind = inbound_telegram`, user-authored only, 834 messages of which 305
+carry words rather than an attachment receipt), in order, with each message's own id. Beside each row, what exists in
+the tree at the head this was checked at, `bd4a7154`, opened rather than quoted from a lane's report.
+
+**What it is not.** It is not `_shared/HIS-RULINGS.md`. That file is rules against gates: for each standing rule,
+whether a script refuses a relapse. This one is words against execution: for each thing he asked for, whether it was
+done. They are two axes and neither answers the other. It is also not a plan: a row that is not done says what is
+missing and nothing more.
+
+**How a row was checked.** Every path in the third column was opened at `bd4a7154`; every gate name is a row in
+`scripts/gate-loop.py`'s `GATES` table and was run in that loop; every commit id resolves with `git cat-file`. Where
+the evidence is a file, the row gives the path, and where it is a gate, the gate's own name, so a reader can open the
+thing rather than trust this table.
+
+**The four statuses, and what each one means.**
+
+- **done** - something exists at this head, the row names it, and it does what he asked.
+- **partly** - something exists and the row names the half that does not.
+- **not done** - nothing exists. The row says what would have to exist.
+- **claimed-but-not-wired** - a document asserts it and nothing breaks if the assertion is deleted. This is the
+  status that matters most, because the estate's habit is to write the sentence and call the thing done.
+
+| his message | his words | what he asked for | what exists now | status | the half that is missing |
+|---|---|---|---|---|---|
+| `01M9BVHJ7C3YD29ZX4NQWC3Z9A` | «هو حنا بنهانت علي ساس ولا فرصه مش حلوه» | which SaaS targets, and is the opportunity real rather than a bad bet | `_shared/SELECTION-RULE.md`; `radar/radar_board.py --check` (gate `radar-board`); `_shared/TARGET-RANKING-2026-12-06.md` | **partly** | A selection rule and a ranked board exist. He asked the same question again at 21:38 ("researched or random"), so nothing he could read answered it. |
+| `01M9C09FK39YYNRYNVY46C24VC` | «وبعدين مع الدوبلكيت اللي مش ناوي يحلنا دا» | stop the duplicate and Not-Applicable losses, and answer the programmes that did reply | `scripts/dupe_gate.py` (gate `dupe-gate`); `submissions/_SUBMITTED.md`; commit `bd4a7154` | **partly** | The gate refuses a report folder with no duplicate check, and tonight two of the three uncheckable rows turned out to have write-ups already in the estate. Nothing records a programme's answer, so the loss he is describing is still invisible. |
+| `01M9C0B4HT0RR5ZWP057KKPNTF` | «عاوزين نخلص التلت مشاريع الي مفروض قولنا لازم تخلص انهارده» | the three projects finish today, no argument | `FINISH-LINES.md` (rows `B-01`, `T1`, `T2`, `T3`); `programmes/*/STATE.md` | **not done** | No row in `FINISH-LINES.md` was closed today, and no commit today marks a project finished. |
+| `01M9C3THDT2BJ6C9073Y88NR7B` | «هل هتخلص بل فعل ولا لسه فاضل كتير... وكل حاجه مربوطه صح» | real completion, and everything linked | gates `knowledge-join`, `lane-register-join`, `evidence-header`, `knowledge-wiring` in `scripts/gate-loop.py` | **partly** | Four join gates exist and run. What is still a sentence is the link between a programme and the class it was chosen for (rule 87) and between a target and its own repo (rule 86). |
+| `01M9C3YSZK8ZE9SF5BX5J2X7AE` | «هل هصحى القي الذاكرة اتصفرت والمشاريع والايجنتات وقفت» | he should not wake to a wiped memory and stopped agents | `Tawffik/agent-reference` `chat-memory-seed` `0cb3839`; `HIS-WORDS/`; `_shared/START-HERE.md` | **partly** | The durable record survived, which is new. The chat itself was wiped again today - he said so at 17:40 - so the half that was asked for is still open. |
+| `01M9C41XWZW0R7BGDTD3HKYSTH` | «هل كل دول والحاجات الي زيهم متحدثه كلها ومروبوطه صح» (the 77-repo list) | every memory file in every repo updated and linked, not a list of names | `scripts/self-claims.py --only manifest` (gate `self-claims-manifest`); `chat-memory/MANIFEST.sha256`; `scripts/self_claims_repos.txt` (49 names) | **claimed-but-not-wired** | `ESTATE-REGISTER.md` asserts that the repos carry memory files and nothing reads that claim: the manifest check that exists judges one manifest, in `agent-reference`, and found no manifest at all in this repo. Delete the register's sentence and no gate goes red. |
+| `01M9C564S1PJ996BDNTGBXDWRS` | «tawfiksoleman77@gmail.com / kerollussoleman2@gmail.com» — «عندك» | use the access he already gave: the mailboxes, the token | `MEMORY.md`; `COMMITMENTS-2026-12-07-08.md` | **partly** | The addresses are recorded in prose. There is no inventory of accounts and tokens anywhere in the tree, which is the row he has raised for days. |
+| `01M9C572YMTT3GXP094B1ATE8N` | «مش عاوز هانت سطحي في دقائق وعبط» | no shallow hunting: depth, not minutes | rule 15 and rule 79 in `_shared/OWNER-RULES.md`; `scripts/operating-rules.py` (gate `operating-rules`); `_shared/HIS-RULINGS.md` row 11 | **claimed-but-not-wired** | The rule is written and the gate checks that a lane brief names the operating rules - it does not check an attempt. `HIS-RULINGS.md` row 11 says so itself: nothing refuses an attempt that closes a path in minutes. |
+| `01M9C58BE1FSRJ3PZEMMSTGFAE` | «فيه ميثدولجى» | a methodology, not improvisation | `_knowledge/METHOD.md`; `_knowledge/CONTRACT.md`; `scripts/method-instance.py` (gate `method-instance`) | **done** | The method library exists and a plan is refused when it is not assembled from the library, the chain and the tools. |
+| `01M9C5AVMFP0TY59DVF2RYPKBE` | «واتاك قويه بكل انواع مش سطحيه وتحليل كل حاجه» | strong attack families and analysis, not one shallow idea | `_knowledge/classes/knowledge/IDOR-ADMIN.md` (`0ce22fea`), `XSS.md` (`59bad4ac`), `MASS-ASSIGNMENT.md` (`d19bcb07`); gates `knowledge-class-axis`, `knowledge-anchors` | **done** | Three families landed tonight, each with its sources captured and its anchors held by the lint. |
+| `01M9C5CH5GJWQ5KZ4XM006VGQW` | «الي يشتغلو فل هانت مينسوش ويبقي في ربط قوى بل خطه والينات» | nobody idle, nobody forgetting, and the work tied to the plan and the lanes | `scripts/agent-table.py` (gates `agent-table`, `agent-alarms`): 27 rows, 26 measured, 0 alarms; `scripts/handover-gate.py` (gate `handover`) | **partly** | The staffing half is enforced - a lane row naming an unknown agent is refused and a lane past its alarm is raised. The plan half is not: `_shared/PLAN.md` names no target. |
+| `01M9C5H1B50G9BVJEHMWTWKRNY` | «راجع الشات... في شغل انهارده لازم يخلص هو اى» | say what has to finish today | `_shared/PLAN.md:76` — `**Target:** `NOT CHOSEN`` | **not done** | The plan still carries an empty target line at this head. The day's scope was never named in the file that is supposed to hold it. |
+| `01M9C7BSVMYE5CFQCD7TJ8T6J3` | «دا شغل فعلي ومثبت بل نتاج ولا كلام» | real work, proven by output, not by orders executed | `scripts/measure.py` (gate `measure`); `scripts/knowledge-measure-gen.py`; `_knowledge/classes/knowledge/MEASURE.md` (32 measurements) | **claimed-but-not-wired** | Rule 85 - nothing is words only - is a sentence with no gate behind it, and `_shared/HIS-RULINGS.md` row 22 says so in its own words. The counter proves that a measurement exists, not that the thing he asked for was done. |
+| `01M9C7CQC2SXHB8YZB5JD3VV8M` | «كل حاجه مش متواصله اصلا صح» | nothing is connected, and he is right | `_shared/HIS-RULINGS.md` rows 23, 24, 25 (rule 86, 87, 88) — all `written-only` | **partly** | Four join gates exist. The three rulings about the structure - one repo per target, the class fit, the queue - are sentences with nothing behind them, and the file says so. |
+| `01M9C7EPQ044G8RV3FBX67CZC8` | «4 مردوش ليه وهل بعتنا ليهم any update» | the four programmes that never answered, and whether a follow-up went out | `submissions/_SUBMITTED.md` (an `answer date` column); `_shared/HIS-RULINGS.md` row 12 | **not done** | The column exists and the four are not visible through it: no answer date is recorded, so nobody can produce the list he asked for. |
+| `01M9C7G5WRQGY4WZ63WEZM3JAG` | «حلو كل مشكل معاكو كل الاكسس» | solve every problem; the access exists | `_shared/HIS-RULINGS.md` row 13 — status `missing` | **not done** | There is no token or account inventory in the tree at all. Every claim that we have the access rests on his word, not on a record. |
+| `01M9CA21DEPV64R95FMKQX78RF` | «المفروض يبقي في خطه لتارجت... ويبقا في بج باونتي لايف سايكل ومش كل شوايه نسيب واحده ونروح لتاني» | a plan per target, a lifecycle, and no hopping between targets | `programmes/doit/PLAN.md` and `TARGET-MODEL.md` (`e684f251`); gates `target-plan`, `method-instance`; `_shared/PLAN.md:76` | **partly** | One target now has a plan and a model, both landed tonight. The day still has no named target, so the lifecycle he asked for is not the thing the estate is running. |
+| `01M9CGK81HJ9MG6R5RA6AJC2X5` | «صور لها فيدو كامل زى دا» and «عاوز بوك حقيقي... تنين تابس واتنين اكونت» | a real PoC video: two tabs, two accounts, browser and proxy, the way a professional report shows it | `tools/video-harness/samples/*.mp4` only; no submission PoC video anywhere in the tree | **not done** | The estate has a video harness with sample clips and no recorded proof of a finding. |
+| `01M9CGP8GT242YBQJP1KT5GYDN` | «عندك توكن جيت هاب والإيميلات... فالتقرير يطلع لما يعدّي جيتس الشغل نفسه» and 18:29 «حوار الموافقة دى ملوش لازمه» | no approval step we invented: a report goes out when it passes the work's own gates | rule 83 in `_shared/OWNER-RULES.md`; `submissions/_QUEUE.md` (no approval field - checked, 0 hits); `_shared/HIS-RULINGS.md` row 1 | **claimed-but-not-wired** | The sentence is written twice and the field is gone from the queue. Nothing refuses a submission that stops and waits for an approval nobody can name - `HIS-RULINGS.md` row 1 says exactly that. |
+| `01M9CGWTDJ1JWXZ105NE60CR38` | «خلص الريبروت والفيديو وارفعم علي جيت هاب ودرايف علشان ابلغ بكره» | report and video finished and uploaded to GitHub and Drive | `programmes/*/reports/`; `submissions/`; no Drive record in the tree | **partly** | Reports exist as files in the estate. The video does not, and nothing records a Drive upload. |
+| `01M9CGWTDJ1JWXZ105NE60CR38` | «كان في ايميلات المفروض تتبعت يوم 9 راجع كدا» | the mails that were due on the 9th | `submissions/_SUBMITTED.md` filing dates | **not done** | No row records a mail sent today, and no file records what was due on the 9th. |
+| `01M9CQ0CQW4192KV157X2X9K6J` | «فين الريبروت النهائي... ابعت الريبورت النهائي txt... وابعت الصور... ولينك تقديم» | the submission-ready report as text, the screenshots that go with it, and the link to file it | `programmes/mattermost/reports/finding-*/`; `programmes/*/reports/` | **partly** | Report folders and candidate workspaces exist. No file in the tree carries a submission link, and no report is marked submission-ready. |
+| `01M9DQCK4RPJKQHV3YZA994NT5` | «الشغل وقف والشات والذاكرة اتصفرو ومفيش حاجه كملت صح» | the work does not stop when he sleeps | `_shared/GATE-STATE.json` (`interrupted_runs`); no runner, no scheduler in the tree | **not done** | Nothing in the estate runs unattended. He slept, the chat was wiped, and the work stopped - which is the relapse, not a risk. |
+| `01M9DR28HZC7NKV972CTBY4BBD` | «ابعتلك معظم الريكوردات... قارن انا قولت اى امبارح المفروض يتعمل وهل اتنفذ» | compare yesterday's words with what was executed | `_shared/WORDS-VS-EXECUTION.md` (150 lines, checked at `ee3fd973`) | **done** | The table exists, one row per ask, each with a path or a gate. This file is its sibling for the chat. |
+| `01M9DSGW8QM80D4C3W7KRSFETR` | «ارفعها علي جيت هاب في ريبو الثغرات. البرايفيت» | a private repository for the findings, separate from the work | one estate repo (`Tawffik/bounty-targets`); `_shared/HIS-RULINGS.md` row 23 (rule 86) `written-only` | **not done** | A target is a directory inside one repo. No findings repository exists, and the rule that asks for one has nothing behind it. |
+| `01M9DSSH2BKTV37MVKTNATM5FM` | «وانت شغال فل اكسترنال هل جبت فيهم حاجه... انت مخدتش فيهم دقائق المفروضة» | the external targets get their minutes while he sleeps | `programmes/` holds 38 directories; none of the six he sent at 19:04 is among them | **not done** | Nothing was attempted on an external target overnight, and the list he sent afterwards was never registered. |
+| `01M9DT9DC6PNKJ02V7WBJ80501` | «ابنو خطه صح ومثديولجي صح تبقي كاستم لاي تارجت حسب طبيعه التارجت وتربط بيها النودلج والهانرس والتولز» | a plan and method per target, custom to that target, with knowledge, harness and tools tied into it | `scripts/method-instance.py`; `_knowledge/targets/*/PIPELINE.md` (5 pipelines); gate `knowledge-wiring` | **partly** | Five targets have a pipeline and the gate checks that a pipeline names the class files its next step needs. One target (`doit`) has the full model-and-plan pair; the rest are pipelines only. |
+| `01M9DVSGMYSNTF23TYXPNRYZR8` | «اختار اتنين علشان نشتغل عليهم اسبوع» | two targets chosen, worked for a week | rule 77 in `_shared/OWNER-RULES.md`; `_shared/PLAN.md:76`; `_shared/HIS-RULINGS.md` row 6 | **not done** | The target line is still `NOT CHOSEN`. He asked for two and the estate worked four different programmes today, which is the row 5 relapse in the same file. |
+| `01M9DW3FQGHCMDJYPNEZ7DYPSY` | «ركز فل هانت علي تاجرت واحد... ووزع شغل كل لاينات والايجنات واربط كل حاجه صح» | one target, all the lanes and agents working it, everything linked | `scripts/agent-table.py` (27 lane rows, 0 alarms); rule 88 and `_shared/HIS-RULINGS.md` row 25 - the queue half is not built; `_shared/PLAN.md` | **partly** | The agents are staffed and none is idle past its alarm. The one target is not named, so the distribution has no subject. |
+| `01M9DW67AAY566434MC0NHX9SK` | the self-hosted list (cleeng, redsift, plain, linkdm, ory, aquanow) and «هات رقمك افتراضي مجاني» | register on the external programmes, get a free virtual number, and continue | `programmes/` — none of the six names is a programme directory; rule 89 (drop a target that cannot be registered) has no gate; no virtual-number record in the tree | **not done** | Not one of the six was registered, no scope page was written for any of them, and the virtual number was never obtained. |
+| `01M9DZB00F0J9CVGQG8X3FMM3X` | «شغل النهارده: نودلج، هارنس، اتنين تاجرت هانت فقط... وحط كل دا في خطه اليوم والميمورى» | today is knowledge, harness and exactly two hunt targets, written into the plan and the memory | `_shared/PLAN.md`; `_shared/STATE-NOW.md` (27 lanes, stamped 20:49); `programmes/*/attempts/` | **partly** | The lanes and the state page carry the work. The plan's target line is empty and today's attempt files span four programmes, so the scope he set is not the scope that ran. |
+| `01M9E1BBSSDRFDDWRNV1NW3NHA` | «السبع ملفات اعملهم ملف واحد... اهم 80 سوال... وضيف اهم اربعه اساله في اخر الملف» | seven lecture files merged into one study file, 80 questions, the four most likely exam questions at the end | nothing in this repository (searched: no lecture or MCQ file anywhere in the tree) | **not done** | This estate holds no such file. If it was built, it was built somewhere I cannot point him at, which is the same as not built. |
+| `01M9E4YJYEG6S3YYKNB9SPRKHH` | «الي خترنهم جداد دول اصلا بناء علي بحث ودراسة ولا عشوائي» and «عشوائي تاني؟» | the new targets were chosen from research, not at random | `_shared/TARGET-ANALYSIS.md`; `radar/radar_board.py`; `_shared/SELECTION-RULE.md`; `programmes/doit/TARGET-MODEL.md` | **partly** | The board and the selection rule exist, and DoiT has an analysis and a model. The six he sent were never scored or registered, so the answer to his question is 'the ones we did pick were argued, the ones you sent were not picked at all'. |
+| `01M9E5BP8QKWM361G9HFMVKSHQ` | «راجع الشات وريكورردات تاني كلها» | review the whole chat and every record again, and say what holds | this file; `_shared/WORDS-VS-EXECUTION.md`; `scripts/self-claims.py` (gate `self-claims-repo`, `-cap`, `-red`, `-manifest`) | **done** | Both tables exist and every path in them was opened at this head. The rows above that say `claimed-but-not-wired` are the answer to the rest of the question. |
+
+## The counts
+
+**34 rows: 4 done, 14 partly, 12 not done, 4 claimed-but-not-wired.**
+
+The four that are done are the ones with a gate or a landed file behind them: the methodology library, the three
+attack families landed tonight, the words-versus-execution table he asked for yesterday, and this review itself.
+
+The twelve that are not done are not ambiguous. The day's target line in `_shared/PLAN.md` is still `NOT CHOSEN`;
+no PoC video exists; no token or account inventory exists; the six external programmes he sent were never registered;
+the four programmes that never answered are still not listable; no findings repository exists; the lecture file he
+asked for is not in this estate at all; and the work still stops when he sleeps.
+
+## Two things this check found that he did not ask for
+
+1. **`_shared/HIS-RULINGS.md` carries a stale number in its own header.** Line 6 says `zt_selftest` refused "46 of 46
+   planted defects" at 20:56. At this head it refuses 57 of 57, and the eleven new cases are tonight's own work. The
+   counts line below the table (9 enforced, 15 written-only, 2 missing) is correct - I recomputed it row by row - and
+   nothing recomputes it: `scripts/rulings-rows.py` says in its own docstring that it does not judge the status a row
+   claims. The file that exists to catch an unchecked claim carries one.
+
+2. **The anchors count in two commit messages was never measured.** The XSS and mass-assignment commits quote a
+   `MEASURE.md` hunk moving the anchors total from 91 to 98. `scripts/knowledge-measure-gen.py` reads 79 before and
+   after the anchor-lint patch that was supposed to move it. The correction is recorded by hand in
+   `_shared/SHA-MAP-2026-12-09.md` at `f667f508`. No gate reads a number in a commit message, so the next lane can
+   quote 98 again tomorrow.
+
+## What this file is not, again
+
+It is not a defence of the estate and it is not an attack on it. Four things he asked for are done and have a path.
+Twelve are not done and have nothing. The middle is the honest state of most of the day: something exists, and the
+half he was actually asking about does not.

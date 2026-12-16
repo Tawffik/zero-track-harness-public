@@ -1,0 +1,24 @@
+{
+ "held_lines": 167,
+ "held_distinct_paths": 161,
+ "today_paths": 96,
+ "today_verified_answering": 3,
+ "today_noise": 91,
+ "new_paths_not_held": 66,
+ "new_verified_not_held": 0,
+ "held_hosts_out_of_scope": [
+  "analytics-api-s.cloudinary.com",
+  "bugcrowd.com",
+  "cloudinary.com",
+  "dev.cloudinary.com:3002",
+  "production-code-snippets.cloudinary.com",
+  "support.cloudinary.com",
+  "training.cloudinary.com",
+  "video-analytics-api.cloudinary.com"
+ ],
+ "dropped_out_of_scope": 1,
+ "held_lines_out_of_scope": 93,
+ "today_rows": 96,
+ "fuzz_targets": 3,
+ "held_in_scope_lines": 74
+}

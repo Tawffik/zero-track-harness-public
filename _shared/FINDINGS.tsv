@@ -1,0 +1,8 @@
+date	target	class	station	strength	proof_level	status	source
+2026-12-15	s9.js	backup exposed /backup.sql 200 with user table incl password_hash	s9	STRONG	asserted	produced	transcript 06:53 agent-01M9QA553ECEE4BGEH3P3ZMQJN
+2026-12-15	s8.js	prototype pollution PATCH /api/settings merges into __proto__ GET returns isAdmin	s8	STRONG	asserted	produced	transcript 06:53 agent-01M9QA553ECEE4BGEH3P3ZMQJN
+2026-12-15	s7.js	stored review	s7	STRONG	asserted	produced	transcript 06:53 agent-01M9QA553ECEE4BGEH3P3ZMQJN
+2026-12-15	Juice Shop	metrics endpoint exposed (Prometheus text, 25751 bytes)	pipeline	EXPOSURE	asserted	produced	transcript 06:55 agent-01M9RDNJ8XAVK4FAG4WVK22S0F
+2026-12-15	Juice Shop	served document /ftp/legal.md (3047 bytes)	pipeline	EXPOSURE	asserted	produced	transcript 06:55 agent-01M9RDNJ8XAVK4FAG4WVK22S0F
+2026-12-15	s9.js	directory listing /robots.txt with 5 Disallow paths	s9	EXPOSURE	asserted	produced	transcript 06:53 agent-01M9QA553ECEE4BGEH3P3ZMQJN
+2026-12-15	s9.js	error pages return a stack trace	s9	EXPOSURE	asserted	produced	transcript 06:53 agent-01M9QA553ECEE4BGEH3P3ZMQJN

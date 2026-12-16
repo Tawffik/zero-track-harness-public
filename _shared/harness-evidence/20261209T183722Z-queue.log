@@ -1,0 +1,80 @@
+$ /usr/bin/python3 scripts/ahead.py --fail-on-stale
+# exit 0 in 0.45s
+
+## stdout
+AHEAD = 0.07
+  answered by a programme: 14 of 39 rows (7 sent and not answered, 15 not sent, 0 unknown, 0 unparsed, 3 unverified)
+  unverified, outside the denominator: S-013, S-014, S-015 (a verdict the record states and the mail does not show)
+  with those 3 counted at each extreme the figure runs 0.06 to 0.24: a range over a hole,
+  not a rate. The 7 rows sent with no verdict put a floor under the sample as well.
+  id space: S-016, S-017 name different findings in _SUBMITTED.md and the filing record (spectra-blocks is S-025 in the record); none carried a verdict this run
+  verdicts: duplicate 4, informative 1, not_an_issue 2, not_applicable 1, rejected 5, valid 1
+
+REGISTERS
+  ably                   2 classes killed, 0 bars, read 3d ago
+  aiven                  9 classes killed, 0 bars, read 3d ago
+  ankr                   1 classes killed, 0 bars, read 3d ago
+  automattic             0 classes killed, 0 bars, read 3d ago
+  capital                2 classes killed, 0 bars, read 3d ago
+  cloudinary             1 classes killed, 0 bars, read 3d ago
+  doctolib               1 classes killed, 0 bars, read 3d ago
+  doit                   0 classes killed, 0 bars
+  gitlab                10 classes killed, 1 bars, read 3d ago
+  google-vrp             1 classes killed, 0 bars, read 3d ago
+  litellm                0 classes killed, 0 bars, read 3d ago
+  make-com               0 classes killed, 0 bars, read 3d ago
+  mattermost             6 classes killed, 1 bars, read 3d ago
+  mcp-use                0 classes killed, 0 bars, read 3d ago
+  okx                   48 classes killed, 0 bars, read 3d ago
+  ovhcloud               2 classes killed, 0 bars, read 0d ago
+  rowi                   0 classes killed, 0 bars, read 3d ago
+  shopify                1 classes killed, 0 bars, read 3d ago
+  ssv                    3 classes killed, 0 bars, read 3d ago
+  superdrug             24 classes killed, 2 bars, read 3d ago
+  temu                   2 classes killed, 0 bars, read 3d ago
+  tiktok                 5 classes killed, 0 bars, read 0d ago
+  vercel                21 classes killed, 0 bars, read 3d ago
+  volkis                 6 classes killed, 0 bars, read 3d ago
+  wordpress-plugins     31 classes killed, 1 bars, read 3d ago
+
+QUEUE
+  loop staging: 587 gated row(s) in submissions/_QUEUE-TRIAGE.md; that file is staging, not the queue of record, and nothing is filed from it
+  AV-1 dropped  HOLD   ssrf                       no attacker win
+  AV-2 closed   HOLD   command_injection          no attacker win
+  MM-1 submitted PASS   authorization              
+  MM-3 closed   PASS   authorization              
+  MM-4 closed   PASS   authorization              
+  F1   gated    HOLD   authorization              bar not met: SD-BAR-01, SD-BAR-02
+  F5   closed   REFUSE username_enumeration       clause SD-EX-03
+  F7   gated    HOLD   business_logic             no attacker win; clause SD-EX-09
+  F8   gated    HOLD   business_logic             no attacker win; clause SD-EX-09
+  F17  closed   REFUSE session_not_invalidated    clause SD-EX-16
+  F14  dropped  REFUSE verbose_listing            clause SD-EX-04
+  MU-1 gated    PASS   authentication             
+  OKX-1 closed   HOLD   authn                      no attacker win
+  F10  submitted HOLD   authorization              bar not met: SD-BAR-01, SD-BAR-02
+  F11  closed   HOLD   authentication             no attacker win; clause SD-EX-09
+  F12  closed   REFUSE session_not_invalidated    clause SD-EX-16
+  F9   closed   REFUSE config_disclosure          clause SD-EX-04
+  WP-1 closed   REFUSE authorization              clause WF-EX-10, WF-EX-11
+  F13  dropped  HOLD   cache_misconfiguration     no attacker win; clause SD-EX-09
+  F2   dropped  REFUSE verbose_listing            clause SD-EX-04
+  F3   dropped  REFUSE username_enumeration       clause SD-EX-03
+  F4   dropped  REFUSE api_key_leak               clause SD-EX-05
+  F6   dropped  REFUSE rate_limit_absence         clause SD-EX-02
+  GL-1 dropped  HOLD   authorization              no attacker win
+  MM-5 dropped  HOLD   authorization              bar not met: MM-BAR-01
+  VC-1 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  VC-2 dropped  HOLD   authorization              no attacker win; clause VC-EX-15
+  VC-3 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  VC-4 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  WP-2 dropped  REFUSE xss                        clause WF-EX-07
+
+  tally: HOLD 15, PASS 4, REFUSE 11
+  PROSE-READY: 0 - every file that says it is staged has a `ready` row behind it
+  ready to file: 0 -> 0 after the gate
+  DUPE-GATE: every ready row carries a duplicate check beside its draft
+  active targets: MU-1 (gated, measurement, lane unassigned)
+
+## stderr
+

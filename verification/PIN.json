@@ -1,0 +1,112 @@
+{
+ "counted": [
+  "auth_bypass.py",
+  "business_logic.py",
+  "cache_poison.py",
+  "cors.py",
+  "graphql_idor.py",
+  "idor.py",
+  "llm_exfil.py",
+  "mass_assignment.py",
+  "oob.py",
+  "redirect.py",
+  "sensitive_file.py",
+  "sqli.py",
+  "ssrf.py",
+  "ssti.py",
+  "xss.py"
+ ],
+ "falsifier": {
+  "path": "verification/agents/falsifier.md",
+  "sha256": "c10bf874bab19eb29508c4c6066b25c8aafab788e3aed14e6f5de7170f88c544",
+  "upstream_path": "bughunter/agents/falsifier.md",
+  "why": "the drawing's second half: '17 verifiers plus a falsifier'. Vendored with the fifteen so the count's other field is also a fact about this tree."
+ },
+ "files": {
+  "__init__.py": {
+   "bytes": 5589,
+   "sha256": "68ca5642b38eaf4dbea52a1d3d13f5ec958ce93185562ba9a93dfefc20fe6589"
+  },
+  "auth_bypass.py": {
+   "bytes": 2100,
+   "sha256": "34caf11ac568d1d1b422713ea5d010d0ea26596ebf2e5d324ce8328f9760a806"
+  },
+  "base.py": {
+   "bytes": 6169,
+   "sha256": "e45739df210e6700044935925de7a2b0da8e4417e995e9982b3b6c4070b3edaf"
+  },
+  "business_logic.py": {
+   "bytes": 3741,
+   "sha256": "eab46b72450f7d2843ce885e1347550dcc85a552a74077d47deaf450229bd6f1"
+  },
+  "cache_poison.py": {
+   "bytes": 2513,
+   "sha256": "0bf54bc3ca296cef9753349a698d61826ecc30cdf2bb8e0a85a88700bf5d20b2"
+  },
+  "cors.py": {
+   "bytes": 2829,
+   "sha256": "8c359400086c23c08a2fa8e73f7b19f02ebb6bdba4b5c3597b12567359b10f34"
+  },
+  "graphql_idor.py": {
+   "bytes": 3044,
+   "sha256": "bf920f298cdde2bae9e9264f2fe75ab59cd0b3587f61dcf56e157fce0313c6fd"
+  },
+  "idor.py": {
+   "bytes": 2849,
+   "sha256": "a2bba53ef389f8d27013f7cdbc43ae4b2398fe13ca87e411ac2eac4767ae21af"
+  },
+  "llm_exfil.py": {
+   "bytes": 3081,
+   "sha256": "7486a3447e04a2a3e946240fc459597dbc1713aa05ae2de359f0bbd5a23b9cf2"
+  },
+  "mass_assignment.py": {
+   "bytes": 3505,
+   "sha256": "6cf61e8962955f9b85f43e9424f695186e1185c67deb96230222dc9c4dec9593"
+  },
+  "oob.py": {
+   "bytes": 2319,
+   "sha256": "40eb1ff197eecca994b7a6bb89a009312a039a35e2d70bf508b84f8a4a0a6919"
+  },
+  "redirect.py": {
+   "bytes": 2033,
+   "sha256": "a30da9c41fee85e59f26f3b7347cf32cc7fa4e7bfd6d779674b8e92b7da78a07"
+  },
+  "sensitive_file.py": {
+   "bytes": 2400,
+   "sha256": "78d0158c1abbc4b671f6c6e9c2ffac3270d82e3e925d179604686086e3018dad"
+  },
+  "sqli.py": {
+   "bytes": 4317,
+   "sha256": "b8d0398f581cb62669f3637823cb7b336cfe1ab52c1428848c285eb59ce1fdf1"
+  },
+  "ssrf.py": {
+   "bytes": 2837,
+   "sha256": "d5edb11852fe30dc81e80dbc2b8e941c8fa21f93524955d3f03b9177a5a3ac0e"
+  },
+  "ssti.py": {
+   "bytes": 2348,
+   "sha256": "46e7a9e95f5ce9db1b28342183d072bb2cfe96503fcee2618d6dd338eeb54ff9"
+  },
+  "xss.py": {
+   "bytes": 2051,
+   "sha256": "63ede6181d58d283ec3137225e64392a073172cc3f95647f4d6e3105b7c03b7a"
+  }
+ },
+ "schema": "zt-verifier-pin/1",
+ "skipped": [
+  "base.py",
+  "__init__.py",
+  "__main__.py",
+  "seal.py",
+  "sra_seal.py"
+ ],
+ "upstream": {
+  "commit": "a471dd6",
+  "commit_full": "a471dd6",
+  "path": "bughunter/tools/verifiers",
+  "repo": "Tawffik/Agentic-Bug-Hunter"
+ },
+ "vendored_at": "verification/verifiers",
+ "verifier_modules": 15,
+ "why": "The fifteen verifier classes are copied into this tree so the count is a fact about a commit a fresh clone has, instead of a number read from a temporary checkout. `scripts/verifier-count.py --check` recomputes every sha256 below and refuses a vendored file that has drifted from the pin."
+}

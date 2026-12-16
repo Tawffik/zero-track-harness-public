@@ -1,0 +1,24 @@
+# Files the header check (scripts/evidence_header.py) does not refuse, and why.
+#
+# One path per line, then the reason. Same shape as scripts/secret_scan_allow.txt: an exception is written down with its
+# reason or it is not an exception.
+#
+# The rule the check enforces - an evidence file opens with `map_row:` or `map_missing:` and a `primitive:` - started on
+# 2026-12-08, when lane 4's six-hour run turned out to have had no row and no primitive and nothing failed. Every file
+# below was written before the check existed. They are recorded debt, not a pass: the count prints on every run, and a
+# new file on this list is a defect, not an exemption.
+programmes/aswatson/02-evidence/authn-authz-2026-12-07.md  predates 2026-12-08; bound by the LIFECYCLE rows and map rows that cite it, not in its own header
+programmes/aswatson/03-evidence/business-logic-money-2026-12-07.md  predates 2026-12-08
+programmes/aswatson/04-evidence/c14-vary-key-2026-12-07.md  predates 2026-12-08
+programmes/aswatson/04-evidence/siblings-off-edge-2026-12-07.md  predates 2026-12-08
+programmes/aswatson/05-evidence/client-side-2026-12-07.md  predates 2026-12-08
+programmes/superdrug/03-evidence/f13-cacheability-raw-requests-2026-12-05.md  predates 2026-12-08
+programmes/superdrug/03-evidence/videogp-api-anonymous-surface.md  predates 2026-12-08
+programmes/superdrug/03-evidence/videogp-healthcare-matrix.md  predates 2026-12-08
+programmes/superdrug/03-evidence/raw-session/HUNT_FINDINGS.md  predates 2026-12-08
+programmes/superdrug/03-evidence/s04-loyalty-search-capture-2026-12-05/s04-evidence.md  predates 2026-12-08
+programmes/superdrug/03-evidence/s04-loyalty-search-capture-2026-12-05/steps.md  predates 2026-12-08
+programmes/superdrug/03-evidence/finding-01/verification-2026-12-05.md  predates 2026-12-08
+programmes/superdrug/03-evidence/finding-01/raw/Finding-1-FULL-REPORT.md  predates 2026-12-08
+programmes/superdrug/03-evidence/finding-01/raw/Finding-1-Update.md  predates 2026-12-08
+programmes/superdrug/03-evidence/finding-01/raw/Finding-1.md  predates 2026-12-08

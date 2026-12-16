@@ -1,0 +1,12 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T195324Z
+# exit 0 in 0.95s
+
+## stdout
+cve: credential route /home/sandbox/ghcred.sh (authenticated)
+cve: critical: HTTP 200, x-ratelimit-limit 5000, x-ratelimit-remaining 4015
+cve: high: HTTP 200, x-ratelimit-limit 5000, x-ratelimit-remaining 4014
+cve: 60 advisories written to _shared/CVE-LEDGER.md sha256:d66af0e99f597bf0
+cve-ledger-sha256=d66af0e99f597bf0cb404192ba4e7066316d3ed1c39bdb9bd8746bf7bef2806c
+
+## stderr
+

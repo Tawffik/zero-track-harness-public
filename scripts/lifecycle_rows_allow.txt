@@ -1,0 +1,47 @@
+# Attempts that carry no row in their programme's LIFECYCLE.md, and why.
+#
+# One path per line, then the reason. Same shape as scripts/evidence_header_allow.txt and scripts/secret_scan_allow.txt:
+# an exception is written down with its reason or it is not an exception. These files were in the tree before
+# scripts/lifecycle-rows.py landed on 2026-12-09, in programmes whose LIFECYCLE.md was written before them; the status
+# cell is the lane's verdict about its own measurement, so the row is the lane's to write and this list does not write it.
+# The count is printed as debt on every run. A line whose attempt now has a row, or whose file is gone, prints a NOTE.
+
+programmes/aiven/attempts/2026-12-07-valkey-migration-host.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/ankr/attempts/2026-12-09-web-app-parameter-first-pass.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/cloudinary/attempts/2026-12-09-first-anonymous-boundary.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/doit/attempts/2026-12-09-estate-map.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/doit/attempts/2026-12-09-tenant-manager-surface.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/2026-12-09-anonymous-surface-pass.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/2026-12-09-job-object-depth.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/2026-12-09-login-flow-shape.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/2026-12-09-talent-public-map.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/2026-12-09-talent-public-surface.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/hubstaff/attempts/map-2026-12-09.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/make-com/attempts/2026-12-09-two-account-object-read.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/mattermost/attempts/2026-12-09-lab-four-families.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/mattermost/attempts/2026-12-09-object-reads.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/mattermost/attempts/2026-12-09-writes.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-book-id-space-and-reader-route.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-html-sitemaps.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-keyterm-passages.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-locale-consistency.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-publisher-surface.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-reader-preview-anonymous.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-route-inventory.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/2026-12-09-topic-subtopic-surface.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/perlego/attempts/map-2026-12-09.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/shopify/attempts/2026-12-08-admin-authz-and-sidekick.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-anonymous-get-sweep.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-base-site-tenant-crossing.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-cart-stores-email-userid.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-chain7-cart-cross-principal.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-customer-session-cross-account-reads.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-lane04-hosts.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-07-point-share-validation-reads.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sd-anonymous-cart-gift-option-probe.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sv-anonymous-cart-gift-option-step.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sv-anonymous-cart-price-fields.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sv-anonymous-cart-promotion-fields.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sv-anonymous-cart-quantity-bounds.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-sv-anonymous-cart-voucher-validation.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state
+programmes/superdrug/attempts/2026-12-08-unmeasured-list-g5-g28-g24.md  added before lifecycle-rows/1; LIFECYCLE.md carries no row for it and the status is the lane's to state

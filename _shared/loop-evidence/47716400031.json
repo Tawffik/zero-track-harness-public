@@ -1,0 +1,21 @@
+{
+  "cve_advisories": 0,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "",
+  "finished": "2026-12-06T23:28:28Z",
+  "hosts_read": 1,
+  "mode": "fixture",
+  "prev_sha256": "d59f8239b5340625a4062e0242ece51186d4d662e4856f594d8a6abb720e095a",
+  "queue_sha256": "7db0ab4d3e8f54b4da6946a0beb56a4581af52326cb16220035b4c86b40a2b61",
+  "rows": [],
+  "rows_written": 0,
+  "run_id": "47716400031",
+  "seal_sha256": "8b4f58dd44b455d3d76259d24b09f62796c4034ea63464f4496ad6ea47c5e130",
+  "stages": [
+    "intake: fixture finding (no target touched)",
+    "join: 1 candidate hosts against scope.md",
+    "queue: 0 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "cve: no ledger at _shared/CVE-LEDGER.md, so this run proves nothing about that link"
+  ],
+  "started": "2026-12-06T23:28:28Z"
+}

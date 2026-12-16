@@ -1,0 +1,9 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T184334Z
+# exit 2 in 0.26s
+
+## stdout
+cve: credential route /home/sandbox/ghcred.sh (authenticated)
+::error::the advisory API returned nothing usable (critical: HTTP 403 (0); high: HTTP 403 (0))
+
+## stderr
+

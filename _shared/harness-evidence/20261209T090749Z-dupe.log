@@ -1,0 +1,11 @@
+$ /usr/bin/python3 scripts/dupe_gate.py --check
+# exit 1 in 0.03s
+
+## stdout
+::error::programmes/wordpress-plugins/findings/spectra-blocks-search-posts-by-block: DUPECHECK.md records the disclosed column and no line about our own record. Grep `_SUBMITTED.md` and this repo for the endpoint or the claim and write what came back, or pass --allow-own-record-gap to print this as a gap
+::error::programmes/mattermost/reports/finding-5-patch-bypasses-admin-only-edit: DUPECHECK.md records the disclosed column and no line about our own record. Grep `_SUBMITTED.md` and this repo for the endpoint or the claim and write what came back, or pass --allow-own-record-gap to print this as a gap
+::error::programmes/mattermost/reports/finding-6-broadcast-removal-unchecked: DUPECHECK.md records the disclosed column and no line about our own record. Grep `_SUBMITTED.md` and this repo for the endpoint or the claim and write what came back, or pass --allow-own-record-gap to print this as a gap
+dupe-gate: 3 report(s) without a usable duplicate check
+
+## stderr
+

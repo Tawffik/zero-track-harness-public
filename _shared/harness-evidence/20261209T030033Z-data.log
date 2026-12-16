@@ -1,0 +1,122 @@
+$ /usr/bin/python3 scripts/zt_gate.py --repo . --write
+# exit 0 in 0.3s
+
+## stdout
+zt-gate/1 sha256:dfeeb2d57a881573  repo:/tmp/green
+NO ALIASES       aiven: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       gitlab: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       mattermost: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       mcp-use: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       okx: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       shopify: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       superdrug: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       vinted: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       wordpress-plugins: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+  check ./programmes/aiven/LEDGER.json: 2 host(s), all in scope
+  check ./programmes/cloudinary/LEDGER.json: no host named, nothing to judge
+  check ./programmes/gitlab/LEDGER.json: no host named, nothing to judge
+  check ./programmes/mattermost/LEDGER.json: no host named, nothing to judge
+  check ./programmes/okx/LEDGER.json: no host named, nothing to judge
+  check ./programmes/shopify/LEDGER.json: no host named, nothing to judge
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-05): backoffice.cmb8j9fjhz-emea3aswa1-p1-public.model-t.cc.commerce.ondemand.com - CNAME target of `ccs.superdrug.com`; resolver line at `05-lanes/wildcard-and-new-hosts.md:283`, recorded at `07-dossier/hosts.md:62`; never contacted
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-07): superdrugliveentra.ciamlogin.com - Microsoft Entra External ID tenant host read from the mobile bundle; `07-dossier/stack.md:27` and `05-lanes/mobile-app-analysis.md:51`; never contacted
+  check ./programmes/superdrug/LEDGER.json: 6 host(s), all in scope
+  check ./programmes/vercel/LEDGER.json: no host named, nothing to judge
+  check ./programmes/vinted/LEDGER.json: no host named, nothing to judge
+programme          index state     cells  verdict  coverage
+-----------------------------------------------------------------
+ably               parked           unknown  unknown  unknown
+aiven              live             unknown  unknown  unknown
+ankr               parked           unknown  unknown  unknown
+aswatson           live             unknown  unknown  unknown
+automattic         quiet            unknown  unknown  unknown
+bitwarden          (no index row)   unknown  unknown  unknown
+capital            parked           unknown  unknown  unknown
+cloudinary         quiet            unknown  unknown  unknown
+doctolib           parked           unknown  unknown  unknown
+gitlab             blocked            3/52     quiet  5.8%
+google-vrp         (no index row)   unknown  unknown  unknown
+hubstaff           live             unknown  unknown  unknown
+litellm            parked             0/364    quiet  0.0%
+make-com           parked           unknown  unknown  unknown
+mattermost         live               0/273    quiet  0.0%
+mcp-use            blocked          unknown  unknown  unknown
+okx                blocked            0/13     quiet  0.0%
+rowi               parked           unknown  unknown  unknown
+shopify            parked           unknown  unknown  unknown
+ssv                parked           unknown  unknown  unknown
+superdrug          live               9/455    quiet  2.0%
+temu               parked           unknown  unknown  unknown
+tiktok             parked           unknown  unknown  unknown
+vercel             quiet              8/247    quiet  3.2%
+vinted             (no index row)     0/13     quiet  0.0%
+volkis             parked           unknown  unknown  unknown
+wordpress-plugins  blocked           12/442    quiet  2.7%
+
+WARNINGS
+  - ably: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - ably: no scope.md
+  - ably: the programme's scope page is stale (no read date in the file)
+  - ably: the programme's state is stale (no read date in the file)
+  - aiven: the programme's state is stale (no read date in the file)
+  - aiven: candidate `idp-and-service-credential-boundary` has no DUPECHECK.md
+  - ankr: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - ankr: no scope.md
+  - ankr: the programme's scope page is stale (no read date in the file)
+  - ankr: the programme's state is stale (no read date in the file)
+  - aswatson: no scope.md
+  - aswatson: the programme's scope page is stale (no read date in the file)
+  - aswatson: the programme's state is stale (no read date in the file)
+  - automattic: no scope.md
+  - automattic: the programme's scope page is stale (no read date in the file)
+  - bitwarden: no row in programmes/_INDEX.md
+  - bitwarden: no scope.md
+  - bitwarden: the programme's scope page is stale (no read date in the file)
+  - bitwarden: the programme's state is stale (no read date in the file)
+  - capital: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - capital: no scope.md
+  - capital: the programme's scope page is stale (no read date in the file)
+  - capital: the programme's state is stale (no read date in the file)
+  - cloudinary: the programme's state is stale (no read date in the file)
+  - doctolib: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - doctolib: no scope.md
+  - doctolib: the programme's scope page is stale (no read date in the file)
+  - google-vrp: no row in programmes/_INDEX.md
+  - hubstaff: no scope.md
+  - hubstaff: the programme's scope page is stale (no read date in the file)
+  - hubstaff: the programme's state is stale (no read date in the file)
+  - litellm: no scope.md
+  - litellm: the programme's scope page is stale (no read date in the file)
+  - litellm: the programme's state is stale (no read date in the file)
+  - make-com: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - make-com: no scope.md
+  - make-com: the programme's scope page is stale (no read date in the file)
+  - mattermost: candidate `boards-addmember-guest-schemeadmin` has no DUPECHECK.md
+  - rowi: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - rowi: no scope.md
+  - rowi: the programme's scope page is stale (no read date in the file)
+  - rowi: the programme's state is stale (no read date in the file)
+  - shopify: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - ssv: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - ssv: no scope.md
+  - ssv: the programme's scope page is stale (no read date in the file)
+  - ssv: the programme's state is stale (no read date in the file)
+  - temu: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - temu: no scope.md
+  - temu: the programme's scope page is stale (no read date in the file)
+  - temu: the programme's state is stale (no read date in the file)
+  - tiktok: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - tiktok: no scope.md
+  - tiktok: the programme's scope page is stale (no read date in the file)
+  - tiktok: the programme's state is stale (no read date in the file)
+  - vinted: no row in programmes/_INDEX.md
+  - volkis: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - volkis: no scope.md
+  - volkis: the programme's scope page is stale (no read date in the file)
+  - volkis: the programme's state is stale (no read date in the file)
+  - flow inventory: 26 of 27 programme(s) have no FLOWS.md (ably, ankr, aswatson, automattic, bitwarden, capital, cloudinary, doctolib, gitlab, google-vrp, hubstaff, litellm, make-com, mattermost, mcp-use, okx, rowi, shopify, ssv, superdrug, temu, tiktok, vercel, vinted, volkis, wordpress-plugins): the flow-pair axis is empty for them, which is not the same as having been walked
+
+CLEAN - no programme is closed ahead of its coverage, and no candidate is unguarded.
+
+## stderr
+

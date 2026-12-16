@@ -1,0 +1,128 @@
+$ /usr/bin/python3 scripts/zt_gate.py --repo .
+# exit 0 in 0.62s
+
+## stdout
+zt-gate/1 sha256:dfeeb2d57a881573  repo:/tmp/green
+NO ALIASES       aiven: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       gitlab: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       mattermost: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       mcp-use: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       okx: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       shopify: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       superdrug: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       vinted: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+NO ALIASES       wordpress-plugins: no ALIASES.md, so a candidate written in the vendor's own words for one of this programme's assets cannot be matched - the folder is not declared as alias-free, it is undeclared
+  check ./programmes/ably/LEDGER.json: no host named, nothing to judge
+  check ./programmes/aiven/LEDGER.json: 2 host(s), all in scope
+  check ./programmes/ankr/LEDGER.json: no host named, nothing to judge
+  check ./programmes/aswatson/LEDGER.json: no host named, nothing to judge
+  check ./programmes/automattic/LEDGER.json: no host named, nothing to judge
+  check ./programmes/bitwarden/LEDGER.json: no host named, nothing to judge
+  check ./programmes/capital/LEDGER.json: no host named, nothing to judge
+  check ./programmes/cloudinary/LEDGER.json: no host named, nothing to judge
+  check ./programmes/doctolib/LEDGER.json: no host named, nothing to judge
+  check ./programmes/gitlab/LEDGER.json: no host named, nothing to judge
+  check ./programmes/google-vrp/LEDGER.json: no host named, nothing to judge
+  check ./programmes/hookdeck/LEDGER.json: no host named, nothing to judge
+  check ./programmes/hubstaff/LEDGER.json: no host named, nothing to judge
+  check ./programmes/iciparisxl/LEDGER.json: no host named, nothing to judge
+  check ./programmes/intigriti/LEDGER.json: no host named, nothing to judge
+  check ./programmes/make-com/LEDGER.json: no host named, nothing to judge
+  check ./programmes/marionnaud/LEDGER.json: no host named, nothing to judge
+  check ./programmes/mattermost/LEDGER.json: no host named, nothing to judge
+  check ./programmes/mcp-use/LEDGER.json: no host named, nothing to judge
+  check ./programmes/okx/LEDGER.json: no host named, nothing to judge
+  check ./programmes/perlego/LEDGER.json: no host named, nothing to judge
+  check ./programmes/rowi/LEDGER.json: no host named, nothing to judge
+  check ./programmes/shopify/LEDGER.json: no host named, nothing to judge
+  check ./programmes/ssv/LEDGER.json: no host named, nothing to judge
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-05): backoffice.cmb8j9fjhz-emea3aswa1-p1-public.model-t.cc.commerce.ondemand.com - CNAME target of `ccs.superdrug.com`; resolver line at `05-lanes/wildcard-and-new-hosts.md:283`, recorded at `07-dossier/hosts.md:62`; never contacted
+  check ./programmes/superdrug/LEDGER.json: not judged (related, 2026-12-07): superdrugliveentra.ciamlogin.com - Microsoft Entra External ID tenant host read from the mobile bundle; `07-dossier/stack.md:27` and `05-lanes/mobile-app-analysis.md:51`; never contacted
+  check ./programmes/superdrug/LEDGER.json: 6 host(s), all in scope
+  check ./programmes/temu/LEDGER.json: no host named, nothing to judge
+  check ./programmes/theperfumeshop/LEDGER.json: no host named, nothing to judge
+  check ./programmes/tiktok/LEDGER.json: no host named, nothing to judge
+  check ./programmes/vercel/LEDGER.json: no host named, nothing to judge
+  check ./programmes/vinted/LEDGER.json: no host named, nothing to judge
+  check ./programmes/volkis/LEDGER.json: no host named, nothing to judge
+  check ./programmes/wordpress-plugins/LEDGER.json: no host named, nothing to judge
+programme          index state     cells  verdict  coverage
+-----------------------------------------------------------------
+ably               parked           unknown  unknown  unknown
+aiven              live             unknown  unknown  unknown
+ankr               parked             0/130    quiet  0.0%
+aswatson           live               0/663    quiet  0.0%
+automattic         quiet            unknown  unknown  unknown
+bitwarden          (no index row)   unknown  unknown  unknown
+capital            parked             0/169    quiet  0.0%
+cloudinary         quiet              0/65     quiet  0.0%
+doctolib           parked             0/130    quiet  0.0%
+gitlab             blocked            3/52     quiet  5.8%
+google-vrp         (no index row)     0/78     quiet  0.0%
+hookdeck           blocked          unknown  unknown  unknown
+hubstaff           live             unknown  unknown  unknown
+iciparisxl         (no index row)   unknown  unknown  unknown
+intigriti          (no index row)   unknown  unknown  unknown
+litellm            parked             0/364    quiet  0.0%
+make-com           parked           unknown  unknown  unknown
+marionnaud         (no index row)   unknown  unknown  unknown
+mattermost         live               0/273    quiet  0.0%
+mcp-use            blocked          unknown  unknown  unknown
+okx                blocked            0/143    quiet  0.0%
+perlego            live               0/39     quiet  0.0%
+rowi               parked           unknown  unknown  unknown
+shopify            parked             1/104    quiet  1.0%
+ssv                parked             0/65     quiet  0.0%
+superdrug          live               9/455    quiet  2.0%
+temu               parked             0/52     quiet  0.0%
+theperfumeshop     (no index row)   unknown  unknown  unknown
+tiktok             parked           unknown  unknown  unknown
+vercel             quiet              8/247    quiet  3.2%
+vinted             (no index row)     1/221    quiet  0.5%
+volkis             parked             0/39     quiet  0.0%
+wordpress-plugins  blocked           13/455    quiet  2.9%
+
+WARNINGS
+  - ably: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - ably: the programme's state is stale (no read date in the file)
+  - aiven: the programme's state is stale (no read date in the file)
+  - aiven: candidate `idp-and-service-credential-boundary` has no DUPECHECK.md
+  - ankr: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - ankr: the programme's state is stale (no read date in the file)
+  - aswatson: the programme's state is stale (no read date in the file)
+  - bitwarden: no row in programmes/_INDEX.md
+  - bitwarden: the programme's state is stale (no read date in the file)
+  - capital: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - capital: the programme's state is stale (no read date in the file)
+  - cloudinary: the programme's state is stale (no read date in the file)
+  - doctolib: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - google-vrp: no row in programmes/_INDEX.md
+  - hubstaff: the programme's state is stale (no read date in the file)
+  - iciparisxl: no row in programmes/_INDEX.md
+  - intigriti: no row in programmes/_INDEX.md
+  - litellm: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - litellm: no scope.md
+  - litellm: the programme's scope page is stale (no read date in the file)
+  - litellm: the programme's state is stale (no read date in the file)
+  - make-com: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - marionnaud: no row in programmes/_INDEX.md
+  - mattermost: candidate `boards-addmember-guest-schemeadmin` has no DUPECHECK.md
+  - rowi: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - rowi: the programme's state is stale (no read date in the file)
+  - shopify: parked at 1.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - ssv: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - ssv: the programme's state is stale (no read date in the file)
+  - temu: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - temu: the programme's state is stale (no read date in the file)
+  - theperfumeshop: no row in programmes/_INDEX.md
+  - tiktok: parked with unknown coverage - the grid could not be read, so the row's reason has to say what is missing
+  - tiktok: the programme's state is stale (no read date in the file)
+  - vinted: no row in programmes/_INDEX.md
+  - volkis: parked at 0.0% coverage - parked is a priority call, not a closure; the row's reason must say so
+  - volkis: the programme's state is stale (no read date in the file)
+  - flow inventory: 32 of 33 programme(s) have no FLOWS.md (ably, ankr, aswatson, automattic, bitwarden, capital, cloudinary, doctolib, gitlab, google-vrp, hookdeck, hubstaff, iciparisxl, intigriti, litellm, make-com, marionnaud, mattermost, mcp-use, okx, perlego, rowi, shopify, ssv, superdrug, temu, theperfumeshop, tiktok, vercel, vinted, volkis, wordpress-plugins): the flow-pair axis is empty for them, which is not the same as having been walked
+
+CLEAN - no programme is closed ahead of its coverage, and no candidate is unguarded.
+
+## stderr
+

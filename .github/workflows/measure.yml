@@ -1,0 +1,121 @@
+# The measurement. Regenerates _shared/MEASURE.md from the tree and from the CI history, then commits it back.
+#
+# DEFERRED IN THE CLOUD, 2026-12-07 - no longer runs on push, for the same reason as harness.yml: from 16:38Z
+# every run failed before a runner was assigned, so the red said nothing about the measurement. The accepted
+# gate is the local loop, `python3 scripts/gate-loop.py --repo .`. This file and its run history stay; restore
+# the triggers when a runner exists (a paid plan, or the repository going public):
+#
+#   on:
+#     push:
+#       branches: [main]
+#     workflow_dispatch:
+#
+# Why a separate workflow and not another step in harness.yml: the gate job exists to
+# refuse things, and this job exists to count things. A measurement that can fail the
+# gate is a measurement with an incentive, and the two must not be able to trade.
+#
+# The instrument excludes two things so it converges instead of measuring itself:
+# commits whose subject starts `measure:` and runs of this workflow. Both are named in
+# the output, because an exclusion nobody can see is the same as a wrong number.
+name: measure
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: measure-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    # A commit this workflow made must not start another run of it: without this line
+    # the regenerated file triggers itself and the estate gets a commit loop instead of
+    # a measurement.
+    if: ${{ github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, 'measure:') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the instrument is here before trusting a number
+        run: |
+          set -eu
+          test -s scripts/measure.py \
+            || { echo "::error::scripts/measure.py is missing or empty. Nothing was measured, so this run must not be green."; exit 1; }
+          python3 -c "import ast; ast.parse(open('scripts/measure.py').read())" \
+            || { echo "::error::scripts/measure.py does not parse; refusing to report numbers from code that cannot run"; exit 1; }
+          test -f programmes/_INDEX.md \
+            || { echo "::error::programmes/_INDEX.md is missing; the problems measure would read no index"; exit 1; }
+
+      - name: Measure
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/measure.py --repo . --write
+
+      - name: Put the numbers in the run summary
+        if: always()
+        run: |
+          if [ -f _shared/MEASURE.md ]; then cat _shared/MEASURE.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # Why this step discards and regenerates instead of rebasing: the harness workflow
+      # also rewrites _shared/START-HERE.md and pushes seconds after a push to main. A rebase
+      # of this commit onto theirs conflicts on that file ("could not rebase onto
+      # origin/main; nothing was pushed") and the measurement went stale. The outputs are
+      # derived, so when origin has moved this commit is thrown away and the numbers and the
+      # document index are regenerated against the new origin. Nothing is replayed.
+      #
+      # Concurrency note: this workflow's group queues one pending run, so in a burst of
+      # three pushes the middle run is CANCELLED, not queued. A cancelled run is the group
+      # working. One green run that covers the final tree is the proof.
+      - name: Commit the regenerated measurement
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -u
+          git config user.name  "measure"
+          git config user.email "measure@users.noreply.github.com"
+          branch="${GITHUB_REF_NAME:-main}"
+          for attempt in 1 2 3 4; do
+            git fetch origin "$branch"
+            git reset --hard "origin/$branch"
+            set +e
+            python3 scripts/measure.py --repo . --write
+            m_rc=$?
+            python3 scripts/gen_start_here.py --repo . --write
+            g_rc=$?
+            set -e
+            if [ "$m_rc" -ne 0 ]; then
+              echo "::error::the measurement failed to regenerate (exit $m_rc); nothing is committed"
+              exit "$m_rc"
+            fi
+            if [ "$g_rc" -ne 0 ]; then
+              echo "::warning::gen_start_here could not run; _shared/START-HERE.md is unchanged"
+            fi
+            git add -A _shared/MEASURE.md _shared/START-HERE.md
+            if git diff --cached --quiet; then
+              echo "the numbers did not change against origin/$branch"
+              exit 0
+            fi
+            git commit -m "measure: regenerate the numbers from the tree and the CI history"
+            if git push origin "HEAD:$branch"; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; origin moved, discarding this commit and regenerating"
+            sleep $((attempt * 3))
+          done
+          echo "::error::push still rejected after 4 attempts; the measurement was produced but not committed"
+          exit 1

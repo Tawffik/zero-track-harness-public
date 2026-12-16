@@ -1,0 +1,130 @@
+# The fetch link. BUILD.md section 1 called it "manual: nothing runs on a schedule", and a
+# link that only moves when somebody remembers is the one link that fails silently, because a
+# stale estate looks exactly like a fresh one.
+#
+# What it pulls, and what it deliberately does not:
+#   - subdomains from certificate transparency (crt.sh, certspotter as fallback). Passive: a CT
+#     query names a host without touching it.
+#   - endpoints from robots.txt of hosts the programme's own scope file names, two requests per
+#     host, one second apart, a user agent that says who is asking.
+# It does not probe hosts that only a certificate mentioned. A certificate can name an asset the
+# programme excludes, and a scheduled job that probes those breaks the rules of engagement while
+# nobody is watching.
+#
+# The job is small on purpose: the estate's value is the record, not the volume. A run that finds
+# nothing still commits a log line, so "nothing new" is distinguishable from "the job died".
+name: fetch
+
+on:
+  # Schedule disabled 2026-12-09. The fetcher probes every host named in a scope page including the page's
+  # own out-of-scope list, so a daily run sends requests a published row forbids while nobody is watching.
+  # Manual dispatch only until the fetcher is fixed; the lane that holds it owns the fix, not this file.
+  # schedule:
+  #   - cron: "10 4 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "roots to fetch this run (0 = all)"
+        required: false
+        default: "0"
+      max_endpoint_hosts:
+        description: "scope-listed hosts to probe per programme"
+        required: false
+        default: "25"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the fetcher is here before trusting its output
+        run: |
+          set -eu
+          test -s scripts/zt_fetch.py || { echo "::error::scripts/zt_fetch.py is missing; nothing was fetched"; exit 1; }
+          test -s _shared/FETCH-TARGETS.md || { echo "::error::_shared/FETCH-TARGETS.md is missing; there is nothing to fetch and that is not success"; exit 1; }
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import zt_fetch" \
+            || { echo "::error::the fetcher does not import"; exit 1; }
+
+      - name: Fetch
+        id: fetch
+        run: |
+          # `bash -e` plus `-o pipefail` would abort this step on any non-zero exit from the
+          # fetcher, before the exit code could be read and reported as a clear error. The
+          # fetcher uses exit 2 for "every source failed", which must be a readable message,
+          # not a bare step failure.
+          set -u
+          set +e
+          python3 -u scripts/zt_fetch.py --repo . \
+            --limit "${{ github.event.inputs.limit || '0' }}" \
+            --max-endpoint-hosts "${{ github.event.inputs.max_endpoint_hosts || '25' }}" \
+            | tee /tmp/fetch.log
+          rc=${PIPESTATUS[0]}
+          {
+            echo "### fetch"
+            echo ""
+            echo '```'
+            cat /tmp/fetch.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          # 2 means every source failed. That is a broken job and it must be red, because a job
+          # that silently fetches nothing looks exactly like a day when nothing changed.
+          if [ "$rc" -eq 2 ]; then
+            echo "::error::every CT source failed for every target; this run proves nothing"
+            exit 1
+          fi
+          if [ "$rc" -ne 0 ]; then
+            echo "::error::the fetcher exited $rc"
+            exit "$rc"
+          fi
+          set -e
+
+      - name: Commit what was fetched
+        run: |
+          set -eu
+          git config user.name  "zt-fetch"
+          git config user.email "fetch@users.noreply.github.com"
+          branch="${GITHUB_REF_NAME:-main}"
+          add_paths="programmes _shared/FETCH-LOG.md _shared/FETCH-STATE.json"
+          for attempt in 1 2 3; do
+            git add -A $add_paths
+            if ! git diff --cached --quiet; then
+              new_hosts=$(git diff --cached --numstat -- 'programmes/*/subdomains.txt' | awk '{s+=$1} END {print s+0}')
+              new_endpoints=$(git diff --cached --numstat -- 'programmes/*/endpoints.txt' | awk '{s+=$1} END {print s+0}')
+              git commit -m "fetch: +${new_hosts} subdomains, +${new_endpoints} endpoints"
+            fi
+            # The harness run can commit while this one fetches. Rebase onto it rather than
+            # forcing, because both jobs write into the same tree.
+            if ! git pull --rebase --autostash origin "$branch"; then
+              git rebase --abort || true
+              echo "::error::could not rebase onto origin/$branch; a human has to resolve this"
+              exit 1
+            fi
+            if git diff --quiet "origin/$branch" HEAD; then
+              echo "nothing new to commit"
+              exit 0
+            fi
+            if git push origin "HEAD:$branch"; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; retrying"
+            sleep $((attempt * 5))
+          done
+          echo "::error::push still rejected after 3 attempts; the fetch happened but is not committed"
+          exit 1

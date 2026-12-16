@@ -1,0 +1,2346 @@
+[
+ {
+  "name": "Volkis",
+  "score": 100,
+  "safe_harbor": "full",
+  "policy": "https://www.volkis.com.au/vulnerability-disclosure/",
+  "email": "security@volkis.com.au",
+  "langs": "en"
+ },
+ {
+  "name": "AmpCode.com",
+  "score": 95,
+  "safe_harbor": "full",
+  "policy": "https://ampcode.com/security/",
+  "email": "security@sourcegraph.com",
+  "langs": "en"
+ },
+ {
+  "name": "JD Services",
+  "score": 95,
+  "safe_harbor": "full",
+  "policy": "https://jd-services.eu/vdp/",
+  "email": "c@jd-services.eu",
+  "langs": "en, es"
+ },
+ {
+  "name": "Latent Patterns",
+  "score": 95,
+  "safe_harbor": "full",
+  "policy": "https://latentpatterns.com/security",
+  "email": "security@latentpatterns.com",
+  "langs": "en"
+ },
+ {
+  "name": "Automox",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.automox.com/security/responsible-disclosure",
+  "email": "disclosures@automox.com",
+  "langs": ""
+ },
+ {
+  "name": "Bentley",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.bentley.com/legal/bug-bounty-report/",
+  "email": "security@bentley.com",
+  "langs": ""
+ },
+ {
+  "name": "ChainRift",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://medium.com/chainrift/chainrift-launches-bug-bounty-program-6255eb2d518d",
+  "email": "support@chainrift.com",
+  "langs": ""
+ },
+ {
+  "name": "Coin Wallet",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-",
+  "email": "support@Coin.Space",
+  "langs": ""
+ },
+ {
+  "name": "Cointracker",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.cointracker.io/security",
+  "email": "security@cointracker.io",
+  "langs": ""
+ },
+ {
+  "name": "Global",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://global.com/bug-bounty-policy/",
+  "email": "bugbounty@global.com",
+  "langs": ""
+ },
+ {
+  "name": "Honest",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://honest.co.id/vulnerability-disclosure-policy",
+  "email": "vulnerability-disclosure@honestbank.com",
+  "langs": "en, id"
+ },
+ {
+  "name": "Hostinger",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.hostinger.com/responsible-disclosure-policy",
+  "email": "abuse@hostinger.com",
+  "langs": ""
+ },
+ {
+  "name": "Mozilla",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.mozilla.org/en-US/security/bug-bounty/",
+  "email": "security@mozilla.org",
+  "langs": ""
+ },
+ {
+  "name": "Mural",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.mural.co/security/vdp",
+  "email": "security@mural.co",
+  "langs": ""
+ },
+ {
+  "name": "Notion",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c",
+  "email": "security@makenotion.com",
+  "langs": ""
+ },
+ {
+  "name": "Onfo",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program",
+  "email": "drew@onfocoin.com",
+  "langs": ""
+ },
+ {
+  "name": "Open Source University",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://medium.com/the-os-university-blog/os-university-smart-contracts-are-live-edu-token-bug-bounty-reward-awaits-you-27c1de006249",
+  "email": "security@os.university",
+  "langs": ""
+ },
+ {
+  "name": "Remitano",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://security.remitano.com/",
+  "email": "support@remitano.com",
+  "langs": ""
+ },
+ {
+  "name": "Swiggy",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.swiggy.com/bug-bounty",
+  "email": "security@swiggy.in",
+  "langs": ""
+ },
+ {
+  "name": "Visma",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/",
+  "email": "responsible-disclosure@visma.com",
+  "langs": ""
+ },
+ {
+  "name": "WalletConnect",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://walletconnect.com/.well-known/security.txt",
+  "email": "security@walletconnect.com",
+  "langs": ""
+ },
+ {
+  "name": "WeVPN",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://wevpn.com/responsible-disclosure",
+  "email": "security@wevpn.com",
+  "langs": ""
+ },
+ {
+  "name": "Zomato",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://www.zomato.com/security",
+  "email": "security@zomato.com",
+  "langs": ""
+ },
+ {
+  "name": "Zoom",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html",
+  "email": "security@zoom.us",
+  "langs": ""
+ },
+ {
+  "name": "bluesnap",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://home.bluesnap.com/security-bounty/",
+  "email": "bounty@bluesnap.com",
+  "langs": ""
+ },
+ {
+  "name": "reportgarden",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://reportgarden.com/responsible-disclosure/",
+  "email": "devops@reportgarden.com",
+  "langs": ""
+ },
+ {
+  "name": "rockset",
+  "score": 90,
+  "safe_harbor": "full",
+  "policy": "https://rockset.com/legal/responsible-disclosure-policy/",
+  "email": "whitehat@rockset.com",
+  "langs": ""
+ },
+ {
+  "name": "Monash University",
+  "score": 88,
+  "safe_harbor": "partial",
+  "policy": "https://www.monash.edu/cybersecurity/about/mon-csirt",
+  "email": "cyberteam+disclosure@monash.edu",
+  "langs": "english"
+ },
+ {
+  "name": "Definity Inc.",
+  "score": 83,
+  "safe_harbor": "partial",
+  "policy": "https://definityinc.com/bug-bounty-program/",
+  "email": "security@definityinc.com",
+  "langs": "en"
+ },
+ {
+  "name": "ALSCO",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://alscotoday.com/go/bug",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "AlwaysData",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://www.alwaysdata.com/en/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "CareEvolution",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://careevolution.com/trust/security-research/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "CloudCannon",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://cloudcannon.com/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Coinbase",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://coinbase.com/whitehat",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "FanDuel",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://www.fanduel.com/security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Github",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://bounty.github.com/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "ImmutableSoft",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://immutablesoft.github.io/ImmutableEcosystem/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Kaspersky",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://support.kaspersky.com/vulnerability",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Kubernetes",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://kubernetes.io/security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Livesport",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "PayTm",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://bugbounty.paytm.com/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Personal Capital",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://www.personalcapital.com/responsible-disclosure/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Riot Games",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "http://www.riotgames.com/riot-games-security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Shopify",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://bugbounty.shopify.com",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Silvergoldbull",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://silvergoldbull.com/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Staked",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://staked.us/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "TTS",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://github.com/18F/vulnerability-disclosure-policy/blob/master/vulnerability-disclosure-policy.md",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Tron Foundation",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://tron.network/findBug",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Upserve",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://upserve.com/security/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Zilliqa",
+  "score": 80,
+  "safe_harbor": "full",
+  "policy": "https://dev.zilliqa.com/docs/contributors/contribute-bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "24sessions",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.24sessions.com/responsible-disclosure",
+  "email": "security@24sessions.com",
+  "langs": ""
+ },
+ {
+  "name": "Abn Amro",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html",
+  "email": "responsible.disclosure@nl.abnamro.com",
+  "langs": ""
+ },
+ {
+  "name": "Alibaba",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://security.alibaba.com/",
+  "email": "security@service.alibaba.com",
+  "langs": ""
+ },
+ {
+  "name": "Aliexpress",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://security.alibaba.com/",
+  "email": "security@service.alibaba.com",
+  "langs": ""
+ },
+ {
+  "name": "Augur",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://augur.net/blog/v2-bug-bounty/",
+  "email": "bounty@augur.net",
+  "langs": ""
+ },
+ {
+  "name": "Bitpay",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-",
+  "email": "disclosure@bitpay.com",
+  "langs": ""
+ },
+ {
+  "name": "Bitwala",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.bitwala.com/security/",
+  "email": "security@bitwala.com",
+  "langs": ""
+ },
+ {
+  "name": "Bose",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://global.bose.com/en_us/product_security_vulnerability_response.html",
+  "email": "privacyandsecurity@bose.com",
+  "langs": ""
+ },
+ {
+  "name": "Bunq",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.bunq.com/assets/media/legal/en/20161114_Responsible_Disclosure_Policy_EN.pdf",
+  "email": "responsible-disclosure@bunq.com",
+  "langs": ""
+ },
+ {
+  "name": "DPD",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://getdpd.com/security/",
+  "email": "security@dpd.zendesk.com",
+  "langs": ""
+ },
+ {
+  "name": "Fair",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.fair.com/bug-bounty",
+  "email": "security@fair.com",
+  "langs": ""
+ },
+ {
+  "name": "Heroku",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.heroku.com/policy/security",
+  "email": "bugbountymanager@salesforce.com",
+  "langs": ""
+ },
+ {
+  "name": "IOTA",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://github.com/iotaledger/iota-java/blob/dev/.github/SECURITY.md",
+  "email": "security@iota.org",
+  "langs": ""
+ },
+ {
+  "name": "Independer",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.independer.nl/algemeen/info/responsible-disclosure.aspx",
+  "email": "beveiliging@independer.nl",
+  "langs": ""
+ },
+ {
+  "name": "Jackal Protocol",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://jackaldao.medium.com/announcement-jackal-bug-bounty-program-31d4e03ab7e2",
+  "email": "security@jackallabs.io",
+  "langs": ""
+ },
+ {
+  "name": "JetBrains",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.jetbrains.com/legal/terms/coordinated-disclosure.html",
+  "email": "security@jetbrains.com",
+  "langs": ""
+ },
+ {
+  "name": "Leetcode",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://leetcode.com/bugbounty/",
+  "email": "support@leetcode.com",
+  "langs": ""
+ },
+ {
+  "name": "LoginRadius",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.loginradius.com/bug-bounty/",
+  "email": "security@loginradius.com",
+  "langs": ""
+ },
+ {
+  "name": "Medium",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program",
+  "email": "security@medium.com",
+  "langs": ""
+ },
+ {
+  "name": "NCSC-NL",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.ncsc.nl/security",
+  "email": "cert@ncsc.nl",
+  "langs": ""
+ },
+ {
+  "name": "NWB Bank",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.nwbbank.com/en/responsible-disclosure",
+  "email": "info@nwbbank.com",
+  "langs": ""
+ },
+ {
+  "name": "Online Seminar",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.onlineseminar.com/security/",
+  "email": "security@onlineseminar.nl",
+  "langs": ""
+ },
+ {
+  "name": "PC Extreme",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.pcextreme.com/policies/responsible-disclosure",
+  "email": "security@pcextreme.nl",
+  "langs": ""
+ },
+ {
+  "name": "Polar SSL",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://tls.mbed.org/bug-bounty-program",
+  "email": "support.mbedtls@arm.com",
+  "langs": ""
+ },
+ {
+  "name": "Range",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.range.co/security/bounty",
+  "email": "security@range.co",
+  "langs": ""
+ },
+ {
+  "name": "Simple",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.simple.com/policies/security",
+  "email": "security@simple.com",
+  "langs": ""
+ },
+ {
+  "name": "Snyk",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://snyk.io/docs/security",
+  "email": "report@snyk.io",
+  "langs": ""
+ },
+ {
+  "name": "SolarEdge",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.solaredge.com/us/cyber-security-policy",
+  "email": "HWBugBounty@solaredge.com",
+  "langs": ""
+ },
+ {
+  "name": "Spokeo",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.spokeo.com/bug-bounty",
+  "email": "security@spokeo.com",
+  "langs": ""
+ },
+ {
+  "name": "Spreaker",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.spreaker.com/security",
+  "email": "security@spreaker.com",
+  "langs": ""
+ },
+ {
+  "name": "Studo",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://studo.com/at/security",
+  "email": "security@moshbit.com",
+  "langs": ""
+ },
+ {
+  "name": "VI Company",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.vicompany.nl/legal/responsible-disclosure",
+  "email": "support@vicompany.nl",
+  "langs": ""
+ },
+ {
+  "name": "Wagwalking",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://wagwalking.com/responsible-disclosure",
+  "email": "security@wagwalking.com",
+  "langs": ""
+ },
+ {
+  "name": "Wefact",
+  "score": 78,
+  "safe_harbor": "partial",
+  "policy": "https://www.wefact.nl/security/",
+  "email": "helpdesk@wefact.nl",
+  "langs": ""
+ },
+ {
+  "name": "Canva",
+  "score": 73,
+  "safe_harbor": "partial",
+  "policy": "https://www.canva.com/security/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "NOWPayments",
+  "score": 73,
+  "safe_harbor": "partial",
+  "policy": "https://nowpayments.io/doc/NOWPayments_BugBounty_program.pdf",
+  "email": "",
+  "langs": "English"
+ },
+ {
+  "name": "Debricked",
+  "score": 70,
+  "safe_harbor": "",
+  "policy": "https://debricked.com/report-a-vulnerability/",
+  "email": "security@debricked.com",
+  "langs": "en"
+ },
+ {
+  "name": "Ethereum Foundation",
+  "score": 70,
+  "safe_harbor": "",
+  "policy": "https://bounty.ethereum.org/",
+  "email": "security@ethereum.org",
+  "langs": "en"
+ },
+ {
+  "name": "Qualcomm",
+  "score": 70,
+  "safe_harbor": "none",
+  "policy": "https://www.qualcomm.com/company/product-security/report-a-bug",
+  "email": "product-security@qualcomm.com",
+  "langs": "English/German/Chinese/Russian"
+ },
+ {
+  "name": "Antavo Loyalty Management Platform",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://www.hacktify.eu/en/public-programs/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Assuring Medical Apps",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://digitalhealthcompliance.com/disclosure-en/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "City-Data.com",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "http://www.city-data.com/bug-bounty.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "DRACOON",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://security.dracoon.com",
+  "email": "",
+  "langs": "en"
+ },
+ {
+  "name": "Deribit",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://www.deribit.com/pages/information/bug-bounty-program",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "JumpleAd",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://jumplead.com/about/security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Kiteworks",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://security.kiteworks.com",
+  "email": "",
+  "langs": "en"
+ },
+ {
+  "name": "One Plus",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Productboard",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://www.productboard.com/product/security/#application-security",
+  "email": "",
+  "langs": "en"
+ },
+ {
+  "name": "Ricoh",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://www.ricoh.ca/en/about-us/vulnerability-disclosure-policy",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Trezor",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://trezor.io/security/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Walmart",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://corporate.walmart.com/privacy-security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "WeTransfer",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://wetransfer.com/legal/disclosure",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "YouTube",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://g.co/vrp",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Zaful",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://www.zaful.com/report-security-issues",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "ownCloud",
+  "score": 68,
+  "safe_harbor": "partial",
+  "policy": "https://security.owncloud.com",
+  "email": "",
+  "langs": "en"
+ },
+ {
+  "name": "Eset",
+  "score": 65,
+  "safe_harbor": "none",
+  "policy": "https://www.eset.com/int/security-vulnerability-reporting/",
+  "email": "security@eset.com",
+  "langs": ""
+ },
+ {
+  "name": "Fastmail",
+  "score": 65,
+  "safe_harbor": "none",
+  "policy": "https://www.fastmail.com/bug-bounty/",
+  "email": "security@fastmailteam.com",
+  "langs": "en"
+ },
+ {
+  "name": "Flow",
+  "score": 65,
+  "safe_harbor": "",
+  "policy": "https://flow.com/flow-responsible-disclosure",
+  "email": "security@onflow.org",
+  "langs": ""
+ },
+ {
+  "name": "Halodoc",
+  "score": 65,
+  "safe_harbor": "",
+  "policy": "https://www.halodoc.com/security",
+  "email": "security@halodoc.com",
+  "langs": ""
+ },
+ {
+  "name": "Plisio",
+  "score": 65,
+  "safe_harbor": "",
+  "policy": "https://plisio.net/bug-bounty",
+  "email": "support@plisio.net",
+  "langs": ""
+ },
+ {
+  "name": "Samsung Mobile",
+  "score": 65,
+  "safe_harbor": "none",
+  "policy": "https://security.samsungmobile.com/securityReporting.smsb",
+  "email": "mobile.security@samsung.com",
+  "langs": ""
+ },
+ {
+  "name": "web3 foundation",
+  "score": 65,
+  "safe_harbor": "",
+  "policy": "https://web3.foundation/security-report/",
+  "email": "security-report@web3.foundation",
+  "langs": ""
+ },
+ {
+  "name": "zkSync",
+  "score": 65,
+  "safe_harbor": "",
+  "policy": "https://zksync.io/dev/bug-bounty.html",
+  "email": "security@zksync.io",
+  "langs": ""
+ },
+ {
+  "name": "0x",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.0x.org/developer-resources/bounties",
+  "email": "security@0x.org",
+  "langs": ""
+ },
+ {
+  "name": "3DS OUTSCALE",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://en.outscale.com/reporting-vulnerabilities/",
+  "email": "bugbounty@outscale.com",
+  "langs": ""
+ },
+ {
+  "name": "ARM mBed",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://tls.mbed.org/c-library-bug-bounty-program",
+  "email": "Support.mbedtls@arm.com",
+  "langs": ""
+ },
+ {
+  "name": "Accredible",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.accredible.com/white_hat/",
+  "email": "security@accredible.com",
+  "langs": ""
+ },
+ {
+  "name": "Across Protocol",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.across.to/v/developer-docs/additional-info/bug-bounty",
+  "email": "bugs@umaproject.org",
+  "langs": ""
+ },
+ {
+  "name": "Ahold Delhaize",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.aholddelhaize.com/en/security/",
+  "email": "ad.itsecurity.group@aholddelhaize.com",
+  "langs": ""
+ },
+ {
+  "name": "Air Miles",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.airmiles.nl/responsible-disclosure",
+  "email": "security.privacy@airmiles.nl",
+  "langs": ""
+ },
+ {
+  "name": "AirSwap",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7",
+  "email": "bounty@airswap.io",
+  "langs": ""
+ },
+ {
+  "name": "AirVPN",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://airvpn.org/security_policy/",
+  "email": "security@airvpn.org",
+  "langs": ""
+ },
+ {
+  "name": "Apache",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.apache.org/security/",
+  "email": "security@apache.org",
+  "langs": ""
+ },
+ {
+  "name": "Apache httpd",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.apache.org/security/",
+  "email": "security@apache.org",
+  "langs": ""
+ },
+ {
+  "name": "Apple",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://developer.apple.com/security-bounty/",
+  "email": "product-security@apple.com",
+  "langs": ""
+ },
+ {
+  "name": "Aqua Security",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.aquasec.com/trust/security/responsible-disclosure-program/",
+  "email": "psirt@aquasec.com",
+  "langs": ""
+ },
+ {
+  "name": "Aragon",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://blog.aragon.org/aragon-network-bug-bounty/",
+  "email": "security@aragon.one",
+  "langs": ""
+ },
+ {
+  "name": "Ark",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://ark.io/blog/ark-development-and-security-bounty-program-arkio-blog",
+  "email": "security@ark.io",
+  "langs": ""
+ },
+ {
+  "name": "Artsy",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.artsy.net/security",
+  "email": "security@artsy.net",
+  "langs": ""
+ },
+ {
+  "name": "Asana",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://asana.com/bounty",
+  "email": "security@asana.com",
+  "langs": ""
+ },
+ {
+  "name": "Avira",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.avira.com/en/support-vulnerability",
+  "email": "vulnerabilities@avira.com",
+  "langs": ""
+ },
+ {
+  "name": "Azimo",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://azimo.com/en/lp/responsible-disclosure",
+  "email": "security@azimo.com",
+  "langs": ""
+ },
+ {
+  "name": "BitMEX",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.bitmex.com/app/security",
+  "email": "support@bitmex.com",
+  "langs": ""
+ },
+ {
+  "name": "Bitcoin Gold",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://github.com/BTCGPU/Developer-Portal/blob/master/responsible-disclosure.md",
+  "email": "admin@bitcoingold.org",
+  "langs": ""
+ },
+ {
+  "name": "Bitgo",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.bitgo.com/bug-bounty",
+  "email": "bugbounty@bitgo.com",
+  "langs": ""
+ },
+ {
+  "name": "Bitsoffreedom",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure-en/",
+  "email": "security@bof.nl",
+  "langs": ""
+ },
+ {
+  "name": "Blade Storm",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://bladestorm.zendesk.com/hc/en-us/articles/360010393497-Bug-Bounty-Program",
+  "email": "security@bladestorm.org",
+  "langs": ""
+ },
+ {
+  "name": "Classdojo",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.classdojo.com/securitydisclosureprogram/",
+  "email": "security@classdojo.com",
+  "langs": ""
+ },
+ {
+  "name": "Clause",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://clause.io/security",
+  "email": "security@clause.io",
+  "langs": ""
+ },
+ {
+  "name": "Clenergy",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://clenergy.com/de/cyber-security-policy/?lang=en",
+  "email": "HWBugBounty@Clenergy.com",
+  "langs": ""
+ },
+ {
+  "name": "CoinJar",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.coinjar.com/bounty",
+  "email": "security@coinjar.com",
+  "langs": ""
+ },
+ {
+  "name": "Coinpayments",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.coinpayments.net/help-bug-bounty",
+  "email": "security@coinpayments.net",
+  "langs": ""
+ },
+ {
+  "name": "DeNederlandscheBank",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.dnb.nl/en/responsible-disclosure/index.jsp",
+  "email": "cvd@dnb.nl",
+  "langs": ""
+ },
+ {
+  "name": "Defibox",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://support.newdex.net/hc/en-us/articles/360046715092-Defibox-launches-bug-bounty-program-officially",
+  "email": "bounty@defibox.io",
+  "langs": ""
+ },
+ {
+  "name": "DeskPro",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.deskpro.com/security/responsible-disclosure/",
+  "email": "security@deskpro.com",
+  "langs": ""
+ },
+ {
+  "name": "Deutsche Telekom",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.telekom.com/en/corporate-responsibility/data-protection-data-security/security/details/closing-security-gaps-360054",
+  "email": "bugbounty@t-mobile.cz",
+  "langs": ""
+ },
+ {
+  "name": "Dozuki",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://help.dozuki.com/Info/Responsible_Disclosure",
+  "email": "security@ifixit.com",
+  "langs": ""
+ },
+ {
+  "name": "DragonEx",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://dragonex.zendesk.com/hc/en-us/articles/360036938832-BUG-Bounty-Program",
+  "email": "service@dragonex.io",
+  "langs": ""
+ },
+ {
+  "name": "ENS",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.ens.domains/bug-bounty-program",
+  "email": "bugs@ens.domains",
+  "langs": ""
+ },
+ {
+  "name": "Eligible",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://eligible.com/responsible_disclosure_program",
+  "email": "security@eligible.com",
+  "langs": ""
+ },
+ {
+  "name": "Emma",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://myemma.com/trust/report-a-vulnerability/",
+  "email": "responsibledisclosure@eneco.com",
+  "langs": ""
+ },
+ {
+  "name": "Etherscan",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://etherscan.io/bugbounty",
+  "email": "info@EtherScan.io",
+  "langs": ""
+ },
+ {
+  "name": "Eurid",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://eurid.eu/lv/other-infomation/eurid-responsible-disclosure-policy/",
+  "email": "security.office@eurid.eu",
+  "langs": ""
+ },
+ {
+  "name": "F Secure",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.f-secure.com/en/business/programs/vulnerability-reward-program",
+  "email": "security@f-secure.com",
+  "langs": ""
+ },
+ {
+  "name": "Filecoin",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://security.filecoin.io/bug-bounty/",
+  "email": "security@filecoin.org",
+  "langs": ""
+ },
+ {
+  "name": "Gamma",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure",
+  "email": "security-alert@intergamma.nl",
+  "langs": ""
+ },
+ {
+  "name": "Gcore",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://gcore.com/bug-bounty-program/",
+  "email": "bugbounty@gcore.com",
+  "langs": "en"
+ },
+ {
+  "name": "Gitcoin",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.gitcoin.co/mk_securitybounty/",
+  "email": "engineering@gitcoin.co",
+  "langs": ""
+ },
+ {
+  "name": "Hellosign",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.hellosign.com/trust/security",
+  "email": "security@hellosign.com",
+  "langs": ""
+ },
+ {
+  "name": "Hex-Rays",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.hex-rays.com/bugbounty/",
+  "email": "bugbounty@hex-rays.com",
+  "langs": ""
+ },
+ {
+  "name": "Hunter.io",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://hunter.io/security-bounty-program",
+  "email": "support@hunter.io",
+  "langs": ""
+ },
+ {
+  "name": "ING NL",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.ing.nl/de-ing/veilig-bankieren/fraude-melden/meldpunt-kwetsbaarheden/index.html",
+  "email": "responsible-disclosure@ing.com",
+  "langs": ""
+ },
+ {
+  "name": "Idena",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.idena.io/contribute#contribute-3-1",
+  "email": "info@idena.io",
+  "langs": ""
+ },
+ {
+  "name": "Ing",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.ing.com/ING.com-Security.htm",
+  "email": "responsible-disclosure@ing.com",
+  "langs": ""
+ },
+ {
+  "name": "Instructure",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.instructure.com/canvas/blog/instructures-proven-security-vulnerability-disclosure-program",
+  "email": "security@instructure.com",
+  "langs": ""
+ },
+ {
+  "name": "Intel",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.intel.com/content/www/us/en/security-center/default.html",
+  "email": "secure@intel.com",
+  "langs": ""
+ },
+ {
+  "name": "Kissflow",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://kissflow.com/responsible-disclosure/",
+  "email": "security@kissflow.com",
+  "langs": ""
+ },
+ {
+  "name": "Kraken",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.kraken.com/security/bug-bounty",
+  "email": "bugbounty@kraken.com",
+  "langs": ""
+ },
+ {
+  "name": "LayerZero",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://layerzero.gitbook.io/docs/bug-bounty/bug-bounty-program",
+  "email": "bounty@layerzerolabs.org",
+  "langs": ""
+ },
+ {
+  "name": "Liquid Web",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.liquidweb.com/about-us/policies/bug-bounty-program/",
+  "email": "bugbounty@liquidweb.com",
+  "langs": ""
+ },
+ {
+  "name": "MEV-Boost",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://github.com/flashbots/mev-boost/blob/main/SECURITY.md",
+  "email": "security@flashbots.net",
+  "langs": ""
+ },
+ {
+  "name": "Malwarebytes",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.malwarebytes.org/secure/",
+  "email": "bug-bounty@malwarebytes.com",
+  "langs": ""
+ },
+ {
+  "name": "Mega.co.nz",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://mega.co.nz/#blog_6",
+  "email": "bugs@mega.co.nz",
+  "langs": ""
+ },
+ {
+  "name": "Multichain",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.multichain.org/security/bug-bounty",
+  "email": "security@multichain.org",
+  "langs": ""
+ },
+ {
+  "name": "National Cyber Security Center (Netherlands)",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.ncsc.nl/security",
+  "email": "ert@ncsc.nl",
+  "langs": ""
+ },
+ {
+  "name": "Nginx",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://nginx.org/en/security_advisories.html",
+  "email": "security-alert@nginx.org",
+  "langs": ""
+ },
+ {
+  "name": "Offensive Security",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.offensive-security.com/bug-bounty-program/",
+  "email": "security@offensive-security.com",
+  "langs": ""
+ },
+ {
+  "name": "Olark",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "http://www.olark.com/customer/portal/articles/1237352",
+  "email": "support+security@olark.com",
+  "langs": ""
+ },
+ {
+  "name": "OpenSSL",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.openssl.org/community/#securityreports",
+  "email": "openssl-security@openssl.org",
+  "langs": ""
+ },
+ {
+  "name": "PHP",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://bugs.php.net/report.php?bug_type=Security",
+  "email": "security@php.net",
+  "langs": ""
+ },
+ {
+  "name": "Palantir",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.palantir.com/responsible-disclosure/",
+  "email": "cirt@palantir.com",
+  "langs": ""
+ },
+ {
+  "name": "Parity Technologies",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://www.parity.io/bug-bounty/",
+  "email": "bugbounty@parity.io",
+  "langs": ""
+ },
+ {
+  "name": "PasteCoin",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.pastecoin.com/bug_bounty",
+  "email": "support@pastecoin.com",
+  "langs": ""
+ },
+ {
+  "name": "Pathao",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://pathao.com/bug-bounty/",
+  "email": "security@pathao.com",
+  "langs": ""
+ },
+ {
+  "name": "Perl",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION",
+  "email": "perl5-security-report@perl.org",
+  "langs": ""
+ },
+ {
+  "name": "Pon Cat",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.pon-cat.com/en/responsible-disclosure",
+  "email": "rd@pon.com",
+  "langs": ""
+ },
+ {
+  "name": "Prezi",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://bugbounty.prezi.com/",
+  "email": "security@infogr.am",
+  "langs": ""
+ },
+ {
+  "name": "Proof Of Humanity",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://github.com/Proof-Of-Humanity/Proof-Of-Humanity/issues/54",
+  "email": "clement@kleros.io",
+  "langs": ""
+ },
+ {
+  "name": "ProtonMail",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://protonmail.com/blog/responsible-vulnerability-disclosure/",
+  "email": "security@protonmail.com",
+  "langs": ""
+ },
+ {
+  "name": "Python",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.python.org/news/security/",
+  "email": "security@python.org",
+  "langs": ""
+ },
+ {
+  "name": "Qtrade",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://qtrade.io/bug_bounty",
+  "email": "security@qtrade.io",
+  "langs": ""
+ },
+ {
+  "name": "Quandency",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "http://support.quadency.com/en/articles/2869964-bug-bounty-program",
+  "email": "security@quadency.com",
+  "langs": ""
+ },
+ {
+  "name": "QuantStamp",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://quantstamp.com/legal/responsible-disclosure",
+  "email": "security@quantstamp.com",
+  "langs": ""
+ },
+ {
+  "name": "Ripple",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://ripple.com/bug-bounty/",
+  "email": "bugs@ripple.com",
+  "langs": ""
+ },
+ {
+  "name": "SNS Bank",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.devolksbank.nl/veiligheid.html",
+  "email": "responsible-disclosure@devolksbank.nl",
+  "langs": ""
+ },
+ {
+  "name": "Scraping Hub",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://scrapinghub.com/responsible-disclosure-policy/",
+  "email": "bughunt@scrapinghub.com",
+  "langs": ""
+ },
+ {
+  "name": "Secure Cyber Future",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.securecyberfuture.com/responsible-disclosure",
+  "email": "contact@securecyberfuture.com",
+  "langs": ""
+ },
+ {
+  "name": "Selz",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://help.selz.com/article/217-security-escalation",
+  "email": "security@selz.com",
+  "langs": ""
+ },
+ {
+  "name": "SerenityOS",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.serenityos.org/bounty/",
+  "email": "kling@serenityos.org",
+  "langs": ""
+ },
+ {
+  "name": "Shape Security",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.shapesecurity.com/report-a-vulnerability",
+  "email": "security@shapesecurity.com",
+  "langs": ""
+ },
+ {
+  "name": "Shapeshift",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://corp.shapeshift.io/responsible-disclosure-program/",
+  "email": "security@shapeshift.io",
+  "langs": ""
+ },
+ {
+  "name": "SignalFX",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.signalfx.com/trust/security/responsible-disclosure",
+  "email": "security@signalfx.com",
+  "langs": ""
+ },
+ {
+  "name": "Smartling",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy",
+  "email": "itsec@smartling.com",
+  "langs": ""
+ },
+ {
+  "name": "Solana",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://github.com/solana-labs/solana/security/policy",
+  "email": "security@solana.com",
+  "langs": ""
+ },
+ {
+  "name": "Splendid Data",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.splendiddata.com/responsible-disclosure-policy/",
+  "email": "security-alert@splendiddata.com",
+  "langs": ""
+ },
+ {
+  "name": "StarLeaf",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.starleaf.com/c/bug-bounty-program/",
+  "email": "bugbounty@starleaf.com",
+  "langs": ""
+ },
+ {
+  "name": "Stellar",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.stellar.org/bug-bounty-program/",
+  "email": "security@stellar.org",
+  "langs": ""
+ },
+ {
+  "name": "Stripe",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://stripe.com/docs/security/stripe",
+  "email": "security@stripe.com",
+  "langs": ""
+ },
+ {
+  "name": "Swisscom",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
+  "email": "bug.bounty@swisscom.com",
+  "langs": ""
+ },
+ {
+  "name": "Synology",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+  "email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
+  "langs": ""
+ },
+ {
+  "name": "Tarsnap",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.tarsnap.com/bugbounty.html",
+  "email": "cperciva@tarsnap.com",
+  "langs": ""
+ },
+ {
+  "name": "Telekom",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.telekom.com/en/corporate-responsibility/data-protection-data-security/security/security/closing-security-gaps-360054",
+  "email": "bugbounty@t-mobile.cz",
+  "langs": ""
+ },
+ {
+  "name": "TradingView",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.tradingview.com/bounty/",
+  "email": "security@tradingview.com",
+  "langs": ""
+ },
+ {
+  "name": "United Airlines",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://www.united.com/web/en-US/content/contact/bugbounty.aspx",
+  "email": "bugbounty@united.com",
+  "langs": ""
+ },
+ {
+  "name": "UsabilityHub",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://app.usabilityhub.com/security/responsible_disclosure",
+  "email": "security@usabilityhub.com",
+  "langs": ""
+ },
+ {
+  "name": "VPNArea",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://vpnarea.com/front/home/bugbounty",
+  "email": "support@vpnarea.com",
+  "langs": ""
+ },
+ {
+  "name": "Wickr",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://wickr.com/security/bug-bounty/",
+  "email": "bugbounty@wickr.com",
+  "langs": ""
+ },
+ {
+  "name": "Zapier",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://zapier.com/engineering/bug-bounty-program/",
+  "email": "security@zapier.com",
+  "langs": ""
+ },
+ {
+  "name": "cPanel",
+  "score": 60,
+  "safe_harbor": "none",
+  "policy": "https://cpanel.net/cpanel-security-bounty-program/",
+  "email": "security@cpanel.net",
+  "langs": ""
+ },
+ {
+  "name": "elmah.io",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.elmah.io/vulnerability-disclosure-program/",
+  "email": "info@elmah.io",
+  "langs": ""
+ },
+ {
+  "name": "intl.nothing.tech",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://intl.nothing.tech/pages/vulnerability-report",
+  "email": "g_feedback@nothing.tech",
+  "langs": "English"
+ },
+ {
+  "name": "szns",
+  "score": 60,
+  "safe_harbor": "",
+  "policy": "https://docs.szns.io/smart-contracts/bug-bounty",
+  "email": "security@szns.io",
+  "langs": ""
+ },
+ {
+  "name": "Grafana",
+  "score": 55,
+  "safe_harbor": "",
+  "policy": "https://github.com/grafana/bugbounty",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "redstorm.io",
+  "score": 55,
+  "safe_harbor": "",
+  "policy": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+  "email": "",
+  "langs": "English, Indonesian"
+ },
+ {
+  "name": "23andme",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.23andme.com/security-report/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "AT&T",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bugbounty.att.com/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Actility",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.actility.com/security/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Android",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.google.com/about/appsecurity/android-rewards/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Asterisk",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Avast!",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.avast.com/bug-bounty",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Backblaze",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.backblaze.com/security.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Bime",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.zendesk.com/company/policies-procedures/#responsible-disclosure-policy",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Bitski",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.bitski.com/bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Blogger",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.google.com/about/appsecurity/reward-program/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Bytedance",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://security.bytedance.com/media/score-standard/Vulnerability_Rewards_Program.pdf",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Campaign Monitor",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.campaignmonitor.com/trust/report-a-vulnerability/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Chameleon",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.trychameleon.com/security/disclosure",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "DJI",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://security.dji.com/policy?lang=en_US",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Decred",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bounty.decred.org/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Dentrix",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.dentrix.com/support/data-security/bug-bounty-program",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "FUSION",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.fusion.org/developers/bug-bounty#bugs",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Facebook",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.facebook.com/whitehat",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Ferm Rotterdam",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://ferm-rotterdam.nl/nl/responsible-disclosure-statement",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "FloorDAO",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://docs.floor.xyz/v/en/protocol/bug-bounty",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Frax Finance",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://docs.frax.finance/smart-contracts/miscellaneous",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Ghostscript",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://ghostscript.com/Bug_bounty_program.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Goldman Sachs",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.goldmansachs.com/privacy-and-cookies/global-privacy-policy.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Google",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.google.com/about/appsecurity/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Google Chrome",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.google.com/about/appsecurity/chrome-rewards/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Google PRP",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.google.com/about/appsecurity/patch-rewards/index.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "HitBTC",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://hitbtc.com/bug-report",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "InfStones",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "IntegraXor (SCADA)",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "LINE",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bugbounty.linecorp.com/en/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Lisk",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://lisk.io/bug-bounty-program",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Liveclicker",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.liveclicker.com/trust/report-a-vulnerability/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Lyft",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.lyft.com/security",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Majid Al Futtaim",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "ManageWP",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://managewp.com/white-hat-reward",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Marktplaats",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.marktplaats.nl/i/help/veilig-en-succesvol/responsible-disclosure-program.dot.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Massachusetts Institute of Technology",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bounty.mit.edu/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "MicroStrategy",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.microstrategy.com/us/bug-bounty-program",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Monetha",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.monetha.io/bounty",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "MuJS",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://mujs.com/security.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Naver Whale",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "http://bugbounty.whale.naver.com",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "OLAcabs",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.olacabs.com/whitehat",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Orkut",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "http://www.google.com/about/appsecurity/reward-program/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Parabol",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.parabol.co/security-disclosure",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Paypal",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.paypal.com/us/webapps/mpp/security-tools/reporting-security-issues",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Ping",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.pingidentity.com/en/company/security-at-ping-identity.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Qiwi",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.qiwi.ru/page/hack.action",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Qmail",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://cr.yp.to/qmail/guarantee.html",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "RSK",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://developers.rsk.co/contribute/bug-bounty-program/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Research Gate",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://explore.researchgate.net/display/support/Security+and+vulnerability",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Sailthru",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.sailthru.com/trust/report-a-vulnerability/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Samsung SmartTV",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://samsungtvbounty.com/ReportBug.aspx",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "SendSafely",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.sendsafely.com/security/bug-bounty",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Slack",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://slack.com/report-vulnerability",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Spotify",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.spotify.com/us/bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Starbucks",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.starbucks.com/whitehat",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Telegram",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://telegram.org/faq#q-what-if-my-hacker-friend-says-they-could-decipher-telegram-mes",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Tencent",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "http://en.security.tencent.com/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Tokopedia",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bounty.tokopedia.net/rules",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Tumblr",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Ubiquiti - Aside program to the current at HackerOne",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://ui.com/security/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Udemy",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://support.udemy.com/hc/en-us/articles/229232627-Report-a-Security-Vulnerability",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Vultr",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.vultr.com/bug-bounty/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Wamba",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "http://corp.wamba.com/en/developer/security/#form",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Wordfence Intelligence",
+  "score": 50,
+  "safe_harbor": "",
+  "policy": "https://www.wordfence.com/threat-intel/bug-bounty-program/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Yammer",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://technet.microsoft.com/en-us/security/dn800983",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Yandex",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://yandex.com/bugbounty/report/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Zendesk",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://www.zendesk.de/company/policies-procedures/responsible-disclosure-policy/",
+  "email": "",
+  "langs": ""
+ },
+ {
+  "name": "Zoho",
+  "score": 50,
+  "safe_harbor": "none",
+  "policy": "https://bugbounty.zoho.com/bb/info#guide",
+  "email": "",
+  "langs": ""
+ }
+]

@@ -1,0 +1,5 @@
+{
+  "what": "Paths the loop needs that are not inside this repository. A gate that needs one of these exits 3 CANNOT CHECK naming the path it looked for; it never passes and never skips silently.",
+  "voice_archive": "",
+  "_voice_archive_note": "The checkout of Tawffik/owner-words that holds VOICE-ARCHIVE/. One configured path, not a clone the loop keeps: a second copy of the archive drifts, and then somebody has to decide which one is real. Set it on the machine that runs the loop."
+}

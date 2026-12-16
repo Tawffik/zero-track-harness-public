@@ -1,0 +1,93 @@
+name: capture
+
+# Manual, not scheduled. The point of the cron was that a recording runs when no
+# session is open: every 6 hours at :17 past, off the hour so it does not queue
+# behind the estate's other jobs.
+#
+# Disabled 2026-12-15. It was live and it never once ran: every fire recorded in
+# this repository failed with zero steps, because the repository has no runner, so
+# the job never started a step and no recording was made - 2026-12-10T03:15Z
+# through 2026-12-15T14:03Z, every fire, failure, steps=0. A schedule that cannot
+# fire is a claim in the repository that the work happens by itself, which is the
+# same sentence as a green gate that never ran. Re-enable on a repository with a
+# recorded runner, and record here that it has one.
+on:
+  # schedule:
+  #   - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # ffmpeg (which brings ffprobe) and tesseract are real dependencies of the harness
+      # (vh/compose.py, vh/verify.py). A runner has neither, and without them the run
+      # dies with FileNotFoundError: 'ffprobe'. They are declared here and in the README.
+      - name: Install ffmpeg, ffprobe and tesseract
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg tesseract-ocr
+
+      - name: Install the harness dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright pillow numpy mitmproxy
+          python -m playwright install ffmpeg
+
+      - name: Record
+        id: record
+        working-directory: tools/video-harness
+        run: |
+          python run.py --steps steps/selftest-demo.json --out out/_selftest/demo
+
+      - name: Name the artifacts and print their keys
+        id: keys
+        working-directory: tools/video-harness
+        run: |
+          python - <<'PY'
+          import hashlib, json, os
+          out = "out/_selftest/demo"
+          run = os.environ["GITHUB_RUN_ID"]
+          keys = {}
+          for name in ("demo.mp4", "proxy.jsonl", "proxy_summary.json", "manifest.json"):
+              p = os.path.join(out, name)
+              if not os.path.exists(p):
+                  continue
+              h = hashlib.sha256(open(p, "rb").read()).hexdigest()
+              key = "evidence/actions-%s/%s" % (run, name)
+              keys[key] = {"sha256": h, "bytes": os.path.getsize(p)}
+          json.dump(keys, open("store-keys.json", "w"), indent=2)
+          print(json.dumps(keys, indent=2))
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capture-${{ github.run_id }}
+          path: |
+            tools/video-harness/out/_selftest/demo/demo.mp4
+            tools/video-harness/out/_selftest/demo/proxy.jsonl
+            tools/video-harness/out/_selftest/demo/proxy_summary.json
+            tools/video-harness/out/_selftest/demo/manifest.json
+            tools/video-harness/store-keys.json
+          retention-days: 14
+
+# The last mile is deliberate. This runner has no `tools` CLI, so it cannot
+# write to the store itself. It publishes the artifacts plus store-keys.json,
+# and the runtime side ingests them under those keys. A workflow that pretended
+# to upload to Drive would need a Drive credential in repo secrets, which is
+# exactly the thing the store design exists to avoid.

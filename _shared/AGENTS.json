@@ -1,0 +1,497 @@
+{
+ "schema": "zt-agents/1",
+ "generated_at": "2026-12-16T00:41:01+02:00",
+ "source": "tools tasks list --with-cost --json: the scheduler's own answer, not a file read from memory",
+ "counts": {
+  "agents": 21,
+  "live": 21,
+  "with_wake": 9,
+  "without_wake": 12
+ },
+ "agents": [
+  {
+   "agent_id": "agent-01M9XPXHKPBK1V6V5BZ3V2AGBB",
+   "name": "Add email-normalisation ATO skill",
+   "kind": "task",
+   "live": true,
+   "model_mode": "fast",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "2026-12-16T20:39:47Z",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M869HD23HZ0C65SSFWXK74QP",
+   "name": "Agent mail notification manager",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": true,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9XD8TSWHFWY9PE24RE1T89K",
+   "name": "asset-delta",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-16T01:29:15Z",
+     "summary": "recurring every 360 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 3:29:15 AM EET)",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XD8SW71SCNHE15WYMXVX2N",
+     "owner": "agent",
+     "owner_since": "Tuesday, December 15, 2026, 7:51:10 PM EET",
+     "status": "open",
+     "title": "watcher للتغيرات في الأصول: صب دومين/سيرفس/اندبوينت جديد"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XR5FA500W1QKAVG44VANJR",
+   "name": "Bug bounty: permanent",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:45:52Z",
+     "summary": "recurring every 120 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 12:45:52 AM EET)",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9XEHZZGQ9Y6THGKJC25H61T",
+   "name": "Citation verifier",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XEHXGWWH4D9JD7GT9195DJ",
+     "owner": "agent",
+     "owner_since": "Tuesday, December 15, 2026, 8:13:37 PM EET",
+     "status": "open",
+     "title": "مدقق الاستشهادات: كل استشهاد في الريبوهات يتحل ويتأكد"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XKCVTW6V3S1NN2721SZV6J",
+   "name": "ep1 voice takes",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9XX62F4ZQY7MS1TE9FDJ098",
+   "name": "Find the Mechanism publisher",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "2026-12-16T22:29:17Z",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XVC0HQCDGR6NCQ27SW9B20",
+     "owner": "user",
+     "owner_since": "Wednesday, December 16, 2026, 12:06:47 AM EET",
+     "status": "open",
+     "title": "Video 5jf6vdJxnJk off the English channel"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XR58RTVCK7MTJ2SYD4EYRF",
+   "name": "Five error classes: make them refusable",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XCM3Q9D624CDWVJEPTMSH9",
+     "owner": "agent",
+     "owner_since": "Tuesday, December 15, 2026, 7:39:52 PM EET",
+     "status": "open",
+     "title": "تدقيق المشروع كله بالمجلدات: كل خطأ يتلقط ويتصلح ويتثبت بجيت"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XK9NT6ZPK0DNVKNWDDJFNS",
+   "name": "harness first measured run",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:38:19Z",
+     "summary": "recurring every 120 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 12:38:19 AM EET)",
+     "platform_owned": false
+    },
+    {
+     "next_fire_at": "2026-12-15T23:15:00Z",
+     "summary": "one-shot \"at(2026-12-16T01:15:00)\" in Africa/Cairo (next Wednesday, December 16, 2026, 1:15:00 AM EET), threshold 45 min",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XCM3Q9D624CDWVJEPTMSH9",
+     "owner": "agent",
+     "owner_since": "Tuesday, December 15, 2026, 7:39:52 PM EET",
+     "status": "open",
+     "title": "تدقيق المشروع كله بالمجلدات: كل خطأ يتلقط ويتصلح ويتثبت بجيت"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M869HD9DE5PSRG01R2WB14SJ",
+   "name": "Instinct-to-Instinct",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": true,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9QSQBZG0NCHPHBGHHB843F9",
+   "name": "Mechanism episodes s1 s2 s3 s7 s8 s14",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T23:30:44Z",
+     "summary": "recurring every 60 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 1:30:44 AM EET)",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9PE34HG403DCW8TQQH6K467",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 2:50:52 AM EET",
+     "status": "open",
+     "title": "Web security series: episodes built and delivered"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XGP2C2P1E3QEAYYVHM8HXD",
+   "name": "MES hunt from his kit",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9XCVKJARZ3JTG1DWZ34A67D",
+   "name": "new-programme watcher",
+   "kind": "task",
+   "live": true,
+   "model_mode": "fast",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:00:00Z",
+     "summary": "recurring \"cron(0 */6 * * ? *)\" in Africa/Cairo (next Wednesday, December 16, 2026, 12:00:00 AM EET), threshold 60 min",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XX0F1Y0VH6CDX9S76YB8N6",
+     "owner": "agent",
+     "owner_since": "Wednesday, December 16, 2026, 12:26:14 AM EET",
+     "status": "open",
+     "title": "البرامج الجديدة: كل برنامج جديد يوصل للوب في نفس اليوم"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M869HCGFD8CDN8ZFG0TVRXVV",
+   "name": "Proactive value creation",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": true,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-16T00:47:43Z",
+     "summary": "recurring every 480 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 2:47:43 AM EET)",
+     "platform_owned": true
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XX0G1616Y5X82N7D4798AN",
+     "owner": "agent",
+     "owner_since": "Wednesday, December 16, 2026, 12:26:15 AM EET",
+     "status": "open",
+     "title": "القيمة الاستباقية: كل فرصة تبقى todo بـwake مش رسالة"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9PQCHKBF7AX4DGBSVSB1MNP",
+   "name": "Re-cut Ep 7-9",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:40:00Z",
+     "summary": "one-shot \"at(2026-12-16T00:40:00)\" in Africa/Cairo (next Wednesday, December 16, 2026, 12:40:00 AM EET), threshold 12 min",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9PE34HG403DCW8TQQH6K467",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 2:50:52 AM EET",
+     "status": "open",
+     "title": "Web security series: episodes built and delivered"
+    },
+    {
+     "id": "todo-01M9QWXYHPTB2SYNC04VYDX12Y",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 4:29:25 PM EET",
+     "status": "open",
+     "title": "Ep7 delivered to the bar; z10 built as two rows"
+    },
+    {
+     "id": "todo-01M9QXK709YCYWA5JBTX7ABBZV",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 4:41:01 PM EET",
+     "status": "open",
+     "title": "Ep8 and ep9 built: card rows then take rows"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9QA553ECEE4BGEH3P3ZMQJN",
+   "name": "Series lane C: Ep5",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9PE34HG403DCW8TQQH6K467",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 2:50:52 AM EET",
+     "status": "open",
+     "title": "Web security series: episodes built and delivered"
+    },
+    {
+     "id": "todo-01M9QWXYHPTB2SYNC04VYDX12Y",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 4:29:25 PM EET",
+     "status": "open",
+     "title": "Ep7 delivered to the bar; z10 built as two rows"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9VWJS6C498W5BH8PJ0Q2N93",
+   "name": "Series lane E: Ep2 Ep3 Ep10 (continued)",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:38:30Z",
+     "summary": "recurring every 45 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 12:38:30 AM EET)",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9PE34HG403DCW8TQQH6K467",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 2:50:52 AM EET",
+     "status": "open",
+     "title": "Web security series: episodes built and delivered"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XVC0YH6AKCAZQJET73F5JS",
+   "name": "Take down video 5jf6vdJxnJk",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "2026-12-16T21:57:35Z",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XVC0HQCDGR6NCQ27SW9B20",
+     "owner": "user",
+     "owner_since": "Wednesday, December 16, 2026, 12:06:47 AM EET",
+     "status": "open",
+     "title": "Video 5jf6vdJxnJk off the English channel"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XSZ7YQHKNBEE8TSRR8PB48",
+   "name": "The eight blocked modules",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9XBPFHP43X4DW188FK4KNX2",
+     "owner": "world",
+     "owner_since": "Tuesday, December 15, 2026, 11:42:27 PM EET",
+     "status": "open",
+     "title": "Harness: 176 unproven modules closed (proven or deleted)"
+    },
+    {
+     "id": "todo-01M9XBPFV4C8H2VBCBFPQ28HYW",
+     "owner": "world",
+     "owner_since": "Tuesday, December 15, 2026, 11:42:27 PM EET",
+     "status": "open",
+     "title": "Bucket: 71 ran-no-output modules proven or deleted"
+    }
+   ]
+  },
+  {
+   "agent_id": "agent-01M9XR09641QCB6DBR4P9RV4B2",
+   "name": "The series: every episode to passing",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [
+    {
+     "next_fire_at": "2026-12-15T22:40:00Z",
+     "summary": "one-shot \"at(2026-12-16T00:40:00)\" in Africa/Cairo (next Wednesday, December 16, 2026, 12:40:00 AM EET), threshold 15 min",
+     "platform_owned": false
+    },
+    {
+     "next_fire_at": "2026-12-15T23:47:30Z",
+     "summary": "recurring every 90 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 1:47:30 AM EET)",
+     "platform_owned": false
+    }
+   ],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": []
+  },
+  {
+   "agent_id": "agent-01M9PE35CM614P7H8CQCNM6X73",
+   "name": "Web series production Ep0-1",
+   "kind": "task",
+   "live": true,
+   "model_mode": "smart",
+   "platform_owned": false,
+   "wakes": [],
+   "expires_at": "",
+   "last_active": "",
+   "cost_today_pct": null,
+   "linked_todos": [
+    {
+     "id": "todo-01M9PE34HG403DCW8TQQH6K467",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 2:50:52 AM EET",
+     "status": "open",
+     "title": "Web security series: episodes built and delivered"
+    },
+    {
+     "id": "todo-01M9QWXY42CS52ZWBP9WVMJ9MP",
+     "owner": "agent",
+     "owner_since": "Sunday, December 13, 2026, 4:29:24 PM EET",
+     "status": "open",
+     "title": "Ep0 and Ep1: limits take, b10 takes, rebuild"
+    }
+   ]
+  }
+ ]
+}

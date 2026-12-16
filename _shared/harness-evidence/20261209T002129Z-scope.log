@@ -1,0 +1,51 @@
+$ /usr/bin/python3 scripts/zt_scope.py --repo . --all
+# exit 0 in 0.04s
+
+## stdout
+REFUSED ably: no scope.md or SCOPE.md
+OK aiven: 5 asset row(s), 9 in-scope host(s), 4 out; wrote programmes/aiven/scope.json
+REFUSED ankr: no scope.md or SCOPE.md
+REFUSED aswatson: no scope.md or SCOPE.md
+REFUSED automattic: no scope.md or SCOPE.md
+REFUSED bitwarden: no scope.md or SCOPE.md
+REFUSED capital: no scope.md or SCOPE.md
+OK cloudinary: 0 asset row(s), 5 in-scope host(s), 2 out; wrote programmes/cloudinary/scope.json
+REFUSED doctolib: no scope.md or SCOPE.md
+OK gitlab: 0 asset row(s), 0 in-scope host(s), 0 out; wrote programmes/gitlab/scope.json
+REFUSED google-vrp: 1 required field(s) missing
+  - authorisation_reference: no URL on a platform host; the page whose rules bind us is not named
+REFUSED hookdeck: 2 required field(s) missing
+  - authorisation_reference: no URL on a platform host; the page whose rules bind us is not named
+  - platform: no platform URL and no 'Platform:' line
+REFUSED hubstaff: no scope.md or SCOPE.md
+REFUSED iciparisxl: no scope.md or SCOPE.md
+REFUSED intigriti: no scope.md or SCOPE.md
+REFUSED litellm: no scope.md or SCOPE.md
+REFUSED make-com: no scope.md or SCOPE.md
+REFUSED marionnaud: no scope.md or SCOPE.md
+OK mattermost: 2 asset row(s), 1 in-scope host(s), 1 out; wrote programmes/mattermost/scope.json
+REFUSED mcp: no scope.md or SCOPE.md
+REFUSED mcp-use: 2 required field(s) missing
+  - authorisation_reference: no URL on a platform host; the page whose rules bind us is not named
+  - platform: no platform URL and no 'Platform:' line
+OK okx: 0 asset row(s), 15 in-scope host(s), 0 out; wrote programmes/okx/scope.json
+REFUSED perlego: no scope.md or SCOPE.md
+REFUSED rowi: no scope.md or SCOPE.md
+OK shopify: 0 asset row(s), 2 in-scope host(s), 0 out; wrote programmes/shopify/scope.json
+REFUSED ssv: no scope.md or SCOPE.md
+OK superdrug: 28 asset row(s), 30 in-scope host(s), 0 out; wrote programmes/superdrug/scope.json
+REFUSED temu: no scope.md or SCOPE.md
+REFUSED theperfumeshop: no scope.md or SCOPE.md
+REFUSED tiktok: no scope.md or SCOPE.md
+OK vercel: 3 asset row(s), 9 in-scope host(s), 0 out; wrote programmes/vercel/scope.json
+OK vinted: 0 asset row(s), 14 in-scope host(s), 1 out; wrote programmes/vinted/scope.json
+REFUSED volkis: no scope.md or SCOPE.md
+REFUSED wordpress-plugins: 2 required field(s) missing
+  - authorisation_reference: no URL on a platform host; the page whose rules bind us is not named
+  - platform: no platform URL and no 'Platform:' line
+
+34 programme(s): 9 written, 4 refused for a missing field, 21 with no scope file
+not covered by a scope object: ably, ankr, aswatson, automattic, bitwarden, capital, doctolib, google-vrp, hookdeck, hubstaff, iciparisxl, intigriti, litellm, make-com, marionnaud, mcp, mcp-use, perlego, rowi, ssv, temu, theperfumeshop, tiktok, volkis, wordpress-plugins
+
+## stderr
+

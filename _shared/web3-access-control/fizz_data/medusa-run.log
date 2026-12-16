@@ -1,0 +1,317 @@
+[1m[32m⇾[0m[0m [1mReading the configuration file at: [1m/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/medusa.json[0m[0m
+[1m[32m⇾[0m[0m [1mCompiling targets with [1mcrytic-compile[0m[0m
+[1m[32m⇾[0m[0m [1mRunning command:
+/usr/local/py-utils/bin/crytic-compile . --export-format solc --export-dir fizz_data/crytic-export --foundry-compile-all[0m
+[1m[32m⇾[0m[0m [1mFinished compiling targets in 11s[0m
+[1m[33mwarn[0m[0m [1m[1martifacts: [0mMedusa is running against the [1m[33msame[0m[0m build artifacts as previously (last run: 2 minutes ago)[0m
+[1m[32m⇾[0m[0m [1mUsing cached Slither results found at fizz_data/slither_results.json[0m
+[1m[32m⇾[0m[0m [1mRunning with a timeout of [1m300[0m[1m seconds[0m[0m
+[1m[32m⇾[0m[0m [1mSetting up test chain[0m
+[1m[32m⇾[0m[0m [1mFinished setting up test chain[0m
+[1m[32m⇾[0m[0m [1mCreating corpus...[0m
+[1m[32m⇾[0m[0m [1mFuzzing with [1m10[0m workers[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m      0s[0m, calls: [1m         0 (     0/sec)[0m, seq/s: [1m     0[0m, branches: [1m   134[0m, corpus: [1m    0[0m, failures: [1m0/0[0m, gas/s: [1m           0[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_safe_vault_owner_immutable()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_vault_eth_solvency()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_safe_vault_no_unauthorized_mint()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.setCurrentActor(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.depositClamped(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.initializeByActor()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.setOwnerClamped(address)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.mintClamped(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.safeMint(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.safeSetOwner(address)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.safeVault()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.safeInitialize()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[NOT STARTED] [0m[0m[1mAssertion Test: FuzzTester.vault()[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 5] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m5[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 6] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m[0m[1m with [0m[1m5[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 4] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m[0m[1m with [0m[1m1[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 4] Shrinking complete after 0 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 7] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m[0m[1m with [0m[1m4[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m
+Test for method "FuzzTester.property_vault_ledger_conservation()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.mintClamped(uint256)(75191194006444812060088099652895010330313846887888584784209705053605987482542) (block=35223, time=92570, gas=12500000, gasprice=1, value=0, sender=0x30000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.mintClamped(uint256)(75191194006444812060088099652895010330313846887888584784209705053605987482542) (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x30000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[35m[event] [0m[0mLogString("Clamping value 75191194006444812060088099652895010330313846887888584784209705053605987482542 to 691451219626557786324")
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.mint(address,uint256)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141], 691451219626557786324) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_vault_ledger_conservation()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[34m[call] [0m[0mVault.balanceOf(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return (691451219626557786324)][0m[0m
+	 => [1m[34m[call] [0m[0mVault.balanceOf(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return (691451219626557786324)][0m[0m
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1m[Worker 4] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m[0m[1m with [0m[1m1[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 7] Shrinking complete after 4 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 4] Shrinking complete after 1 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 8] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m6[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 0] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m13[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m
+Test for method "FuzzTester.property_no_unauthorized_mint()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.mintClamped(uint256)(56370612203824653576192619190179157062280933795350122689628348428952022529976) (block=36559, time=62348, gas=12500000, gasprice=1, value=0, sender=0x30000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.mintClamped(uint256)(56370612203824653576192619190179157062280933795350122689628348428952022529976) (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x30000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[35m[event] [0m[0mLogString("Clamping value 56370612203824653576192619190179157062280933795350122689628348428952022529976 to 219643631405250382619")
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.mint(address,uint256)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141], 219643631405250382619) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_no_unauthorized_mint()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1m[Worker 7] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m[0m[1m with [0m[1m4[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 9] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m10[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 3] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m8[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 2] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m8[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 1] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m[0m[1m with [0m[1m15[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 8] Shrinking complete after 14 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m
+Test for method "FuzzTester.property_no_unauthorized_owner_change()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.initializeByActor()() (block=15, time=15, gas=12500000, gasprice=1, value=0, sender=0x10000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.initializeByActor()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.initialize()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_no_unauthorized_owner_change()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1m[Worker 5] Shrinking complete after 13 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 6] Shrinking complete after 17 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 7] Shrinking complete after 15 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 6] Shrinking call sequence for [1m[32mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m[0m[1m with [0m[1m5[0m[1m call(s)[0m[0m
+[1m[32m⇾[0m[0m [1m[Worker 6] Shrinking complete after 5 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 9] Shrinking complete after 21 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 2] Shrinking complete after 28 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 3] Shrinking complete after 16 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 0] Shrinking complete after 35 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[Worker 1] Shrinking complete after 31 attempts (limit: 5000)[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m      3s[0m, calls: [1m      2988 (   991/sec)[0m, seq/s: [1m    11[0m, branches: [1m   590[0m, corpus: [1m   15[0m, failures: [1m13/34[0m, gas/s: [1m    48881527[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m      6s[0m, calls: [1m      7266 (  1418/sec)[0m, seq/s: [1m    14[0m, branches: [1m   772[0m, corpus: [1m   18[0m, failures: [1m13/78[0m, gas/s: [1m    68668334[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m      9s[0m, calls: [1m     11130 (  1277/sec)[0m, seq/s: [1m    12[0m, branches: [1m   820[0m, corpus: [1m   21[0m, failures: [1m13/117[0m, gas/s: [1m    61484493[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     12s[0m, calls: [1m     15300 (  1389/sec)[0m, seq/s: [1m    13[0m, branches: [1m   860[0m, corpus: [1m   23[0m, failures: [1m13/158[0m, gas/s: [1m    67174979[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     15s[0m, calls: [1m     20017 (  1563/sec)[0m, seq/s: [1m    15[0m, branches: [1m   901[0m, corpus: [1m   25[0m, failures: [1m13/205[0m, gas/s: [1m    75597952[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     18s[0m, calls: [1m     24605 (  1515/sec)[0m, seq/s: [1m    14[0m, branches: [1m   919[0m, corpus: [1m   26[0m, failures: [1m13/250[0m, gas/s: [1m    73352871[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     21s[0m, calls: [1m     29213 (  1530/sec)[0m, seq/s: [1m    15[0m, branches: [1m   919[0m, corpus: [1m   26[0m, failures: [1m13/296[0m, gas/s: [1m    74074449[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     24s[0m, calls: [1m     33579 (  1454/sec)[0m, seq/s: [1m    14[0m, branches: [1m   933[0m, corpus: [1m   27[0m, failures: [1m13/341[0m, gas/s: [1m    70178965[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     27s[0m, calls: [1m     38241 (  1544/sec)[0m, seq/s: [1m    15[0m, branches: [1m   956[0m, corpus: [1m   29[0m, failures: [1m13/387[0m, gas/s: [1m    74073549[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     30s[0m, calls: [1m     42654 (  1465/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/431[0m, gas/s: [1m    71293655[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     33s[0m, calls: [1m     47202 (  1507/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/476[0m, gas/s: [1m    73087432[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     36s[0m, calls: [1m     51539 (  1439/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/519[0m, gas/s: [1m    69421631[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     39s[0m, calls: [1m     56321 (  1589/sec)[0m, seq/s: [1m    16[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/568[0m, gas/s: [1m    77479902[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     42s[0m, calls: [1m     60558 (  1411/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/611[0m, gas/s: [1m    68697745[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     45s[0m, calls: [1m     65410 (  1611/sec)[0m, seq/s: [1m    15[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/659[0m, gas/s: [1m    78092013[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     48s[0m, calls: [1m     69542 (  1372/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/702[0m, gas/s: [1m    66651884[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     51s[0m, calls: [1m     73907 (  1447/sec)[0m, seq/s: [1m    13[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/744[0m, gas/s: [1m    69918108[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     54s[0m, calls: [1m     78172 (  1414/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/787[0m, gas/s: [1m    68785269[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m     57s[0m, calls: [1m     82625 (  1478/sec)[0m, seq/s: [1m    14[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/831[0m, gas/s: [1m    71519911[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m00s[0m, calls: [1m     87560 (  1643/sec)[0m, seq/s: [1m    16[0m, branches: [1m   977[0m, corpus: [1m   31[0m, failures: [1m13/881[0m, gas/s: [1m    80384187[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m04s[0m, calls: [1m     91909 (  1444/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/923[0m, gas/s: [1m    69815967[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m07s[0m, calls: [1m     96534 (  1533/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/969[0m, gas/s: [1m    74383911[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m10s[0m, calls: [1m    101098 (  1510/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1015[0m, gas/s: [1m    72692471[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m13s[0m, calls: [1m    105279 (  1387/sec)[0m, seq/s: [1m    14[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1058[0m, gas/s: [1m    67127131[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m16s[0m, calls: [1m    110029 (  1576/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1104[0m, gas/s: [1m    76283773[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m19s[0m, calls: [1m    114519 (  1479/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1150[0m, gas/s: [1m    71198822[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m22s[0m, calls: [1m    119155 (  1544/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1197[0m, gas/s: [1m    74790067[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m25s[0m, calls: [1m    123703 (  1508/sec)[0m, seq/s: [1m    14[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1242[0m, gas/s: [1m    73241554[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m28s[0m, calls: [1m    127782 (  1352/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1282[0m, gas/s: [1m    65512115[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m31s[0m, calls: [1m    132557 (  1590/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1328[0m, gas/s: [1m    76880912[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m34s[0m, calls: [1m    136675 (  1372/sec)[0m, seq/s: [1m    14[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1371[0m, gas/s: [1m    66819380[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m37s[0m, calls: [1m    140711 (  1339/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1412[0m, gas/s: [1m    65203347[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m40s[0m, calls: [1m    145271 (  1514/sec)[0m, seq/s: [1m    15[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1458[0m, gas/s: [1m    73513651[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m43s[0m, calls: [1m    149294 (  1339/sec)[0m, seq/s: [1m    12[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1497[0m, gas/s: [1m    65008104[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m46s[0m, calls: [1m    153481 (  1387/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1539[0m, gas/s: [1m    67555524[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m49s[0m, calls: [1m    157552 (  1355/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1579[0m, gas/s: [1m    65666875[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m52s[0m, calls: [1m    161923 (  1448/sec)[0m, seq/s: [1m    14[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1624[0m, gas/s: [1m    70299205[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m55s[0m, calls: [1m    165900 (  1319/sec)[0m, seq/s: [1m    13[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1664[0m, gas/s: [1m    64219345[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   1m58s[0m, calls: [1m    170307 (  1468/sec)[0m, seq/s: [1m    14[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1708[0m, gas/s: [1m    70846032[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m01s[0m, calls: [1m    174214 (  1301/sec)[0m, seq/s: [1m    12[0m, branches: [1m   981[0m, corpus: [1m   32[0m, failures: [1m13/1746[0m, gas/s: [1m    62924887[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m04s[0m, calls: [1m    177996 (  1257/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1784[0m, gas/s: [1m    61441338[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m07s[0m, calls: [1m    181926 (  1301/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1823[0m, gas/s: [1m    63452553[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m10s[0m, calls: [1m    185558 (  1199/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1861[0m, gas/s: [1m    59036269[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m13s[0m, calls: [1m    189915 (  1439/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1904[0m, gas/s: [1m    69964660[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m16s[0m, calls: [1m    194010 (  1355/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1945[0m, gas/s: [1m    65658279[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m19s[0m, calls: [1m    198250 (  1408/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/1988[0m, gas/s: [1m    68098032[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m22s[0m, calls: [1m    202828 (  1524/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2034[0m, gas/s: [1m    74201139[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m25s[0m, calls: [1m    207169 (  1439/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2075[0m, gas/s: [1m    70008611[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m28s[0m, calls: [1m    211281 (  1363/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2118[0m, gas/s: [1m    66076085[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m31s[0m, calls: [1m    215606 (  1435/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2159[0m, gas/s: [1m    69891911[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m34s[0m, calls: [1m    219795 (  1393/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2201[0m, gas/s: [1m    67894344[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m38s[0m, calls: [1m    223686 (  1285/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2242[0m, gas/s: [1m    63361433[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m41s[0m, calls: [1m    227747 (  1349/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2282[0m, gas/s: [1m    65640360[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m44s[0m, calls: [1m    232004 (  1410/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2324[0m, gas/s: [1m    68713567[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m47s[0m, calls: [1m    236319 (  1437/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2367[0m, gas/s: [1m    69982863[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m50s[0m, calls: [1m    240553 (  1408/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2409[0m, gas/s: [1m    68176113[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m53s[0m, calls: [1m    244502 (  1316/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2451[0m, gas/s: [1m    64207276[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m56s[0m, calls: [1m    248882 (  1447/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2494[0m, gas/s: [1m    70283138[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   2m59s[0m, calls: [1m    252830 (  1313/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2532[0m, gas/s: [1m    64374467[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m02s[0m, calls: [1m    256681 (  1274/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2573[0m, gas/s: [1m    62222171[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m05s[0m, calls: [1m    261057 (  1452/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2616[0m, gas/s: [1m    71236872[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m08s[0m, calls: [1m    264837 (  1256/sec)[0m, seq/s: [1m    11[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2652[0m, gas/s: [1m    61377111[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m11s[0m, calls: [1m    269208 (  1456/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2698[0m, gas/s: [1m    71143931[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m14s[0m, calls: [1m    272738 (  1174/sec)[0m, seq/s: [1m    11[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2733[0m, gas/s: [1m    57090865[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m17s[0m, calls: [1m    277145 (  1466/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2777[0m, gas/s: [1m    71443867[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m20s[0m, calls: [1m    281063 (  1300/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2816[0m, gas/s: [1m    63394820[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m23s[0m, calls: [1m    285599 (  1508/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2861[0m, gas/s: [1m    73514949[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m26s[0m, calls: [1m    289919 (  1434/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2903[0m, gas/s: [1m    69451793[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m29s[0m, calls: [1m    293994 (  1356/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2943[0m, gas/s: [1m    66442392[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m32s[0m, calls: [1m    298197 (  1396/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/2986[0m, gas/s: [1m    67545359[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m35s[0m, calls: [1m    302813 (  1534/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3032[0m, gas/s: [1m    74487524[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m38s[0m, calls: [1m    306729 (  1300/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3072[0m, gas/s: [1m    63400240[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m41s[0m, calls: [1m    311307 (  1523/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3117[0m, gas/s: [1m    73973696[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m44s[0m, calls: [1m    315311 (  1326/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3159[0m, gas/s: [1m    64149884[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m47s[0m, calls: [1m    319710 (  1464/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3201[0m, gas/s: [1m    71390717[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m50s[0m, calls: [1m    323867 (  1384/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3245[0m, gas/s: [1m    67568290[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m53s[0m, calls: [1m    328049 (  1391/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3284[0m, gas/s: [1m    67942092[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m56s[0m, calls: [1m    332894 (  1614/sec)[0m, seq/s: [1m    16[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3334[0m, gas/s: [1m    78697276[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   3m59s[0m, calls: [1m    336840 (  1310/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3372[0m, gas/s: [1m    63978429[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m02s[0m, calls: [1m    340633 (  1255/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3411[0m, gas/s: [1m    61208195[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m05s[0m, calls: [1m    344926 (  1430/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3454[0m, gas/s: [1m    69942111[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m08s[0m, calls: [1m    349204 (  1423/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3495[0m, gas/s: [1m    69260277[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m11s[0m, calls: [1m    353155 (  1316/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3535[0m, gas/s: [1m    64005587[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m14s[0m, calls: [1m    357472 (  1391/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3579[0m, gas/s: [1m    67800335[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m17s[0m, calls: [1m    362090 (  1532/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3625[0m, gas/s: [1m    75153464[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m20s[0m, calls: [1m    366792 (  1564/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3673[0m, gas/s: [1m    76465099[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m23s[0m, calls: [1m    371003 (  1397/sec)[0m, seq/s: [1m    13[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3715[0m, gas/s: [1m    67868237[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m26s[0m, calls: [1m    375327 (  1433/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3760[0m, gas/s: [1m    69488055[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m29s[0m, calls: [1m    379242 (  1298/sec)[0m, seq/s: [1m    11[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3796[0m, gas/s: [1m    62719949[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m32s[0m, calls: [1m    383653 (  1465/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3839[0m, gas/s: [1m    71048513[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m35s[0m, calls: [1m    387863 (  1395/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3883[0m, gas/s: [1m    68295943[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m38s[0m, calls: [1m    392300 (  1475/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3927[0m, gas/s: [1m    71780560[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m41s[0m, calls: [1m    396811 (  1495/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/3972[0m, gas/s: [1m    72656218[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m45s[0m, calls: [1m    400760 (  1316/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4011[0m, gas/s: [1m    63687484[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m48s[0m, calls: [1m    405208 (  1470/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4057[0m, gas/s: [1m    71455793[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m51s[0m, calls: [1m    409440 (  1407/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4100[0m, gas/s: [1m    68508425[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m54s[0m, calls: [1m    413437 (  1322/sec)[0m, seq/s: [1m    12[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4138[0m, gas/s: [1m    64052197[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   4m57s[0m, calls: [1m    417790 (  1448/sec)[0m, seq/s: [1m    14[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4181[0m, gas/s: [1m    70489882[0m[0m
+[1m[32m⇾[0m[0m [1m[1mfuzz: [0melapsed: [1m   5m00s[0m, calls: [1m    422350 (  1517/sec)[0m, seq/s: [1m    15[0m, branches: [1m   985[0m, corpus: [1m   33[0m, failures: [1m13/4229[0m, gas/s: [1m    73554219[0m[0m
+[1m[32m⇾[0m[0m [1mFuzzer stopped, test results follow below ...[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.depositClamped(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.initializeByActor()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.mintClamped(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.safeInitialize()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.safeMint(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.safeSetOwner(address)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.safeVault()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.setCurrentActor(uint256)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.setOwnerClamped(address)[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mAssertion Test: FuzzTester.vault()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mProperty Test: FuzzTester.property_safe_vault_no_unauthorized_mint()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mProperty Test: FuzzTester.property_safe_vault_owner_immutable()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[32m[PASSED] [0m[0m[1mProperty Test: FuzzTester.property_vault_eth_solvency()[0m[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_mint()[0m
+Test for method "FuzzTester.property_no_unauthorized_mint()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.mintClamped(uint256)(115217025068518362610450230083132582805653685944879342525394129688360813625649) (block=45705, time=427876, gas=12500000, gasprice=1, value=0, sender=0x10000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.mintClamped(uint256)(115217025068518362610450230083132582805653685944879342525394129688360813625649) (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[35m[event] [0m[0mLogString("Clamping value 115217025068518362610450230083132582805653685944879342525394129688360813625649 to 951086337428992347189")
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.mint(address,uint256)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141], 951086337428992347189) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_no_unauthorized_mint()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_no_unauthorized_owner_change()[0m
+Test for method "FuzzTester.property_no_unauthorized_owner_change()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.setOwnerClamped(address)(0x62c20Aa1e0272312BC100b4e23B4DC1Ed96dD7D1) (block=15, time=15, gas=12500000, gasprice=0, value=0, sender=0x30000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.setOwnerClamped(address)(0x62c20Aa1e0272312BC100b4e23B4DC1Ed96dD7D1) (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x30000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.setOwner(address)(Bob [0xdaE97900D4B184c5D2012dcdB658c008966466DD]) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Bob [0xdaE97900D4B184c5D2012dcdB658c008966466DD])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Bob [0xdaE97900D4B184c5D2012dcdB658c008966466DD])][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_no_unauthorized_owner_change()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1m[1m[31m[FAILED] [0m[0m[1mProperty Test: FuzzTester.property_vault_ledger_conservation()[0m
+Test for method "FuzzTester.property_vault_ledger_conservation()" failed after the following call sequence:
+[1m[Call Sequence][0m
+1) FuzzTester.mintClamped(uint256)(56370612203824653576192619190179157062280933795350122689428348428952022529976) (block=15, time=15, gas=12500000, gasprice=0, value=0, sender=0x30000)
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.mintClamped(uint256)(56370612203824653576192619190179157062280933795350122689428348428952022529976) (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x30000)
+	 => [1m[34m[call] [0m[0mStdCheats.startPrank(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[35m[event] [0m[0mLogString("Clamping value 56370612203824653576192619190179157062280933795350122689428348428952022529976 to 19643631405250382619")
+	 => [1m[34m[call] [0m[0mVault.owner()() (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return (Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])][0m[0m
+	 => [1m[34m[call] [0m[0mVault.mint(address,uint256)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141], 19643631405250382619) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=0, sender=Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[34m[call] [0m[0mStdCheats.stopPrank()() (addr=0x7109709ECfa91a80626fF3989D68f67F5b1DD12D, value=0, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return ()][0m[0m
+	 => [1m[32m[return ()][0m[0m
+
+[1m[Property Test Execution Trace][0m
+[1m[Execution Trace][0m
+ => [1m[34m[call] [0m[0mAdmin.property_vault_ledger_conservation()() (addr=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519], value=0, sender=0x10000)
+	 => [1m[34m[call] [0m[0mVault.balanceOf(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return (19643631405250382619)][0m[0m
+	 => [1m[34m[call] [0m[0mVault.balanceOf(address)(Alice [0xC7f2Cf4845C6db0e1a1e91ED41Bcd0FcC1b0E141]) (addr=0xd85BdcdaE4db1FAEB8eF93331525FE68D7C8B3f0, value=<nil>, sender=Admin [0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519])
+		 => [1m[32m[return (19643631405250382619)][0m[0m
+	 => [1m[31m[panic: assertion failed][0m[0m
+[0m
+[1m[32m⇾[0m[0m [1mTest summary: [1m[32m13[0m[0m test(s) passed, [1m[31m3[0m[0m test(s) failed[0m
+[1m[32m⇾[0m[0m [1mhtml report(s) saved to: fizz_data/corpus_medusa/coverage/coverage_report.html[0m
+[1m[32m⇾[0m[0m [1mlcov report(s) saved to: fizz_data/corpus_medusa/coverage/lcov.info[0m

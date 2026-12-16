@@ -1,0 +1,733 @@
+# What he said - every message and every voice note, with its id and its time
+
+**Built 2026-12-12 08:17 EET from a dump whose newest line is 2026-12-12 07:59:32. Nothing he said after that date is in
+this file. The wake that used to rebuild it does not exist.**
+
+**Read this to know what he said, without reading the chat.** His instruction, 2026-12-12 01:23 EET
+(`audio-10fbf39b`): anything in the chat, a record or a message, the lanes should have knowledge of it. A voice note
+arrives as audio and becomes words only when someone reads it, so the words are written here beside the message they
+belong to.
+
+**How to read a line.** `HH:MM:SS` · message id · what he said. A line marked `VOICE` is a voice note: the audio file
+is named so the original can be checked, and the transcript follows it. `transcript not held` means the audio exists
+and nobody has read it yet - the note is not missing, the words are.
+
+**What this file is not.** It is not the day's plan and not a summary. It is the record, in his words, newest first,
+regenerated from the observation database; a line here is a message id, so any lane can quote it and be checked.
+
+**A wake rebuilds this page, and the stamp is the edge.** `wakeschedule-01M9KVW7DTKPCJ6SXN6CG6E04H` runs every 30
+minutes and fires only when the observation database holds a message or a voice note newer than the newest line here;
+it rewrites this file whole through `scripts/heard.py --write`. The stamp under this paragraph names when it was last
+written and which line is the newest one in it, so anything he said after that line is not in this file yet, and a
+claim about it has to cite the chat record itself. If that wake ever stops, the stamp is still the edge: a line here
+is evidence of a file, not proof of what he has said since.
+
+**Last written** 2026-12-12 08:17 EET **from a dump whose newest line is** 2026-12-12 07:59:32. Anything he said after that line is not in
+this file yet.
+
+- **07:59:32** · `01M9MDBMC07C32RMW2MGXR59FA` - هسيبكم شوايه علشان ارجع القي نتائج وشغل ملموس ونفسي تتفتح
+- **07:58:29** · `01M9MD9PPQQ4K648ZX3V1HHVDH` - ونوظف كل حاجه صح ونتأكد من ربط كل حاجه صح
+- **07:58:15** · `01M9MD98XPECDR7A6DRQVNAWG2` - عاوزين تقيس كل حاجه بكل الأشكال
+- **07:57:46** · `01M9MD8CA1CTJAK7E023K6AERS` - شغل كل الايجنتات والينات متخليش ايجنت فاضي أو نايم
+- **07:57:26** · `01M9MD7RPGDV6FAYH2GYGY3Y18` - محتاجين شغل كتير اوى احنا مخدوعين وبنضحك علي بعض
+- **07:56:49** · `01M9MD6MSXFAQARTXH2915MPSG` - احا
+- **07:56:30** · `01M9MD622KYKVAET8PMW7H3SYZ` - اقصد كل حاجه مش جزء واحد
+- **07:56:01** · `01M9MD55X68R4X9BZKK9NSPFVA` - كملو تطوير وإثبات فعلي بقا وقياس مش كلو كلام ملوش لازمه وخلاص ابحثو فكرو تطور بدون عك
+- **07:54:51** · `01M9MD31Q3HKCD9FNRSQPRX2XX` - احا.يبقا عندنا جابس كتير في.كل حاجه
+- **07:54:20** · `01M9MD23FZABN5FDFF5K4THQ8G` - بس الفكرة بيرجع الاوردر بى UUID فقط و مش عارف لما يسألنى هيقولى انت عرفت ال UUID منين مش عارف ارد اقول اى بصراحة انا هشتم بس 😂😂
+- **07:54:20** · `01M9MD23GSMEYGCQDVPV1X9123` - هنا لما عملت اوردر لقيت نفسى اخدت UUID من غير ما اسجل اى بيانات ليا
+- **07:54:08** · `01M9MD1QBJS0MA57M881GEF8GM` - و جربت اشوف الاوردر برضو من غير اى بيانات ليا وانا برا و ظهر ليا الوردر
+- **07:54:08** · `01M9MD1QNY38HWTXXQZEKWZ3QQ` - جربت بحساب مسجل دخول و عملت اوردر حقيقى و لما جربت علي الاوردر الجديد رجع ليا كل بياناتى
+- **07:54:07** · `01M9MD1PCSY28MJHRQ85W6BJX6` - بص لا مكنتش IDOR كانت (Authentication Bypass)الـAPI كان بيسمح بإنشاء Payment Orders
+- **07:54:07** · `01M9MD1PWTT9YG77X5ST8MPY1C` - و انا عملت اوردر من غير ما يشيك يشوف انا اصلا مسجل فى البرنامج ولا لا
+- **07:54:07** · `01M9MD1PYN090QSEWCKT18MH2R` - المهم الاوردر و صل و لقيتن فعلاً ف قائمة الانتظار
+- **07:54:06** · `01M9MD1N7JZFF1M7W5DGEXV68C` - هل عندنا.افاكر.زيي دى كتير
+- **07:54:06** · `01M9MD1NG15JCEMNDHZ4C4GHCK` - عملت طلبات دفع من غير ما اسجل دخول و كشفت طلبات دفع موجودة لعملاء مسبقاً
+- **07:54:06** · `01M9MD1NYFG1ZP9Z7Y3V9F3QR9` - ما شاء الله كان idor في ال invoice ولا كان بسبب اي ؟
+- **07:52:56** · `01M9MCZGSSZ2D60NFA2PXNGX6W` - معاك الايميلات كمل كل حاجه ومتسالنيش علي حاجه
+- **07:51:58** · `01M9MCXR3K5Q4MFEZXA89CNETH` - مش عاوز كل شوايه اقولك صاحيهم اعمل منبهات طول اليوم وكل أيجنت يبقؤ ليه عمر طويل مش سعات صغيره
+- **07:50:46** · `01M9MCVJEE81GXKK9FSTENZTGP` - شغل كل الايجنتات الي نايمه علشان نشوف شغل
+- **07:50:11** · `01M9MCTG5NK986WGJNGD0HCQE4` - كملو
+- **07:49:56** · `01M9MCT1E8Y6V0RVXS82XMKGDH` - لاين يشتغل باديده دا مطلوب بس دا يبقي حاجه تانيه غير بناء السيستم حط .ى قاعدة عاوزين لبنات تشغل بقوه فل بج باونتي بس السيستم حاجه تانيه لاززم نختبره نقيسه نعلمه
+- **07:48:51** · `01M9MCR1M0NVK2E1Q8KAH05VP0` - والسيستم نفسه الي يحل ويتقاس مش الا يجنانت بتعاتك هي الي تحل كدا اكنا مش بنعمل حاجه
+- **07:48:13** · `01M9MCPWH735H5971S1PQ4QY00` - اي لابات مجانيه قويه علي نت بكل أنواعها حلو كل حاجه معاك الايميلات
+- **07:47:01** · `01M9MCMPGEM54X9Y5H7042JMXG` - وقيسو وعملو السيستم من لابات قوايه علشان تعرفوا تقيسوه وبج باونتي حقيقي
+- **07:46:31** · `01M9MCKSED4P5KH3JTXG2H8QHE` - شوفو بقا الجابس الي في كل جازى زى كدة وكنلو فيه وطورها
+- **07:45:26** · `01M9MCHSHAHFZ9JY7JDZ5A4YSV` · **VOICE** (0:17) `audio-97f6ddda.ogg` - هو احنا بنبني كل حاجه من الاول تاني ولا خدنا افكار من ارتكست ومن ومن هيرنس ومن شنطات وبنعدل فيها ونطور فيها ولا بنبني من الاول؟ اصل لو بنبني من الاول ده قلت 100 مره مش هنبني من الاول.
+- **07:44:51** · `01M9MCGQ39PRQ6ME4RS7Y22JBA` - الويب كله لازم قياس علشان نشتغل علي مسار غيره بعدين
+- **07:44:06** · `01M9MCFBPHGG3GW47M8RZ8HVRF` - عندنا برسل ديفرنشل قوى ونورمليزيشن سواء سكلز نولدج افكار ولا في جابس وهل متوظفه صح
+- **07:43:04** · `01M9MCDEYR9VD0GH04QRH6X4G0` - لا محقق ومكلش دعوه بل تقديم قولت ميت مره دى بتاعي
+- **07:42:11** · `01M9MCBVCWCB1030TMF69C4DVV` - شغل كل إلى وقف علي مسارات جديده علشان يبقا في جوده
+- **07:41:38** · `01M9MCAVG55B11RNSSH8MFXAMS` - لازم طول اليوم يشتغلو علي حل مشكل وتطوير وقياس السيستم أثناء الهانت قوى في اى ضعيف في اى بيمس اى يعمي بيفوفت لي عنود افكار وتشين وبيخلق وذكى ولا لا وهكذا
+- **07:40:08** · `01M9MC82TRTNBYMC8NAZ5C02MQ` - كام ايجنت شغال فعلي وشغال علي اى
+- **07:39:33** · `01M9MC70PBP6PE618G97JV53GK` - مش عك لكن بتوظيف صح ويفرق مش حشي
+- **07:38:47** · `01M9MC5MB2N8WCX2XA8P6SCR74` - لازم دااهم حاجه حطه فل خطه بقوه ومقاييس كل فتره حطه في جيت هاب الخطه
+- **07:37:43** · `01M9MC3NFBRAY019NCYTXNQB6W` - وفى انفورميشن ديسكلوجر خطه بننهاه امبارح خد منها كل الي مش عندنا وهيفرق وظفه صح
+- **07:37:06** · `01M9MC2HXEYPFM8ZNH4HPZGJQW` - في عندنا تبس وتريكس سكلز في جيت هاب هل دى انخدت وتوظمفت صح في السيستم وارتكس
+- **07:35:56** · `01M9MC0CMA3BMNX05NDT6S6NNR` - كملو تطوير وتجربه ولازم السيستم كله يبقا ليتعلم ويطور تلقائي مع للوقت مش كلام
+- **07:34:56** · `01M9MBYJWF9V1KBHJ1BZ8J6Y9W` - مصادر خارجيه كمان شغل ناس تبحث
+- **07:34:34** · `01M9MBXX7A9Q9QQPHFSZCBH7A5` - خلصو شغل علي مشورع وابداو بقا شغل فعلي علي تاجرتس بس لما تخلصو علشان كل حاجه تبقي جاهزه وتمشي صح وشغل كل الايجنتات الي عندنا بكبر عدد ولينات بكل قوه
+- **07:33:24** · `01M9MBVRD47X7DP0E8Z9RG2EZQ` - شوف كل حاجه زى كدا وأبحث وطور وكملو مش حشو بس لا سبب وهل هيفرق ولا لا ابحثو
+- **07:26:52** · `01M9MBFT9PN7XDFSWXCRQKQNBB` - عندنا مشاريع كتير حلوه
+- **07:25:23** · `01M9MBD30JZR3ZSV3CZ1H58W6F` - Bug bounty cI عندى ممكن يفيد فل ايجنت في افكار كتير اوى حلوه شوف الريبو
+- **07:24:47** · `01M9MBC0348SZAE9PMKR24JESS` - كملو وحدثو جيت هاب اول بأول
+- **07:24:22** · `01M9MBB7434H6MYBNG1DRXMH8J` - بس يتعمل بشكل ذكى وقوى احترافي مش اى كلام
+- **07:24:00** · `01M9MBAJ9AP86NFTNNY3PW2391` - اه
+- **07:23:32** · `01M9MB9PZD7F2MM7Q429R419QA` - كستم فزنج فزنج انتليجنش زى بتاع عروه بلوج انتجرتي
+- **07:23:04** · `01M9MB8V5CNQQ7BJANH9XYJGSZ` - Afl+بتاع الفزنج
+- **07:14:02** · `01M9MARA2Q7GCZBFV6780KX78V` - وكود ريفيو ai
+- **07:13:54** · `01M9MAR2A5MJ7QYQD265GE07ND` - هل السيستم بتعنا في فزنج انتليجنش وaiفزنج ولا لا
+- **07:09:06** · `01M9MAF8V32HMRM2F9HV1XV1SK` - ياخد من عندنا
+- **07:08:51** · `01M9MAETFSC2FK68Q1KTQVFHSN` - وارتكس نفس كلام
+- **07:07:05** · `01M9MABJRDJNQJAJJPFCYTS9A8` - وكل دتا الي مجنعها عندى في جيت هاب كله مفيده لازم نستغلها علشان دى الي هيفرقنا عن غيرنا و دوبلكيت
+- **07:04:00** · `01M9MA5XHNFHTBFS8DXMF3S0VH` - ي
+- **07:03:59** · `01M9MA5WYPX33K3WE1GVRWHHVN` - شغل كل الايجنتات ووجه كوسس
+- **07:03:37** · `01M9MA576QDCW5BJJHV18V4S5C` · attachment - the file is not named in the record
+- **07:03:37** · `01M9MA579B1H89DHERTCWBFZT3` · attachment - the file is not named in the record
+- **07:03:37** · `01M9MA57BCKXDHQGCPTNMRRJQM` · attachment - the file is not named in the record
+- **07:03:29** · `01M9MA4ZZCFQWYQNHR907P2SQB` · attachment - the file is not named in the record
+- **07:03:28** · `01M9MA4Z39TCESR7CAVRK3FYP5` · attachment - the file is not named in the record
+- **07:03:27** · `01M9MA4Y7BDZQ5V3RPZD0SKA7B` · attachment - the file is not named in the record
+- **07:03:26** · `01M9MA4WAS1P4XNJSQRAQTJD8X` - كل دا خلص ولا لسه
+- **07:03:26** · `01M9MA4X3ANJTTQEDQE3M4G7BK` · attachment - the file is not named in the record
+- **07:03:21** · `01M9MA4QJG9QN3ECYYMMYYYS4R` - عاوزين نخلص المشاريع علشان نركز فل بج باونتي الفعلي
+- **07:03:20** · `01M9MA4PW1Q9Y5R4M6A7FCNC9M` · attachment - the file is not named in the record
+- **07:03:20** · `01M9MA4Q8247S0HAFTE6T5M098` - كل دا فعليا مش كلام وتجرب واشتغل ولا لا علشان نشوف كل الفجوات
+- **07:03:19** · `01M9MA4NV54VW10Z89E6A449Y7` - شغال الواقف يساعد وكمل شغل علشان نتطور ونكمل الشغل ونخلص ام مشورع الهانرس
+- **06:57:40** · `01M9M9TB53FAJ4FSVQHEXAGJCQ` - ولين
+- **06:57:36** · `01M9M9T6XEK82SYQJ3R09NG1H4` - كام ايجنت فعلي شغال مش واقف
+- **06:53:32** · `01M9M9JS371BWPP05WBRK0N4TG` - كملو فحص وإصلاح وتطوير
+- **06:52:57** · `01M9M9HP42P8NX70ASMNF8PQWG` - كمل موافق
+- **06:50:45** · `01M9M9DNK7HX5KHQ1J35CEV89X` - شوف الأفضل وكمل
+- **06:50:23** · `01M9M9D072HZ1M2NVNZHJ8J9K2` - معاك كل الاكونتات والايميلات أسأل الايجبنتات وكمل
+- **06:47:48** · `01M9M988SJ02B1EQW7720M36XF` - معاك كل حاجه كمل
+- **06:44:29** · `01M9M9266XG1P647VBH16B5H93` - كملو
+- **06:44:07** · `01M9M91H3N6DS6A5ZF0N8RPGR6` - ويحدث كلا علي ريبو جيت هاب كمان مش لوكال بس
+- **06:43:29** · `01M9M90BSN9XTZXQC337BM1DCY` - ويربط نفسه وخلي يخش علي ريلوز الي عندنا أليفخ الدتا والمعرفة والاسلكلز والتدريب والتفريغع وياخد كل الي مش عنده وهيفرق معاه ويحدث نفسه
+- **06:42:29** · `01M9M8YGV96YA83BBYG3SR150E` - وخلي يثبت اى تولز اى ام سي بي اى حاجه هيحتاحه وتذود قوته
+- **06:41:50** · `01M9M8XB1BE9DW0J8SRC56FPKP` - ضيف كذا خيار
+- **06:40:09** · `01M9M8T8T6ZVKRD299J2DVSZJB` - كملو
+- **06:39:51** · `01M9M8SPGHEXCVQWPJRVRHTG41` - ومش دوبلكيت
+- **06:39:47** · `01M9M8SKHPDT1RWRF9AX482A1N` - يجيب حاجه قويه اوى
+- **06:39:22** · `01M9M8RTAANV5WMMZESZG4X7TK` - اديلو برومبت قوى وشغلو
+- **06:39:13** · `01M9M8RHVFJPMJHB8XTA68HTBN` - شغلو علي تارجت من الي عندنا
+- **06:34:50** · `01M9M8GH1WAGP4ZBRNZ1WAMK7M` - معاك الايميلات ثبت وسجل في كل الي تحتاجه
+- **06:32:44** · `01M9M8CP8CD1KEFFJ48M204KD6` - دا ريبو اى
+- **06:32:19** · `01M9M8BXA2T9HWJNSY7BHDRFDG` - في حجات مش قويه فى بج باونتي أو عندها قيود موديلز الصين حلوه وفي مواقع بتوفر اي بي كله مجنااني زى AMD توكن هاربر نومس وغيرهم
+- **06:31:14** · `01M9M89XZQXB12T0GES5QJZ5JW` - شوف الأفضل اوعملو
+- **06:30:55** · `01M9M89BGJ1GEYT7WSV0XA9TV5` - والمشروع بتاعنا
+- **06:30:02** · `01M9M87QBM1KBS6ZVT24ZFMCDA` - ثبت كل الم سي بي وتولز الي يحتاجه ارتكس
+- **06:28:27** · `01M9M84V2WPDSWZEPSB5FQTGGE` - كملو شوف لو في شغل ناقص وايجنتات فاضيه شغلها
+- **06:26:45** · `01M9M81QTYRRK58YPZAV81036W` - شوف الأفضل وكمل
+- **06:26:17** · `01M9M80WE04YCGPMHZRM57D3SA` - تحديث اول باول
+- **06:26:14** · `01M9M80S48T4VW3FHEM1VTFZ8F` - لازم جيت هاب ميباقش متأخر ابدا
+- **06:25:45** · `01M9M7ZX8X0THRZQXHVF84A2N3` - كل دا علي جيت هاب ولا عندك بس
+- **06:22:20** · `01M9M7SMFWZM6TXPBSABSSTZVM` - كملو تطوير ارتكس بكلتا الي عندنا وكملو المشورع الكبيرة
+- **06:21:30** · `01M9M7R3F6MDPCBS8G62G811SX` - و
+- **06:21:28** · `01M9M7R1P00Y4DPG6Z9Z6B2NR4` - مافيش فلزس
+- **06:19:21** · `01M9M7M5JPFSMK0V57NBY6A7W5` - وصح كل الايجنتات الي نامت
+- **06:19:12** · `01M9M7KWKDKY1MRYQW6JTPNF1K` - كملو
+- **06:19:07** · `01M9M7KRD9EJBX598EE4MVZ1B3` - شغلت
+- **06:19:01** · `01M9M7KJ95Q6YNZ62PQ9TTAGWF` - مش عشوائي كل الي هيفرق
+- **06:18:25** · `01M9M7JEZN9M7NR2YMNJ2W04H9` - جيت هاب في كل حاجه واستخدوو كل نولدج وسكلز وتبس وتريكس الي بنتها هتنزود قوه عن الحجات العامه كمان حدو منهم كل مش موجود فى ارتكس حتوه في ارتكس
+- **06:17:30** · `01M9M7GS3CN5G44TTCXH07HQPQ` - شوفو الأفضل وكملو
+- **06:17:15** · `01M9M7GAZD3N3K63GYFSFHFMFC` - شوفو الأفضل وكملو
+- **06:16:44** · `01M9M7FC7E1BAA3N8YWTRXNKKS` - تستخدم ديب سيك مجاني من نومس اووتكن هربر اوغيره أوج ال ام
+- **05:17:30** · `01M9M42XM858RWP8E11C4HCJF5` - كلم الايجنات وفكرو وشوفو الحل
+- **05:16:18** · `01M9M40QNJHZ6DV2NBX4M6BZDX` - اى
+- **05:16:17** · `01M9M40PE7KB79HKN2A8WW0DMZ` - ولا رايك
+- **05:16:06** · `01M9M40C6ME8E730HN271V1CVY` - هو مشورع بتعنا بقا كلو عك وتضارب وكل حاجه دخلت في بعض ومش باين ليه ملامح ولا لل
+- **05:15:13** · `01M9M3YREDND4WKNCH31BT4J1J` - بسى حلوه اوى فيها كل تفاصيل
+- **05:14:38** · `01M9M3XNHF95F3GG9H76RFKGCV` - بس دى صوره قديمه خد الفكره بس
+- **05:13:58** · `01M9M3WF4GB1D2PBS5CKXPFQ1F` - خليها زى كدا وأحسن كمان فكر فى تصميم عالمي
+- **05:13:32** · `01M9M3VNEN0NC3CTY8P1NRX1HN` - تمام وعدل الصوره
+- **05:12:47** · `01M9M3T9B55M4230Q2XBR5GN1M` - فين اسماء المشاريع والريبهوات داخل الخطه ولا هتحول كله ريبو واحد
+- **05:11:16** · `01M9M3QGCQHNCDDENQ6H8K5WNT` - ممكن تشيل المفتاح اوتخليها سكريت وحولهم عادى
+- **05:10:41** · `01M9M3PE55WCK99AX0TNAJ2A59` - معاكم جيت هاب اكسس توكن في كل صلاحيات
+- **05:10:22** · `01M9M3NW753ZNE9TWXWZYGJHJ6` - اي ريبو برايفيت مش هيشتغل علي جيت هاب أكشن علشان خلصت الكوته هيتشغل بابلك بس
+- **05:09:44** · `01M9M3MPMWBCK6Y6ARASZVRME5` - شوف اب طريقه مجانيه عندنا شغالو بيها
+- **05:09:10** · `01M9M3KNP9N2Q6CV0WAP9H3KBY` - كملو وتابع الشغل معاهم واى مشكال وجيت هاب وسيرفر وكل يتحدث وجيت هاب ميبقاش متاخر خالص
+- **05:08:09** · `01M9M3HSXY2QSQZY928XDMDKGN` - وارتكس اشتغل ولا لا
+- **05:08:00** · `01M9M3HGTZR952ZJSMYZ2SKG43` - كام ايجنت شغال فعلي فل مشورع دلوقتي
+- **05:07:49** · `01M9M3H69S9RADX3W0YW9MW6AP` - عاوزها بشكل احترافي
+- **05:07:03** · `01M9M3FS6C3KG9SJ2YG5VA6RTX` - تترسم
+- **05:06:52** · `01M9M3FEH9NRVPC3WBG2RAMQ7P` - تتنقل من اخر تحديث الخطه بلان ام دى
+- **05:06:19** · `01M9M3EE7YBCT97VAKK02C22JP` - أقصد صوره المشورع كله لحد اخر تحديث وارسمها بنفس طريقه دى
+- **05:04:00** · `01M9M3A6DFJ745R5F4XST0Z20A` - والصوره
+- **05:03:58** · `01M9M3A4EF2QG74A86F61357E4` - ابعتلي ملف الخطه كدا كامل
+- **05:00:58** · `01M9M34N4EJRCDJSQJ0RPJSSYC` · **VOICE** (0:18) `audio-0a47df83.ogg` - بالظبط حدثوا الخطة على كده وفكروا على كده قبل ما تعملوا الخطة الجديدة. فكروا في النقطة دي مع بعض وشوفوا أفضل حل وشوفوا لو في أفكار أحسن كمان فكروا فيها وابحثوا في الحتة دي واعملوا الخطة الجديدة حدثوها واعمل الصورة النهائية ابعتها لي بس لما تخلص الخطة اعمل الصورة النهائية.
+- **04:59:52** · `01M9M32MBY2AGYCWAXHXE5ECJ2` · **VOICE** (0:16) `audio-02675e92.ogg` - بالظبط، واي حاجة جديدة تظهر بعد تخش على مراحل الـ والـ والـ والحاجات دي يعني الـ ده يبقى أول ما حاجات تظهر على طول تخش على الـ أو الـ أو الـ فاهم؟ لازما دي تبقى معاك في الخطة وفي الصورة.
+- **04:59:14** · `01M9M31F4DXDVTWW5QQH78NJWT` - ماشي
+- **04:59:01** · `01M9M312VWEHB9R64R16SA75C5` - علي فكره نسخه نوشن من المشروع قدمت محتاجه تتحدث علي اخر حاجه
+- **04:58:37** · `01M9M30B7FNJX5KSBD1GE1YRTP` - بس فكرو الأول صح
+- **04:58:32** · `01M9M306SPDMV5ZNWA9KQE5X6V` - وحدث الصوره
+- **04:58:22** · `01M9M2ZWG9MMDDPG7J8WZ0PYBV` - ازى دا مش عندنا حدث الخطه في جيت هاب
+- **04:58:09** · `01M9M2ZG1AM8P1AAV8K2T5ZRQA` - واي تاحرت ينزل جديد علي اي منصه
+- **04:58:00** · `01M9M2Z6V9J91XFBB0W4JM6MEK` - كلو شغال ولا حد نام ووقف
+- **04:57:05** · `01M9M2XH9KJ36G7Z6VGZE27B32` · **VOICE** (0:28) `audio-737f700b.ogg` - يعني مثلا هنشتغل على التارجت هيبقى في حاجه عندنا في المشروع او الاسكوب او الرادار الرادار مثلا بيجي باي حاجه جديده اي سكوب جديد اي تارجت جديد اي حاجه جديده ويبقى في حاجه كمان تبقى على التارجت اللي احنا شغالين عليها ما هو كده كده بيبقى عندنا بقى التارجت كله تجيب اي اند بوينت تنزل جديده اي سيرفس تنزل جديده اي سب دومين ينزل جديد الحاجات دي كلها مش المفروض هي عندنا في المشروع
+- **04:56:33** · `01M9M2WJ23HHQJY7G7WW3HA3YA` - في كل مشورع بتعنا بقا ازى نضمن انو يفضل شغال اربعه وعشرين ساعة بس طبعا بعد ما نخلص بناء وتطوير فيه اقصد زى مونتيرنج كدا مثلا عندنا الفكره دى فل سييتم اكيد
+- **04:44:58** · `01M9M27B4RB97M5DB3XBRTWABT` - تمام
+- **04:44:42** · `01M9M26VTQ8TYQ0TTET8WQCMY5` - كدا المشورع بقا في عك كتير وكذا خطه علي جيت هاب وكذا ملف خطه لاززم بقا ملف واحد ويتحدث عادى
+- **04:44:14** · `01M9M260BG5RZ242GJ3BV921JJ` - ابعتلي الصوره النهائيه ممكن تبقي شكلها ازى ارسمهوها وفكرو بشكل احترافي
+- **04:43:08** · `01M9M240F9XA9JCWZCTBQB8KNA` - ندخل ارتكس فكور متجوبش كدا ابحثو
+- **04:42:36** · `01M9M230X24ZPE1AE3Q8Z4ANH6` · attachment - the file is not named in the record
+- **04:42:35** · `01M9M22ZPFP1SV9KB2C1DWQBXA` · attachment - the file is not named in the record
+- **04:42:33** · `01M9M22XE9P7DN2QMT2Z7SNQY0` · attachment - the file is not named in the record
+- **04:42:33** · `01M9M22YARB0KKE9S8XK9QAJRY` · attachment - the file is not named in the record
+- **04:42:31** · `01M9M22WC67EXYHM83Y3EP1S4V` - طيب بعد كدا فل مشروع بتعنا هنا ممكنا ندخله ازى بكسل ذكى ويفرق اسال الايجنات كدا فكرو ابحثو قارنو
+- **04:41:13** · `01M9M20G0V7SYG85VT1CKV1H2E` - وجرب شغله
+- **04:41:08** · `01M9M20AWWNSQ3GD918BKFFY7A` - تمام دخل بقا النسخه الاقوى معنا فل شغل
+- **04:40:45** · `01M9M1ZMG6Z5CPJK7HH4GE4JH2` - يعني الي عمله فورك انهارده أضعف
+- **04:40:16** · `01M9M1YR86MY4J92FBXYYD7YBA` - جاوب
+- **04:39:27** · `01M9M1X889Q4VBHN3YR7TY0NFC` - شوف جيت هاب
+- **04:39:24** · `01M9M1X4XS0M5ECCCQ4ZJ6SCKT` - يعني الي معهلم فورك انهارده ولا الي معهلم فورس من اسبوعين اقوى
+- **04:38:46** · `01M9M1W076VMZ262RSMS38JET3` - انهي نسخه من الاتنين الي عندى احدث واقوى
+- **04:37:32** · `01M9M1SR7AF2WGRZ5AB8DM4GKG` - طب وارتكس
+- **04:35:35** · `01M9M1P5BEJQFMCD3AA0159JA4` - لا صاحى
+- **04:35:20** · `01M9M1NQ28S9BS8PB2KC249FT9` - تمام
+- **04:34:58** · `01M9M1N18ZWTSQVJXSEXPGPQMP` - شوف النسختين افحصهم بتفاصيل
+- **04:34:31** · `01M9M1M7GXKXFD7MX1RMPXJ6ES` - شغلت ارتكس ولا لسه
+- **04:33:10** · `01M9M1HRK82999E0Y86M92FVXG` - فين نسختين فعلا افحص الاتنين وشوف مين فيهم الأفضل ومين الفيك
+- **04:32:27** · `01M9M1GDPBXE9K4JT4H3JNRK3B` - طب اتفثو علي صوره كامله نهائيه للمشورع كامل وابعت ه بس بعد ماتفكرو كويس كلكم وتتنشقو ويبقا القار متفق عليه من كل ومحدش معترض
+- **04:31:20** · `01M9M1ECGG1M83K2Z7Q4SAD94H` - جرب شغله بس عاوزين نشوف قدرته علشان نخلص
+- **04:30:41** · `01M9M1D6CRKRKR3HN5X9Y6H40N` - ممكن ندخل Aretx هنا بس بشكل ذكى عقبرى معرفش ازى بس فكرو مع بعض
+- **04:30:02** · `01M9M1C0AG6VWK85H8TB6E29HX` - فكر مع كل الاجينات
+- **04:29:37** · `01M9M1B7ZQ4HNZD96M80Q77JEP` - دا تضيع وقت علي فاضي ممكن نجيب حاجه جهازه تعدل عليها ونضيف ليها حجات ونكملها مع مشاريع عندنها
+- **04:29:15** · `01M9M1AJHPRMV5ACTQQ4J74PCY` - بس اكتر حاجه غلط اني نبني هارنس أو ايجنت من الصفر
+- **04:28:58** · `01M9M1A1P4KYD56A15E12VBZF9` - ماشي
+- **04:28:24** · `01M9M19147ETYDFG5H7PEN081A` - طب والحل والافصل اي ناخد ارتكس ونضيف ليه حجات من عندنا مش عندهم ولا العكس
+- **04:27:28** · `01M9M179NHA7EBH8ZRZJQ6JP27` - جرب شغل ارتكس علي سيرفر كدا وعدل عليه بكل الاوبشن القويه الي عندنا وشغلو علي تاجرت وضيف ليه افضل موديل ابي اي كيه عندنا وثبتى كل تولز وكل امي سبي الممكنه الي هيحتاجه وشغلو علي تاجرت شغلو فغلبا علي جيت هاب كود سبيس أو السيرفر
+- **04:25:46** · `01M9M146M4M027PHE8C12J7FX6` - من شغل الناس لنا مشتغلش عل ارتكس
+- **04:25:24** · `01M9M13HENMKP90600K78S8ESM` - كمل
+- **04:24:58** · `01M9M12QZRZS4DFBHQJ7TPWV9H` - ومين افضل وفي اي بل نتائج
+- **04:24:38** · `01M9M1241CE2MNJF6HV19YVW1H` - هو الهانرس بتعنا زى Artex هارنس ولا مين اكبر بتاعي ولا ارتكس
+- **04:21:58** · `01M9M0X7QHAA7988PKBA792NKB` - شغال علي الصوره
+- **04:21:46** · `01M9M0WWM3FQ7FQ7SVVR9DAZ9V` - والريكوردات
+- **04:21:34** · `01M9M0WG6DVR76KNYFF5B3TDQE` - تمام حطلهم ملف تفريغ الشات من اول النهارده لحد اول يوم فل اجتماع كلهم يتنشقو فيه
+- **04:20:54** · `01M9M0V9Q8755XS6RKCDW645G2` - معمول اصلا
+- **04:20:43** · `01M9M0TYJGW5T3YD5PEF1Z5F5G` - ابعت الرسمه المحدثه كدا بس كس كش عك يكون كلام فعلي وشغل احترافي موؤكد من أسس
+- **04:20:09** · `01M9M0SXJAY0KKZJ9AJ6K8YYAH` - المفروض حسابينا حاجه اساسيه من غير كلام عندنا
+- **04:19:29** · `01M9M0RPQFX3AM6PX636TQKQ8Q` - اقصد البج باونتي مش المشاريع التانيه
+- **04:18:21** · `01M9M0PKFG67DQVVPAP1ZV2XZD` - من أول وقتي لحد اسبوعين فاتو ونهادره معنا
+- **04:17:43** · `01M9M0NEWR8S9XP4XEPQDS87Q1` - الصوري المفورض الشكل اتغير كتير وضفنا حجات عاوز اعرف الى الي ضاف فل خطه وتعديل جديد عن الصور دى هات كل حاجه من شتات بتفاصيل
+- **04:16:48** · `01M9M0KSAC2P79K1SCP6A5JD7Z` - ابحث فل شات وريكورردات كلها من اول دلوقتي لحد اول يوم
+- **04:16:14** · `01M9M0JQF1HBXPGTECWGTJAM3N` · attachment - the file is not named in the record
+- **04:16:12** · `01M9M0JP7VV09AA56M9ABVQ5NB` - المشروع دا كان لي خطه وفي تحديثات جديده كتير إضافات فل شات علي مدار الاسبوعين بس متنفذتش فعلي
+- **04:15:31** · `01M9M0HDNJF8PFCKQMVPGM73YR` - ازى مفيش خطه
+- **04:14:54** · `01M9M0G9SYX58N5AJQCW0RW6RQ` - هو مش في روايه ورد ماب للمشورع وحطه ولا لا
+- **04:14:39** · `01M9M0FVCY311XW4CB1HWZFQWH` - شغل حقيقي علي جيت هاب
+- **04:14:19** · `01M9M0F74VBY6WGPGM8QZVQNM2` - ضيف ايجنات علي هارنس شغل علي اقل 15هلسان يخلصو كل الشغل ويحلو كل مشاكل
+- **04:13:23** · `01M9M0DH8WTVTS8VS8RY7FGFW8` - الهانرس لازم يخلص عل جيت هاب ويشتغل فعليا ويختبر
+- **04:13:06** · `01M9M0D0FSASMJS8GRHSTG94WF` - شغل كذا ايجنت وديهم مصدر يقرو منو كل الشات القديمه و الجديده وكل الميوورى علشان يعرفوا الخطه والمشاكل
+- **04:12:35** · `01M9M0C1XR00C6F88N4W3QY404` - عاوزين نخلص الهارنس النهارده بكل المشاريع الي حوليه
+- **04:11:59** · `01M9M0AZ15AB43GE1E2FCPKTPX` - شغل كلو زود تاني علشان نخلص كل المشكال الي كنا هنرطخها فل اجتماع والشات
+- **04:11:29** · `01M9M0A22CVQTPZMZDTA68TJFW` - بس في حجات هنا قديمه اصلا مش شغل الفعلي دلوقتي
+- **04:11:06** · `01M9M09B7FEBBMK0NEX1ZGT3N8` - الي ملوش شغل دا لاني معنديش شغل ليهم ولا قاعدين وخلاص
+- **04:10:25** · `01M9M08317DQV4MMBZY99VK1SV` - كام ايجنت شغال فعلي
+- **04:10:03** · `01M9M07DH8Z4H745MGM7R6SWRT` - محدش ينام أو يقف خالص
+- **04:09:53** · `01M9M073PAA33R5T90YM0QG2T0` - وزع كل الشغل والايجنتات
+- **04:09:26** · `01M9M069V1MQHK7173K55EYMKG` - وكلو يفكر ويبحث ويقارن مش عك
+- **04:08:17** · `01M9M045MYJ6Y76F3JEZZ3CNEB` - وكل الايجبنتات تقرأ
+- **04:08:07** · `01M9M03WHY4DK5XFKPFJ4CW003` - اقرو كل بتافصيل علشان توجه الكل
+- **04:04:20** · `01M9KZWYZKQDP118N6SVQV5RPD` - وكل القديم المهم
+- **04:04:13** · `01M9KZWQMNA8J9XYSNMQCHKNHX` - علشان توجهه كلو
+- **04:04:07** · `01M9KZWHN4QPJ079B8P0WN7Q3W` - راجع كل الشاتس وارجع كل الريكوردات بتفاصيل
+- **04:03:50** · `01M9KZW0WF42YJCQA246YD5FZT` - انا عاوز كل مشاكل الي كنت هعمل الاجتماع علشانه تتعمل وتخلص
+- **04:03:34** · `01M9KZVHMTA0GPKY5XJKX6HW0G` - صحي كل النائم يشتغل فل إصلاحات والبج باونتي
+- **04:02:57** · `01M9KZTE235RPRDTMX0ECPZ7KR` - ليه هما ميعلموش الاجتماع
+- **04:02:49** · `01M9KZT5M9PRW4DS309J3V9F98` - انت عندك 25ايجنت
+- **04:02:42** · `01M9KZSYS4A8DRT01DYNTR3BRA` - اقصد الايجنات الي جواك انت فكك من مودلز
+- **04:02:14** · `01M9KZS372G42X0HRKQM1T1JWV` - طب والحل
+- **04:01:44** · `01M9KZR62MWSE25Q2HJE18EWYK` - انا عاوزك متبقاش ابن وسخه
+- **03:58:08** · `01M9KZHKND34T2SBV6T73FMSQZ` - كسمك
+- **03:57:56** · `01M9KZH7X5TH6C108599HQJ26X` - فكك
+- **03:57:49** · `01M9KZH0GXBXNQBS7XAV94B0ET` - كل الي فيه عدا عليه ساعتين
+- **03:56:55** · `01M9KZFC4JK0FNCEDKPNK2WEBJ` - انت اول ابني زنيه فل تاريخ
+- **03:56:47** · `01M9KZF3ZWYW0PN59MG7QFQKM3` - كسم المشكال الي بقالي 12ساهه عاوز اعملها اجتماع وعدت كل حاجه ميت مليون مره في ريكوردات حصل اى
+- **03:53:42** · `01M9KZ9FVJPK0T1XR01TGD7WW3` - هو انا مش قلت كسم ميت مره ملكش دعوه بل إبلاغ انا الي هبلغع ودفع محلول معيا اى طريقه ركزو فحل ام مشاكل وكملو ام الشغل والمشاريع
+- **03:52:54** · `01M9KZ816WSXBPM4G6W2PVGNBE` - https://youtu.be/o-zn2ad8qn4?si=QMZ2pJo06lzXDOWj الفيديو دا مهم لفشل القنوات بتعتنا علي يوتيوب التلت قنوات
+- **03:47:52** · `01M9KYYSXYEAFVMADP32SSGB68` - كملو
+- **03:47:38** · `01M9KYYCJZXJVN13VW0WAV7X4S` · attachment - the file is not named in the record
+- **03:46:57** · `01M9KYX43Q5SX4NHP5QTVXAZ9Z` - مكتوب لودنج بس
+- **03:46:30** · `01M9KYW99D0R3VPZP241CQTAPQ` - الاجتماع فيم
+- **03:46:18** · `01M9KYVXKHDAFCE3661B3T16H1` - الغرفه مش بتحمل
+- **03:46:03** · `01M9KYVF7Q5555NV2AXP5E0ZCN` - دا علي جيت هاب فعلي ولا عندكم بس
+- **03:45:51** · `01M9KYV4240T5DXVXRJJ154Z4X` - الاجتماع
+- **03:45:39** · `01M9KYTR095M2D31G1V3T88MDJ` - دا اى
+- **03:44:49** · `01M9KYS7J6RWYHZ3NNXCWYBTD8` - انا تعبت عاوز حاجه تنجح مره
+- **03:44:13** · `01M9KYR3QAA7Q9MYBECVHHA75T` - هو كدا هيفهمو حاجه
+- **03:44:05** · `01M9KYQW7ZW2BRAZC00SKXFH44` - طب والتفاصيل وتأكد أنهم مربوطين بكل حاجه والشتات القديمه
+- **03:43:28** · `01M9KYPRF858XRY71G1E0E850R` - الي هما اى
+- **03:43:17** · `01M9KYPD5TXQHXV99EEK96TMN2` - كلو يكلم بعض كانى شات اجتماع جروب وتس اب شركه
+- **03:42:47** · `01M9KYNGBS7BGMGAEFNF5EKCNX` - طيب مننا هندخل اجتماع جديد اي كل الي هيطرح فل اجتماع تاني علشان اما مش هعيد
+- **03:42:20** · `01M9KYMN58RXDVNHF8JA2ZA4FS` - دخل كلو داخل 20ايجنتوعلى اقل
+- **03:41:42** · `01M9KYKGFCARTB5192J79TJM04` - الايجبنتات بتعاتك انت مش شغاله فل اجتماع ليه
+- **03:40:57** · `01M9KYJ4KSWK89G5NJECBAB6RZ` - الاجتماع شغال وكام ايجنت بيكلم بعضه
+- **03:34:55** · `01M9KY72TFNA88SH5WBSN84DWN` - https://youtu.be/IFeb50pZW54?si=9vJLIm5fST_S-CE2
+- **03:30:11** · `01M9KXYE15EVM3VN7DPW35M98P` - وتكلم بعضها
+- **03:30:08** · `01M9KXYB1K5Q3G7QXM80WAWG69` - صح كلو وخلي الاجينات هي الي تعمل الاجتماع
+- **03:29:56** · `01M9KXXYTP735AX4YHRSFC9DHC` - كسم الغرف دي معملتش اي فايضه شغل الايجنات بتعاتك كلها. احسن
+- **03:29:16** · `01M9KXWQJHE9FE7YG63MMDHQRK` - احا بقا
+- **03:29:01** · `01M9KXW90G9J4Q82KNVNCCGX24` - ولا ولا كانو اتعمل
+- **03:28:55** · `01M9KXW3S9P6GJVGZ1E4Z9VJMT` - لاجتماع حل كل مشاكل ولا لا
+- **03:28:15** · `01M9KXTWVGSMSRPZ0G3KJ0GX39` - https://youtube.com/playlist?list=PLQGQZMZSpnIk&si=Iy1O1Gnr88FpNPVJ
+- **03:10:12** · `01M9KWSTJKAWFK1M94Y68XHFZ6` - ياعم عاوز ام اجتماع صح خلينا نخلص ام القرف دا. بقا جيت احل مشكله خلقت مشاكل اكتر
+- **03:09:21** · `01M9KWR8YER5YSSBGE8CM92BHZ` - زى الغرف الي حنا علمنها
+- **03:09:12** · `01M9KWR0HHBQDFCBVSCDWSQRR4` - ليه مفيش روم زى شات وكلو يشارك فيها ويكلم بعضه
+- **03:08:14** · `01M9KWP737R8RHHJ7F8QZA1FTB` - مش فاهم اي حاجه اهم حاجه الاجتماع يتعمل صح وكلو يشراك فيه بقالي تلت سعات بفكرك بكل حاجه وتعمل اي وفل طلع مفيش اجتاع صح اتعمل اصلا. ولا اتكلو مع بعض ولا حلو مشاكل ول شتغلو
+- **03:06:44** · `01M9KWKG4E1VKVNRDABKHKNKV6` - من ال25باين
+- **03:06:36** · `01M9KWK83NVA63RM21WHN188R1` - مش.المفروض الايجنانت كلها فل اجتماع ففل روم والموديلز وال20ايجنت
+- **03:06:05** · `01M9KWJA042Z15P5RBY3C3VJPF` - انا فل غرفه دلوقتى مش ياف اي حاجه فل اجتماع ولا ايجنت بيتكلم ليه
+- **03:05:47** · `01M9KWHR3VB9QWAH5729KC4ATH` - فرغ بتفاصيل اكتر واعرض كل دا فل اجتماع
+- **03:05:08** · `01M9KWGHKPNF5SP8T0ECJDXR2J` - مسمعتش الرسائل ولا اى
+- **03:04:25** · `01M9KWF7R72J2PDZT4PNGM76R1` · attachment - the file is not named in the record
+- **03:04:24** · `01M9KWF6VE9WSX879FBXSDMHMG` · attachment - the file is not named in the record
+- **03:04:23** · `01M9KWF5XXVWATR5JH5DZ4H8Q6` · attachment - the file is not named in the record
+- **03:04:22** · `01M9KWF4WB851D90EATBZ3CYD8` · attachment - the file is not named in the record
+- **03:04:21** · `01M9KWF418Y17TGTJKJVSBJGV5` · attachment - the file is not named in the record
+- **03:04:21** · `01M9KWF48C784P5HWREVAN6SEN` · attachment - the file is not named in the record
+- **03:04:19** · `01M9KWF1K9NZPHQBV0CJE22B4F` · attachment - the file is not named in the record
+- **03:04:18** · `01M9KWF1BC6F6N43EMVS7XCZDR` · attachment - the file is not named in the record
+- **03:04:16** · `01M9KWEYVEC5X0448PTEBHJXZC` · attachment - the file is not named in the record
+- **03:04:16** · `01M9KWEZ28VYZY3QKZQNFD43NE` · attachment - the file is not named in the record
+- **03:04:16** · `01M9KWEZ69NE0NRRZJSPD33P55` · attachment - the file is not named in the record
+- **03:04:13** · `01M9KWEW9Y7HV1E0NPSNNH5ZAW` · attachment - the file is not named in the record
+- **03:04:12** · `01M9KWETSYT4C4TWAH0DMJZ712` · attachment - the file is not named in the record
+- **03:04:12** · `01M9KWEVFS3FF7H2VKX00C6HGW` · attachment - the file is not named in the record
+- **03:04:11** · `01M9KWESZ9623JMHGPQPAY8W7F` · attachment - the file is not named in the record
+- **03:04:10** · `01M9KWES8CTKRNQWV7Z9EF4T05` · attachment - the file is not named in the record
+- **03:04:09** · `01M9KWER7CCN9CF0035GYTRTDV` · attachment - the file is not named in the record
+- **03:04:08** · `01M9KWEQ21241SG0CEZEJVVW2Y` · attachment - the file is not named in the record
+- **03:04:08** · `01M9KWEQ8FAYB0YXZ84SCFJ3ZH` · attachment - the file is not named in the record
+- **03:04:08** · `01M9KWEQM699AMR9XE8ZFNMQSD` · attachment - the file is not named in the record
+- **03:04:05** · `01M9KWEMK4YGWBBAN7Q7EWBZHP` · attachment - the file is not named in the record
+- **03:04:05** · `01M9KWEMTC463X0JWREPC5F66D` · attachment - the file is not named in the record
+- **03:04:05** · `01M9KWEMV8JHKCF0JPHKPG6NAQ` · attachment - the file is not named in the record
+- **03:04:03** · `01M9KWEJ4H7AMFKY369J6AXEY1` · attachment - the file is not named in the record
+- **03:04:02** · `01M9KWEHEPCYT2QGWPSTZ4Q2ME` · attachment - the file is not named in the record
+- **03:04:00** · `01M9KWEFH2XK5ET0EFR63MRN0V` · attachment - the file is not named in the record
+- **03:03:59** · `01M9KWEECY5A7QA0P9XYK69S80` · attachment - the file is not named in the record
+- **03:03:58** · `01M9KWEDEVHXZ8Z1ZXFT74K3V7` · attachment - the file is not named in the record
+- **03:03:57** · `01M9KWECGWV866ATHPNJJT5CPH` · attachment - the file is not named in the record
+- **03:03:56** · `01M9KWEBB3GQWVGHDB573SYV5W` · attachment - the file is not named in the record
+- **03:03:54** · `01M9KWE96SN08VDS659RD85KF3` · attachment - the file is not named in the record
+- **03:03:54** · `01M9KWE9DTVVZNK1YWN4KHM7FM` · attachment - the file is not named in the record
+- **03:03:54** · `01M9KWEA0ZJ6GAPNRR2E30Q6A6` · attachment - the file is not named in the record
+- **03:03:51** · `01M9KWE6MQD701VYJ5WR744TA1` · attachment - the file is not named in the record
+- **03:03:50** · `01M9KWE5FC61KT4ADHVVBRJY0X` · attachment - the file is not named in the record
+- **03:03:49** · `01M9KWE4GVYWMCBCYXAS3NXFND` · attachment - the file is not named in the record
+- **03:03:48** · `01M9KWE3S954JND07TD0T08AMJ` · attachment - the file is not named in the record
+- **03:03:47** · `01M9KWE33JBR1VDKJY4KP8P0HG` · attachment - the file is not named in the record
+- **03:03:46** · `01M9KWE26APFSXG9BAEDN6G675` · attachment - the file is not named in the record
+- **03:03:45** · `01M9KWE18V0MXVRMJEX0MV1BWB` · attachment - the file is not named in the record
+- **03:03:44** · `01M9KWE02JQQDN0MDCC576BHQ2` · attachment - the file is not named in the record
+- **03:03:43** · `01M9KWDYPGMJ1AZ9TFTZEMFPY4` · attachment - the file is not named in the record
+- **03:03:43** · `01M9KWDZCSX1D9MM88KE4GGNGT` · attachment - the file is not named in the record
+- **03:03:42** · `01M9KWDXQXFFV52SDHV2M66M68` · attachment - the file is not named in the record
+- **03:03:42** · `01M9KWDXVN3QYEY0X7VQM7HSNV` · attachment - the file is not named in the record
+- **03:03:42** · `01M9KWDXYNX7G26YTJ4VKETDHH` · attachment - the file is not named in the record
+- **03:03:38** · `01M9KWDT9NA4BMN5KG6K1QVDNY` · attachment - the file is not named in the record
+- **03:03:37** · `01M9KWDSC771B052W5JK8B55P4` · attachment - the file is not named in the record
+- **03:03:36** · `01M9KWDQS3W9KYDRZD7HZMKDHA` · attachment - the file is not named in the record
+- **03:03:36** · `01M9KWDRF2B73D12D4H8NXYBVX` · attachment - the file is not named in the record
+- **03:03:35** · `01M9KWDQ1KDNNNKZQMWRRWT461` · attachment - the file is not named in the record
+- **03:03:34** · `01M9KWDP00P8XN2WZ5NZE2A9Z8` · attachment - the file is not named in the record
+- **03:03:33** · `01M9KWDN2JX0VYS5AW8WPSBF0T` · attachment - the file is not named in the record
+- **03:03:32** · `01M9KWDKV5CQQTST6CWZTYR9EA` · attachment - the file is not named in the record
+- **03:03:32** · `01M9KWDKXX1FXHF03FER34685G` · attachment - the file is not named in the record
+- **03:03:32** · `01M9KWDMCN9J6XXPGWKEGK320S` · attachment - the file is not named in the record
+- **03:03:29** · `01M9KWDGXYMXXSWAA87AKSXPDY` · attachment - the file is not named in the record
+- **03:03:29** · `01M9KWDHK1KC03QKJ9CY7VEK6F` · attachment - the file is not named in the record
+- **03:03:28** · `01M9KWDG86CC660TSD728ZXW17` · attachment - the file is not named in the record
+- **03:03:27** · `01M9KWDFAF2F2ZFPCFTXN58BR5` · attachment - the file is not named in the record
+- **03:03:26** · `01M9KWDEE1XPT6TG9DHJ8JN5RE` · attachment - the file is not named in the record
+- **03:03:26** · `01M9KWDEH9SFR8KPHVPBQMGBPT` · attachment - the file is not named in the record
+- **03:03:23** · `01M9KWDB60D2JRHWSKYWQAJR4S` · attachment - the file is not named in the record
+- **03:03:22** · `01M9KWDAARZ1ME3NAMB83KT8JR` · attachment - the file is not named in the record
+- **03:03:20** · `01M9KWD8W4HCP1DZEZK0Q386CS` - دى كل الريكورداتت الي بعتهالك اخر ساعتين اسمعهم تاني شوف كل الي قلنا اتنفذ ولا لا
+- **03:01:49** · `01M9KWAFQ3JSWMB9E36V961TY6` - الاجتماع شغال ولا لا ووصل فين
+- **03:01:07** · `01M9KW96KJ639C4FM5X1XRA4WR` - https://x.com/C0d3Cr4zy/status/2131410540186468773?a=u3EwgyQg8PZMQOMyQGw&s=19
+- **03:00:20** · `01M9KW7S31RDQ9DEQTGNRRWRVH` - https://x.com/isTsNameAlright/status/2131393360023994666?a=qKyPZnQ135BR-lzSOfU&s=19
+- **02:59:36** · `01M9KW6DF8A4GX603RZNT66ZR8` - https://youtube.com/playlist?list=PLQGQZMZSpnIk&si=BM5858E6S7bb5cxe
+- **02:58:36** · `01M9KW4K1KJX2VPRZ6JCHA0J5F` - https://x.com/p0psec/status/2131467162573476183?a=iM5BAOF0JdJ5KQY2pa0&s=19
+- **02:58:06** · `01M9KW3NNR93BJEFXW9NRDGKC7` - https://x.com/GitHubSecurity/status/2131491959282020664?a=gbMwZk5ezMaotktO6b4&s=19
+- **02:58:05** · `01M9KW3MN3A64DDXGSSTFADWV8` - ماشي
+- **02:57:39** · `01M9KW2V6ASP3R0M9NYMGAC1HH` - كمل
+- **02:57:19** · `01M9KW27XADA1SC0PNENYJ9C5B` - https://x.com/luckyhacker43/status/2128823209042530763?a=7BmXq7Hbb6WDaNni9Uw&s=19
+- **02:57:06** · `01M9KW1VJ99M988JZF8GCH83SW` - https://x.com/UK_Daniel_Card/status/2131295806523097213?a=izMi93aczjh3-XSZjXg&s=19
+- **02:56:47** · `01M9KW18GBT7Z2M69NHRQ9N8B2` - https://x.com/W3B_AI_SR/status/2131350592450924949?a=Up8DuPI1oLiXLLPQKu4&s=19
+- **02:56:20** · `01M9KW0EPNMVGAH8HYCSJ96CZG` · attachment - the file is not named in the record
+- **02:56:19** · `01M9KW0DRAEY09PZYR33QDCP2Z` · attachment - the file is not named in the record
+- **02:55:35** · `01M9KVZ24WRQYM0QPVMER2HEQ4` - https://x.com/0xor0ne/status/2131419778560499915?a=gGOIZaWLhM0YjM65nEc&s=19
+- **02:55:13** · `01M9KVYCJ3954G1E99WP263C1Z` - https://x.com/HackingTeam77/status/2131443308216086854?a=EPKDa25FcQnFwplp7qs&s=19
+- **02:54:25** · `01M9KVWXQ08GDQYVWQXFSNE0V6` · **VOICE** (0:29) `audio-a50f6c62.ogg` - ايوه فين تجميع بقى المشاريع والقياس والاختبارات وكل كل اللي احنا شغالين عليه ده؟ فين بقى طرح ال 25 ايجنت؟ فين رايهم؟ فين الاجتماع قرر ايه؟ فين فحص كل المشاريع اللي عندنا على في جيت هاب عشان نقيم عشان نوصل لافضل شكل؟ فين فين الشغل اللي في اجتماع في الاجتماع؟ فين خطة الباك باونتي؟ فين كل ده؟
+- **02:54:25** · `01M9KVWXY2PS7W1XXF2JNF6M7H` - https://x.com/dyp2006dp/status/2131270081766477830?a=QL5bFDxG_nXiWbdRC2E&s=19
+- **02:53:09** · `01M9KVTKZN6YZFYJ872SCZDZ9N` · **VOICE** (0:18) `audio-7e47e67e.ogg` - ما ده اللي انا قلته امبارح، ولا حاجه اتنفذت، ولا حاجه اشتغلت، ولا حاجه اتجربت فعليا، وكل مشروع في ناحيه، حوالي 10 مشاريع كل واحد في ناحيه. ما ده اللي انا بتكلم فيه عليه من امبارح، ودلوقتي عملت الاجتماع علشان ده اصلا، علشان كل المشاكل دي، وانت بتروح في حاجات تانيه خالص.
+- **02:52:23** · `01M9KVS6FRAY5AWSX9ZD2PQ0MR` - ايوه فين المشورع الكمال فين الريبو زى الهارنس ريبو كدا
+- **02:51:25** · `01M9KVQDWY7GDVT6B714E9SRXM` - دا فين
+- **02:51:09** · `01M9KVPY9ST4GKVMS21CBKV7EH` - اقصد فين للمشورع اصلا وشغال فعلياً علي جيت هاب
+- **02:50:40** · `01M9KVP2DAC2PP8MWV25WSETD3` - شوفو الأفضل وكملو
+- **02:50:25** · `01M9KVNKPKH4FBS7WZK4K98DKE` - فين عندنا
+- **02:50:01** · `01M9KVMWB5W15JWSY99Q2BX4T0` · **VOICE** (0:12) `audio-a2aa8d15.ogg` - والشغل يبقى على جيت هاب فعلا ملموس مش كلام بس للاصلاحات والنتائج والمشاكل والطرح وكل حاجه مش هنقعد نراكم وخلاص
+- **02:49:32** · `01M9KVKZFMCXRFD2V64S7VWNKQ` · **VOICE** (0:39) `audio-522df04b.ogg` - احنا عملنا فوق العشر التلات اسابيع اللي فاتوا عملنا فوق العشر مشاريع في الباج باونتي ما فيش واحد فيهم كمل ما فيش حاجه فيهم بتخدم على الباج باونتي كله بيقف ما فيش حاجه فيهم بيخدم على التاني المفروض كل المشاريع يبقوا داخل مشروع واحد والمشروع الواحد ده يبقى كله بيخدم على بعضه وكله يبقى شغال فعليا وكل المشاكل تتحل وكل الجابس تتحل ويتطوروا ويتقاسوا مش مش مش مشاريع نسيب مشاريع اطرح كل الكلام ده في في الروم واديهم اكسس على كل المشاريع اللي عملناها في الباج باونتي الاسبوع التلات اسابيع اللي فاتوا كل الملفات وكل حاجه
+- **02:48:47** · `01M9KVJM8VH5Y7KFZBZS6VAAM4` · **VOICE** (0:13) `audio-e062fbe3.ogg` - ايوه لازم نفكر كده ونشوف كده ونكمل فعلا ونحاول ونجرب ونشتغل فعلا تنفيذ وقياس ونتيجة مش نقعد نرص كلام زي التلات اسابيع اللي فاتوا.
+- **02:47:34** · `01M9KVGCTZD5217K01MMA2SNAR` · **VOICE** (0:04) `audio-28e266b6.ogg` - طيب الهارنس اللي مبني عندنا شكله ايه اصلا؟
+- **02:47:18** · `01M9KVFXABVXJ14PEZ59CC1SGT` · **VOICE** (0:32) `audio-70897d09.ogg` - يعني حرام حرام بعد ده كله يبقى الاجتماع شغال يبقى انت تشغل ال 25 ايجنت ثاني وتدخلهم في الروم وتراجع الشات ما بينهم وبينك دلوقتي وتراجع الريكوردات وتراجع الشات القديم وتطرح كل المشاكل ثاني او تخليهم يقراوا كل المشاكل اللي في الروم هنا ثاني وتطرح ثاني وتطرح كل حاجه ثاني والافكار ثاني وكل حاجه ثاني وكل الليجنتات تتكلم مع بعض نفس الكلام اللي قلته لك 100 مره عايزين ننهي كل المشاكل النهارده
+- **02:47:15** · `01M9KVFTAB6YXJRYGH8Q9ANDK4` · attachment - the file is not named in the record
+- **02:46:23** · `01M9KVE7NRRYJ7JVS7RT1QBSQG` · **VOICE** (0:45) `audio-5285bf6c.ogg` - لازم نستفاد من كل حاجة يعني وانا ببني الهارنس اشوف ار تكس دي ايه الحاجات القوية والمناسبة منها اخدها اشوف كلود وانثروبك والحاجات اللي هي متخصصة في الباك بونتي عند انثروبك اخدها اشوف ايجنت باج هانتر اخده اشوف مش عارف فان كلو اخده في ايجنتس كتير وهارنس كتير في الباك بونتي اخد افضل حاجة واخد كل مميز واعمل حاجة واعمل افضل شكل بقى مش مش هكبكب وخلاص ومش ارزع وخلاص ومش ارقع وخلاص لا لازم جودة واثبات ومسار فلو تكاملي يوصلنا لنتيجة والمقياس نتيجة
+- **02:45:30** · `01M9KVCKAAX0R0NRMCQTHWH9YY` - https://x.com/yxl44/status/2129448713227841984?a=zlEF1PChEqxErTxNW3A&s=19
+- **02:45:08** · `01M9KVBY6M7NA4PCW0H8H2DHKW` · **VOICE** (0:18) `audio-c7d0e8e1.ogg` - فاهم، انا فاهم، ما هو الهارنس ده حاجه عامه فكله هيستخدمه هيبقى كله احنا بقى عايزين ناخد المميز منه ونطور فيه بقى، نطور فيه من الحاجات اللي عندنا، الافكار اللي عندنا، نشوف افكار تانيه وهكذا عشان نفرق عن غيرنا، نبقى افضل من اللي عاملاه كمان.
+- **02:44:32** · `01M9KVATYNP71YEPQY2E932AVK` · **VOICE** (0:39) `audio-efac1c76.ogg` - اللي في برامج تانيه كتير يعني احنا كنا عاملين ريبو فيها فوق ال 1000 تارجت. فالرادار ده احنا المفروض باينه بيعمل زي بينش مارك كده و و و و بيعمل حاجات كتير تانيه. بس بس عشان المشروع ما كملش فاحنا ما نفذناش اللي كنا قايلين عليه في الشاتس. انت لو رجعت الشاتس ااا بالتفاصيل هتعرف المشروع بتاع الهارنس والرادار والكلام ده كله وكنا بنعمل فيه ايه ساعتها. ولو رجعت جيت هاب والام دي والتايم لاين والشاتس وكل ده هتفهم عشان توجه صح.
+- **02:43:44** · `01M9KV9CAY83ZN0J2SA9G0T5K3` · **VOICE** (0:17) `audio-2b4e97eb.ogg` - مش هيبقى شكله وخلاص لا هيبقى لي نتائج وجودة وتقييم ويكمل ويختبر ونشوف ايه اللي مناسب وايه اللي مش مناسب، ايه اللي عايز دعم، اللي محتاج يتطور، اللي محتاج يتضاف له وهكذا ومعانا كل الداتا ومعانا مصادر خارجية ومعانا كل حاجة.
+- **02:43:25** · `01M9KV8SJ9REM4XPSCD4XZS4XN` · **VOICE** (0:09) `audio-5d3f9616.ogg` - سيستم المستشار ده لازما يتنفذ فعليا ويبقى في تكامل ويبقى ليه شكل ويبقى ليه نتائج ويبقى ليه تقييم.
+- **02:43:14** · `01M9KV8EM7TFXVX58XNMGEJHB5` · attachment - the file is not named in the record
+- **02:43:13** · `01M9KV8DMHE7J5G08XSPR022D3` · attachment - the file is not named in the record
+- **02:42:58** · `01M9KV7YZH2B5B9ENZGDMZ9STK` · **VOICE** (0:49) `audio-834f9ae4.ogg` - البج باونتي لازم يحطوا خطه ماشي الهارنس انت بتقول هيبنوه على شكل انثروبيك هيبنوا وخلاص ولا هيبقى في قوه وهيبقى في جوده في السكيلز والنوليدج والحاجات اللي احنا مجمعينها اصلا هيستخدموها ولا هيجيبوا حاجات من بره احنا مجمعين نوليدج وسكيلز هيوظفوها ازاي ومشاريع ومشاريع بتاع الاوتوميشن والبج باونتي اللي عندنا هل هيوظفوها في الخطه ولا لا وهيعملوا فيها ايه وكل الحاجات اللي عندنا والتكامل ما بين المشاريع كلها والضعف وازاي نبقى اقوياء وازاي نبقى فارقين عن الكل وازاي نبقى متقدمين يعني السيستم اللي انا بانيه اللي هو بعت لك الصوره بتاعته مرتين ده ازاي يبقى سيستم ذكي فعلا ويخلينا نفرق عن غيرنا وهكذا
+- **02:41:59** · `01M9KV65BG0Y1KT721K3736MJX` · **VOICE** (0:12) `audio-225b4e8a.ogg` - يعني مثلا انت هنا بتقول للرادار انت مالك ومال حسابي، الرادار ده مش المفروض يتعمل على كل برامج الباج باونتي الممكنة؟ هو محتاج حسابي في ايه؟ ما هو كده كده بيفحص هو بنفسه.
+- **02:41:22** · `01M9KV51KV3YM4N0JHFK42TV2T` - https://x.com/bountywriteups/status/2100407591818137719?a=WNsJDD4xtXGAjwpbDiQ&s=19
+- **02:41:07** · `01M9KV4JFSEMFCYCS0QJ39W0GN` - https://x.com/bountywriteups/status/2095142679764226142?a=O1iqXs3NKqObLCwjfvc&s=19
+- **02:40:57** · `01M9KV495WYT5ACSZXSZY8RBNX` - https://x.com/vulnix0x4/status/2118502352303071414?a=ZPj6cndgX0IYg8ubJq4&s=19
+- **02:40:41** · `01M9KV3SN94JV1SZQYQ1ZETNMC` - https://x.com/DanKornas/status/2067819904917463394?a=SwT9AZkh-zlQ1eCR7fI&s=19
+- **02:40:34** · `01M9KV3J7P1VR3DD1JJ4F0QG0P` · **VOICE** (0:27) `audio-93109929.ogg` - طيب ايه القرارات اللي خدوها؟ يعني هيعملوا ايه في خطه الباجبا والتنفيذ؟ الهورنس هيعملوا فيه ايه ويكملوا ازاي؟ والاجنتات ومش عارف ايه والخطه والرادار والتكامل هيطوروا في ايه وايه اللي ناقص عندنا وايه اللي فيه جابس عندنا وايه اللي محتاج يتميز عندنا وايه اللي محتاج يختبر وكل ده هيختبروه ازاي والنتائج والاصلاحات والمشاكل وكل ده. امال الاجتماع معمول ليه؟
+- **02:39:41** · `01M9KV1YPPM2YG08FEGFG6QC37` - https://x.com/v12sec/status/2082890648374424012?a=r1a3S9arm1pamnoIvwg&s=19
+- **02:39:20** · `01M9KV1A6WV50NKTBZ09BKAVW6` - https://x.com/Dinosn/status/2091384639055073775?a=uNCb6YEUf1JNSkBAQsU&s=19
+- **02:39:06** · `01M9KV0W2Y66SJMABKHW7EVGQC` - زى نا بشأت معاك كدا
+- **02:38:58** · `01M9KV0MYGJEDW28EHAZ6A1ZQF` - اهو
+- **02:38:57** · `01M9KV0KD4EHMNNQHQX1WT9S6Y` - ماهو في شات شايفين بعضه
+- **02:38:17** · `01M9KTZCZYQK57XZ2X4SGW3JM0` - هما ليه مش بيفكرو مع بعض
+- **02:37:58** · `01M9KTYT1P2W87YY2TCHYWKZH4` - http://DECISIONS.md مش قولت انت حطيت في دا
+- **02:37:36** · `01M9KTY4A0CS6AK075EB9SS0K2` - الاجتماع شغال ولا لا
+- **02:37:22** · `01M9KTXQE0A0H0BQXNHPGE53QN` - ملف اى
+- **02:36:45** · `01M9KTWK4J972TE2XE88D84DCP` - https://x.com/calbuldelis69/status/2129636260600017335?a=vb_ZiJuIIGrkq7xrkgg&s=19
+- **02:36:33** · `01M9KTW6TM8R8A8W7GMJZAWZK8` - https://x.com/0x0SojalSec/status/2069087420830900667?a=Y-r4j-vwV0agVvB6Q9s&s=19
+- **02:36:28** · `01M9KTW292Q9BZ7708H2QCR6KZ` - https://x.com/jinwu7878/status/2127636561349271848?a=j59xMNL52JFDmXsAfpM&s=19
+- **02:36:18** · `01M9KTVR0ZEP07GJQBFYDBGXST` - https://x.com/MAXdeg0/status/2089601037153808889?a=a6rkGQVaWaDOJTAkJc4&s=19
+- **02:36:08** · `01M9KTVE86KT6TPE5Y10CXA2XT` - https://x.com/aacle_/status/2110712889162235996?a=IyzkI9pTlBJSrBkh7AE&s=19
+- **02:35:55** · `01M9KTV22AXC9FX53Q5BWEQKPN` - https://x.com/xitsec/status/2129453181373731209?a=cK36j3c7hAaTPwVOxNw&s=19
+- **02:35:07** · `01M9KTSJXESF66MD4WF4NT1DJC` - https://x.com/calbuldelis69/status/2131311978358448282?a=7oDJXev26sfuVgnQiag&s=19
+- **02:34:58** · `01M9KTS9Z06TC9TH122BPF3MC7` - https://x.com/mdp_sec/status/2130871454380224544?a=Rr79Ub9iViv5ZsDUngo&s=19
+- **02:34:51** · `01M9KTS36SY2V6Y26Q0DRYWHNN` - https://x.com/pkqs91/status/2070157806104457395?a=fsyWOUK317vTqobxddI&s=19
+- **02:34:39** · `01M9KTRQY8KMB5KKP5AET9KWGW` - https://x.com/rashcasm/status/2130564576492371980?a=PyXVa1j5s9UBWc7QxyM&s=19
+- **02:34:21** · `01M9KTR63FD5BRTKEYC9WE0JJC` - https://x.com/itsjdraven/status/2113871182617600394?a=kZxgM7qZWTMDHkR4IBE&s=19
+- **02:34:02** · `01M9KTQKPTX1BZXH6XSH70Q4J7` - حط كل حجات مهمه في مفلات مهمه وإمكان متضغش
+- **02:33:48** · `01M9KTQ6BBQ3VT8PNN0C6PM3NQ` - https://x.com/infinitelogins/status/2129939515234029619?a=uLBMhvnPwFg2v1-VTkY&s=19
+- **02:33:18** · `01M9KTP8T9P2BSQX0QB1GE6H5V` - https://x.com/shelleymaeph/status/2129472013819650339?a=CeyYUnuUqVBzJRyOLmQ&s=19
+- **02:33:06** · `01M9KTNXBK3G66D3P1VGQHNS6K` - https://x.com/Alra3ees/status/2131159446042845574?a=KnMGMnAFGGy5piOtHzU&s=19
+- **02:32:52** · `01M9KTNFAEERM89WA7FP59K5JG` - https://x.com/OreoB1scuit/status/2123857433022058880?a=RFGdLYs1teiOiTY5SBw&s=19
+- **02:32:38** · `01M9KTN1FCZHNGF2CGHP27YWJE` - https://x.com/dyfwsammy/status/2125507895861080209?a=abOJme_C8hnrud7dFbE&s=19
+- **02:32:29** · `01M9KTMRGSYC05SRRXP45VS9VX` - https://x.com/martynov014/status/2129552595798913418?a=9BEeF6rOFB895YS5syc&s=19
+- **02:32:10** · `01M9KTM6FSACK3FS1QB4FCX3V0` - https://x.com/Dinosn/status/2093188887854157917?a=dii_orcwZHZsqYy7IRU&s=19
+- **02:32:02** · `01M9KTKYGJQNZTS258BG0X7MZB` - https://x.com/Alra3ees/status/2130453311291613641?a=-ub5kz6tw0myt5sC2Xk&s=19
+- **02:31:54** · `01M9KTKPDR0SX3WVYH5TCXXVBY` - اقصد المفيد لينا مش اى حاجه
+- **02:31:42** · `01M9KTKAQJ044C6FZYCDYV23JH` - https://x.com/HackingTeam77/status/2127061046380675508?a=IpRKau0_ueEci4xjaOw&s=19
+- **02:31:26** · `01M9KTJVBSVPMXQGP9RCNH3HP0` - حط كل الحاجات المهمه هنا وفل اجتماع
+- **02:30:55** · `01M9KTHX791MBBZK3XRGDRJG44` - https://x.com/MAXdeg0/status/2125285970077470820?a=pBQSSMl2VopZemBWBWE&s=19
+- **02:30:09** · `01M9KTGG0MWBCN52PJ59X7876E` - https://x.com/danikkk_wqs/status/2130802142651056168?a=HidHJ-hcctBPaF05R3E&s=19
+- **02:28:34** · `01M9KTDK463B9XB0ETGYDS2B06` - https://x.com/WojakTheDev/status/2131473380956327985?a=X-sgBDvYMhwr8L3tB24&s=19
+- **02:28:17** · `01M9KTD29HP9RZYZKPG0G53G42` - https://x.com/luckyhacker43/status/2128971101531201634?a=socR20Gn5r62sdS_Kyc&s=19
+- **02:27:59** · `01M9KTCH1V9RAJM8Y4PC4NW0ZC` - https://x.com/Argona0x/status/2131403930055643160?a=SLNmevUDcrmW66MnQNk&s=19
+- **02:27:12** · `01M9KTB36AT7E4GQV5ZWX1FC82` - https://x.com/itsjdraven/status/2131312277932675310?a=sgQSfYX_F81_mxQBakk&s=19
+- **02:26:54** · `01M9KTAJ17FJCW4QSX7W17DS1D` - https://x.com/k2sbhai/status/2131445788056395903?a=Zt7cvslK6T8CkHJ0dLQ&s=19
+- **02:26:35** · `01M9KT9YRSSAXJE9ESCM2NXXQR` - دون كل دا عندك في مكان مش يتنسي أو جيت هاب وكذا مكان
+- **02:26:07** · `01M9KT93AD27RR4HKK5GWKFB25` - https://x.com/gvrp_writeups/status/2131322230374076880?a=Tc0NOFM01oP0b7IysyM&s=19
+- **02:25:38** · `01M9KT87FS2BTKYJYT7WSJC246` - خد كل الأفكار المفيده لينا من كل حاجات دى
+- **02:24:58** · `01M9KT705RACRJM3JDYGX9M5TP` - https://x.com/ReconHive/status/2131358526417289675?a=dGw7cMy1z3q0vQCmi0s&s=19
+- **02:23:53** · `01M9KT50NTPFNPWBVRBZAM2D0B` - https://x.com/co11ateral/status/2130850236230959310?a=pCfyHpG-Y0AWHNyc8EA&s=19
+- **02:23:18** · `01M9KT3Z26E9W6NV5RTVQJGDTS` - https://x.com/masarifQ/status/2131298115814916507?a=oa3h1ENIGAdOnQMvjog&s=19
+- **02:22:55** · `01M9KT38EE2MKFK8CV1716P0KR` - https://x.com/h4x0r_dz/status/2131340120900956498?a=bPiuqYHXIlr0cN8pOg8&s=19
+- **02:21:20** · `01M9KT0BZ8E98FP2V2GATZ0DX2` · **VOICE** (0:08) `audio-f59b6f50.ogg` - هز الهز دي كلها بتاع الشات القديم والجديد وتفريغ الريكوردات وكل حاجه.
+- **02:20:55** · `01M9KSZJMFF6BSR2703Z17WSCV` · **VOICE** (0:14) `audio-c8fb8158.ogg` - عايز اشوف الروم كده حوار كاني شركة وبتحل مشاكل الشركة وفي موظفين الشركة قاعدين على الترابيزة بيتكلموا انت عندك الروم اهي وفيها كل حاجة ممكنة وبيردوا على بعض وبيتكلموا.
+- **02:20:35** · `01M9KSYZ5EDACJP1Q4WMEM50F6` · **VOICE** (0:19) `audio-325efaa2.ogg` - وكلوا كلوا وال وال بتاع ده والتايم لاين لازم يقراوا كله القديم بتاع الاسبوعين كله كله يفكر وكل يشوف المشاكل والطرح اللي احنا قلنا عليه في الشات هنا يطرح كل المشاكل ويكلموا بعض
+- **02:19:03** · `01M9KSW5W1HCDKE53JRTEZZXGG` · **VOICE** (0:19) `audio-4a42c8e2.ogg` - وكل الموديلز وكل اللاينات وكل الاجنتات كله يبقى له اكسس على الام دي فايل بتاع الشاتس وعلى ملفات الشاتس اللي مسترجعينها ومفرغينها وعلى ملفات جيت هاب ومشاريع جيت هاب عشان يعرفوا ويفهموا كل حاجة ويشوفوا المشاكل القديمة من الشاتس وكل حاجة.
+- **02:18:28** · `01M9KSV3DRDGZRF5S6VM97MG0Y` · **VOICE** (0:11) `audio-c5c2f683.ogg` - لازم كل اللاينات تشارك وكل الاجنتات ال 15 او 20 اجنت وال 15 او 20 لاين وكل المودلز كله يشارك في الاجتماع بشكل صح.
+- **02:18:08** · `01M9KSTFYADKAFSH3WYGMW31HP` · **VOICE** (0:56) `audio-a1e2dce7.ogg` - مش عايزين بقى كل المشاريع كل المشاريع اللي كنا بنبنيها وما تكملش دي، في حاجات لازم تكمل وحاجات لازم تندمج وحاجات مش عارف ايه، حاجات لازم تتطور وحاجات لازم تتصلح وخطه الباك باوند اللي كل يوم نغير فيها ونبنيها دي واللي ما بنمشيش عليها اصلا، لابد في خطه ثابته يتمشي عليها ولازما كل الحاجات تطرح المشاكل بتاع النورج والسكيلز واللي كنا بنبنيها والكلام ده كله اللي ما كملش. لازما كل ده يطرح، كده كده هم عندهم اكسس على جيت هاب المفروض يقروا كل ده ويقروا الشاتس اللي انت اللي انت مفرغه كله فكل المشاكل دي تطرح وكل واحد يقترح حل ويوصلوا لاتفاق نهائي ولما حد يوصل لاتفاق نهائي بقى في كل الخطط يبدا بقى تنفيذ ويتوزع التنفيذ على كله.
+- **02:15:34** · `01M9KSNS5A45HR35WG6NN7N96F` · **VOICE** (0:36) `audio-c125c5e7.ogg` - مفيش خطط تتنفذ غير لما لما كله يقول بالاجماع اصلاح كامل لكل المشاكل والسيستم والمشاريع وخطط الباج باونتي لازما يبقى في اتفاق من كله على حاجات معينة في كل حاجة ولازما يبقى في قاعدة واحدة الهدف لازما نربط كل حاجة ونستفيد بكل حاجة ونوظف كل حاجة تخدم كل حاجة في صالح الباج باونتي مش احنا مش شغالين كده وخلاص اطرح كل ده يعني المشاكل اللي احنا بنطرحها دي عشان نوصل لحلول افضل ونتائج افضل
+- **02:13:25** · `01M9KSHVHEJQT1YGR3Y8XZ811V` · **VOICE** (0:20) `audio-8b9fc5d4.ogg` - وفي الاخر بقى كل واحد يقول رايه ويفصل كل الحال، مشاريع والهدف والخطط بعد ما نخلص خالص الاجتماع وتبدا بقى توزع شغل وتنفيذ ومقياس وكل حاجه يعني مش هنطرح المشاكل بس لا هنحلها وهنكمله وهننفس وهنقيس يبقى في مقياس.
+- **02:12:27** · `01M9KSG2JTHT4ATK639RMKDDQ9` · **VOICE** (0:05) `audio-12550d42.ogg` - كل ده عندك في الشات لو فحصت الشات بالتفصيل هتعرف تجيب كل حاجه.
+- **02:12:20** · `01M9KSFW19S9AZA0RQWSSTKET5` · **VOICE** (0:12) `audio-2e968673.ogg` - بالظبط يا فيلوس، والترجتس وكل الخطط وكل المشاريع اللي كنا بنبنيها اللي تخص الباك باونتي والسكيورتي خلال الاسبوعين اللي فاتوا كلهم.
+- **02:11:33** · `01M9KSEEDA9SSGSBJKHG1XC15M` · **VOICE** (0:21) `audio-5069e389.ogg` - عشان نوصل لحلول وفي الاخر نوصل بقى لحلول بالاجماع ونبدا في تنفيذ فعلا باصلاح الاخطاء والمشاكل وتنفيذ فعلا في يعني واثبات النتيجه يعني التنفيذ لازما يتثبت بنتيجه كل الكلام ده يتطرح في في الاجتماع
+- **02:11:10** · `01M9KSDR196ERG8VZK4ESZS182` · **VOICE** (0:22) `audio-97a18f9f.ogg` - على سبيل المثال في مشروع كنا بنبني بنبنيه امبارح اسمه المشروع ده قعدنا نبني فيه وما كملش وما استخدمناهوش بشكل صح مع اننا كنا بنبني بشكل احترافي وهكذا بقى المشاريع القديمة كلها لو رجعت للشاتات كلها هتعرف كل حاجة وتعرف تطرح المشاكل بشكل صح بالتفصيل
+- **02:10:35** · `01M9KSCNE8HN7PW8ZFQDTXX4FA` · **VOICE** (0:08) `audio-f630c1f8.ogg` - ايوه، شوف بقى المشاكل نفسها كانت ايه وايه اللي كنا بنتكلم فيه بالتفصيل عشان تعرف تطرحه صح. فاهم؟
+- **02:08:50** · `01M9KS9EXQTVE3ZSYQRVPK8VPR` · **VOICE** (0:06) `audio-b6ec35d1.ogg` - كمل بقى اطرح كل المشاكل دي في الاجتماع واطرح بقيه المشاكل من الشاتات القديمه.
+- **02:08:13** · `01M9KS8BDXG60Q1S58T3Y7XBBF` · **VOICE** (0:10) `audio-e2734d39.ogg` - كمل بقى كمل افحص الشاتات كلها بنفس الطريقة كده هتلاقي كل الأفكار اللي أنا بقول لك عليها دي لازم نطرح المشاكل دي كلها
+- **02:07:47** · `01M9KS7HRN6QKQCW6X23FTFGDC` · **VOICE** (0:15) `audio-75392411.ogg` - وكلنا معايير اللي هنقيس بيها النجاح والنتائج وكل حاجه الكلام ده كله كان في الشات والمقياس هو النتائج والمحاوله والتدريب والتصليح والتطوير كان في خطط كتير قوي
+- **02:06:50** · `01M9KS5STGKRM054TNKXFKSP2R` · **VOICE** (0:42) `audio-c67cf418.ogg` - بسبب طول المشاريع ما بتكملش كنا عاملين مشروع لخطه الايجنت والهارنس واتنسوا والمفروض فكره المشروع دلوقتي تجيبها كنا عاملين مشروع انك تجيب الداتا منين وازاي تبني المشروع وتكمله والمشروع يخدم ايه وهنبنيه ازاي وازاي انك ما تبنيش كل حاجه من من الاول تاني وتاخد كل الحاجات المفيده اللي هي مبنيه اصلا جاهزه وتركبها صح وتاخد المفيد منك كل الكلام ده انا قلته قبل كده انت لو قريت الشاتات والريكوردات المتفرغه هتعرف ومشاكل الباج باونتي اللي طرحتها والميثودولوجي وكل حاجه المفروض تقرا الشاتات المفرغه والريكوردات المفرغه عشان تعرف تطرح كل المشاكل دي
+- **02:04:45** · `01M9KS201G79KK3MXGTJ1M2RZG` · **VOICE** (0:24) `audio-99de1770.ogg` - بالظبط طلع كل حاجة وطرحها في الروم في الاجتماع. انا مش شايف اصلا المفروض فوق ال 15 ايجنت بيتناقشوا والمفروض في مودلز ولاين اب بيتناقشوا انا مش شايف حد بيتناقش خالص في الروم. ومش عارف هم متوصلين اصلا بالملفات وبال بالشاتات وبالتفريغات وبالجيت هاب ولا لا.
+- **02:03:54** · `01M9KS0DZSYCV17K4DWN36XTR0` · **VOICE** (0:09) `audio-6ed7ab23.ogg` - شوف الهيستوري بتاع الشات كله المشاكل اللي طرحت والريكوردات اللي اتفرغت ده بس مش كافي
+- **02:02:19** · `01M9KRXH1B6W7XPD0724YRS9HE` · **VOICE** (0:24) `audio-4412ffea.ogg` - اتكد ان كل الايجنتات فعلا بتعمل اللي انت قلت عليه وبتقرا وبتقارن وبتتكلم وكلهم في روم واحد ال 15 او ال 20 ايجنت وكل الموديلز اتكد ان كله بيتناقش وكله بيشوف وكله بيحل المشاكل وكله بيعمل كل اللي احنا قلنا عليه الاجتماع لازم يتم صح ويتم بشكل كامل ويوصل لافضل نتيجه
+- **02:01:35** · `01M9KRW6J0TCZDSC1MGVQ59BYE` · **VOICE** (0:24) `audio-09f8083c.ogg` - انت نفسك راجع كل الميموري وراجع كل الشاتس بالتفصيل وكل تفريغات الريكوردات وراجع الملفات الام دي والميموري والمشاريع وكل حاجه بالتفصيل عشان تعرف تطرح المشاكل بشكل صح عشان ننهي المشاكل دي خالص ما نعملش زي كل يوم من ثلاث اسابيع.
+- **01:59:18** · `01M9KRR0F0G70BP998Q4SCJH60` · **VOICE** (0:13) `audio-cac69fd5.ogg` - في خطط كتير يعني مثلا المشروع ده عملنا له الخطه 100 مره وما فيش ما فيش حاجه حاجه كملت الشاتات بقى والميموري وكل حاجه فيها كل الحاجات دي.
+- **01:58:41** · `01M9KRPWESGHGHN2GZ3BA6WVD6` · **VOICE** (0:48) `audio-33a35132.ogg` - الباك باونتي نفسه والخطط اللي بنيناها، الخطط اللي بنيناها، اللايف سايكل باك باونتي والخطط اللي بنيناها للدوبليكيت والرادار، كل الخطط دي ما فيش حاجة منهم وصلتنا لنتيجة، ليه؟ لأنها مش مستمرة وما فيش حاجة كملت للآخر وما فيش مشروع كبير يلمهم كلهم وكل الكلام ده لازم يطرح. باك باونتي نفسه، احنا عندنا خطة إزاي نسبق الكل وكان عندنا خطة إزاي نعمل فلوس وكل الكلام ده المفروض في الشاتات القديمة وفي الملفات الـ MD وفي جيت هاب وفي كل حاجة، كل ده لازم يطرح ومش هيعرفوا يطرحوا أسئلة صح غير لما يقروا كل الهيستوري ويقارنوا ويبحثوا ويشوفوا، لازما كل الأجينتات والموديلز وكله يشارك.
+- **01:57:51** · `01M9KRNB76R9RJZV4WFHVQG45S` · attachment - the file is not named in the record
+- **01:57:51** · `01M9KRNBE3T1C30W55P1FDHH84` · attachment - the file is not named in the record
+- **01:57:34** · `01M9KRMTVBTQD5ZY6E0H4MA806` · **VOICE** (0:12) `audio-e563ad8f.ogg` - على سبيل المثال المشروع اللي هبعتهولك ده دلوقتي اطرحه مثلا ليه مكملش؟ مكملش ليه؟ خلص ولا لا؟ ايه اللي منفذ فعلي؟ وهكذا في بقيه المشاريع بقى.
+- **01:57:04** · `01M9KRKXGV1XJJHB3N7RAYGKGK` · **VOICE** (0:34) `audio-f0b88521.ogg` - اللي هو كل الاجنتات والمودلز يقروا كل حاجه بالتفصيل وكل الشاتس القديمه وكل الاخطاء وكل الملفات وكل المشاريع وكل حاجه في اخر اسبوعين في الاخر بقى يطرحوا المشاكل وكلهم وينقدوا يعني بس يقسمهم كده يعني يقسمهم بشكل كويس واحترافي او يخليهم يشتغلوا بقى يبحثوا ويقارنوا ويشوفوا ايه الافضل المفروض نعمل ايه كل حاجات توصلنا لنتائج افضل في الباك باونتي وفي المشاريع وفي خطه الهانت وفي كل حاجه
+- **01:56:12** · `01M9KRJAG6JCWVP24EH6J3TNDH` - ماشي كملو وتأكد من كل حاجه علشان الإجتماع يتم صح
+- **01:52:50** · `01M9KRC5690CZ67794EVX9T9CX` · **VOICE** (0:29) `audio-c9ed20f3.ogg` - تمام، كل ال 20 ايجنت بقى او الايجنتات اللي مشاركة وكل المودلز وكل اللاينات كله يشارك بقى يفحص الملفات كلها والمشاريع اللي شغالين عليها في الباج باونتي ويفحص ملفات الميموري وملفات الشات كلها عشان يفهم ويعرف كل حاجة ويعرف احنا كنا بنعدي على مشاكل ايه وبنحاول نصلح ايه وبنحاول نوصل لايه. كل ده عشان نوصل لشكل أفضل في الباج باونتي، لازما كل ده كلهم يقروا كل حاجة ويبدأوا يتناقشوا بقى في كل حاجة.
+- **01:50:20** · `01M9KR7K07P3V72PBNV4QTNPPD` · **VOICE** (0:23) `audio-0a5205e9.ogg` - ولازم تشاركهم كل الملفات بتاع الميموري وملفات تفريغ الشات وملفات المشاريع بتاع جيت هاب وملفات الام دي وكل الحاجات اللي اشتغلنا عليها في جيت هاب ياخدوا عليها اكسس عشان عشان تقدروا تحللوا الصورة العامة بشكل صح والشاتات يقروها كلها عشان يشوفوا الاخطاء وايه اللي قررناه وايه اللي كنا عايزينه وما تعملش وكل الحاجات دي.
+- **01:47:09** · `01M9KR1S1DX1T3E4TMPQJPAKR4` · **VOICE** (0:37) `audio-409b15d1.ogg` - في الباكبونتي عموما، الخطة اللي احنا بقالنا اسبوعين بنسقط فيها ونعك فيها ونظبط وكل يوم نعك ونظبط، فكك من حوار تارجت واحد دلوقتي ده. احنا بنتكلم في خطة لحل كل المشاكل. احنا كنا بنبني مشاريع ومش عارف ايه وكل شوية نهنت بطريقة و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و و
+- **01:46:28** · `01M9KR0GRQ825WA9FN2YJ056ZD` · **VOICE** (0:28) `audio-9617e28d.ogg` - تمام، عايز كله يشارك في الاجتماع وتديهم كل الداتا بتاعتنا اللي من الشاتات للميموري لملفات جيت هاب، كل واحد يقرا الداتا دي عشان تتكلموا صح وتشوفوا الأخطاء وتعملوا كل حاجة. والاجتماع ده يبقى نظرة عامة لكل حاجة عشان توصلوا لحل نهائي في كل حاجة ومتفق عليه من الكل.
+- **01:44:50** · `01M9KQXH2MN97PTY9MXHS4VKJT` · **VOICE** (0:32) `audio-645bf957.ogg` - انا عاوز الروم يبان فيها ال 25 ايجنت وانتوا بتتكلموا بعض والمودلز كمان كله بيكلم بعضه وبيطرح مشاكل وبينقدوا وبيتتناقشوا عشان نفضل نوصل لافضل حلول بس كل ده يحصل لما تقراوا الذاكرة كلها كله يقرا الذاكرة كلها ويقرا كل الشاتس القديمة ويقروا ملفات ال MD في الميموري وكل مشاريع الجيت هاب اللي عملناها اخر تلات اسابيع اللي تخص الباك باونتي والسيكيورتي وكل حاجة تتناقش.
+- **01:44:10** · `01M9KQW9JXTJTQ9B5MS22EZDKQ` · **VOICE** (0:26) `audio-69ef522d.ogg` - فين الروم؟ انا مش شايف روم والمفروض كل الاجنتات تشارك، كل الاجنتات يعني اقل حاجة 20 ايجنت يشاركوا في الروم وكل المودلز وكل اللاينات وانتوا تتناقشوا وتطرحوا كل حاجة. تطرحوا المشاريع بتاع الباج باونتي واللي عملناه في الباج باونتي واللي عملناه اخر اسبوعين والخطط والميثودولوجي وكل اللي عملناه غلط وصح واللي عملناه عايزين نطرح كل حاجة.
+- **01:43:27** · `01M9KQV0020JDZAB7PTKZ1RC5N` - اطرحو بس كل حاجه وسيبك من شغل العشوائي دا
+- **01:41:48** · `01M9KQQZ2FCJ4RN7A18PJXF5CM` - ياريت منقرش وجع قلب كل يوم وجمع كل الايجنات والينات والمودلز فل روم وتكلمو. وصح النيم يتكلم كمان وشارك معاهم كل الميمورى فايل وكل حاجه وكل تايم لاين علشان يعرفوا اي الي حصل كل ول تلت أسابيع عدة وشوفو الافضل وحلول
+- **01:40:30** · `01M9KQNK91J104JX7S8PS0NSQE` - الفلوس مهمه انو بيدفع اقصد ملكشوعوه بطريقه الدفع محاوله
+- **01:39:34** · `01M9KQKW4AGS4YA3TK44FH76Z9` - كلام دا مش عندى فل ميمورى والشاتت
+- **01:39:25** · `01M9KQKK3K2ZCVGH6M5782M9MH` - قولت ميت مره ودي قاعده عندك ملكش دعوه بل ريبورت وطريقه الدفع. اهم حاجه تختارو افصل مسارات وتجيبو فيها بجز ومش دوبليكت
+- **01:37:29** · `01M9KQG22RG0EF5CPRSTX806E9` - بس دا شغل سطحي وحجات بدايه مش بتجيتب نتيجه وتكلما ميت مره في دا وبننا ميت خطه ليه مش بتمشو عليها
+- **01:36:46** · `01M9KQEQQ21370G642BTAY7TT1` - زوهو دا افضل حاجه ولا اخترتو حجات تانيه شوف الهستورى شات كلو والميمورى فايل mdعلي جيت هاب كل دا في الاجتماع كل الايجنات والينز والمودلز دخل كل دا في روم وتكلمو
+- **01:35:43** · `01M9KQCTZ47MGZ05FWCRECHWQH` - ماشي
+- **01:35:21** · `01M9KQC52S1FD931DR6P6WYWZD` - البج باونتي
+- **01:35:05** · `01M9KQBNE74VB48E4PAATQ7N0R` - شغل الايجنتانت بتاعتك انت كله صح
+- **01:34:45** · `01M9KQB1ZJN176TB8EWPY7JPD6` - طيب والشاتس وريكورردات القديمة موجوده
+- **01:34:09** · `01M9KQ9YCTZ9QP9C5S66BW13BA` - احنا عاملين نحل مشكال وكملنامش في حل مشكال الشغل والشغل نفسه
+- **01:33:32** · `01M9KQ8V3GKQWBK6Z0BNJM4140` - وريكورردات كمان
+- **01:33:15** · `01M9KQ89YJQ99A4KH3ZVME9MMM` - لوحده من غير محد يحدث كل شوايه
+- **01:32:55** · `01M9KQ7P6BHZ5M9WTDPC81JTW7` - لازم التايم لاين يتحدث من شات هنا لوحده كل نص ساعه او ساعه
+- **01:29:17** · `01M9KQ11Y1S2SET1M4QCXEPGBD` - حل كل مشكال وكمل
+- **01:25:34** · `01M9KPT7J6M5K8CWT18A93C91N` - فل الهانت
+- **01:25:20** · `01M9KPSTERW4F5E9W9YHASJ28N` - والايجنتات والينات مش شغاله ليه
+- **01:24:21** · `01M9KPR0YP8TT799W4W8DDCD7X` - والشغل واليج باونتي شغال ولا لا
+- **01:24:11** · `01M9KPQPN0844KPY282HM307D7` - الاجتماع شغال ولا لا
+- **01:23:32** · `01M9KPPH8VXJAC7VKQ5JECKHVG` - وافقت
+- **01:14:05** · `01M9KP56VY5XRVNYZQS7R9B32X` - شوف الأفضل وكمل
+- **01:13:03** · `01M9KP3AJJFM8X2NBE3MK78D49` · **VOICE** (0:24) `audio-57fee2e1.ogg` - شغلهم على هدف والباك باونتي وشغلهم يساعدوا في التحليل مع المودلز وفي الرومات عشان نوصل للهدف وذكرهم بال ام دي ملفات الذاكرة وملفات اللي هي اللاين
+- **01:13:03** · `01M9KP3AMT3W5KTYX24CAHY0NK` · **VOICE** (0:11) `audio-1de2d7c1.ogg` - وتربط كل اللاينات والايجنتات والمودلز والرومز بالملف بتاع التايم لاين اللي على الدرايف أو مش عارف فين.
+- **01:12:01** · `01M9KP1DYFT1V2XCZVQM0EEKB8` · **VOICE** (0:07) `audio-10fbf39b.ogg` - عشان اي حاجه هنا في الشات سواء ريكورد او رساله يبقوا عندهم معرفه بيها.
+- **01:12:01** · `01M9KP1E0SSAJ8AN5EYKQEVYWP` - شوف الأفضل وكمل
+- **01:10:58** · `01M9KNZFZEYKQHKY6T3HT7WYT5` - الفيديو فين
+- **01:10:40** · `01M9KNYYQ3GJAK253JQAFDXPM3` · **VOICE** (0:21) `audio-28a3ca17.ogg` - انا شايف المودلز اللي شغاله في الرومات ما بتطلعش حاجه ومش بتعمل حاجه فانت الافضل تشغل مع المودلز دي ايجنتات من عندك انت عندك 25 ايجنت فشغلهم وظفهم ووزعهم وزع اللاينات ازاي مشغل تحت بس وسايب وسايب بقيه العشرين نايمين
+- **01:09:57** · `01M9KNXN8TRCBB563DMY8NJK7M` - وا ى الي وقف
+- **01:09:54** · `01M9KNXHGDKGH2D8CRQE5JFNWN` - كام واحد شغال دلوقتي
+- **01:09:46** · `01M9KNXAB176ME3NSVNJ664ZGA` - الايجنتات والينات بتاعتك انت شغاله علي اى
+- **00:55:14** · `01M9KN2PKCM5H5W61N4D2P66HC` · **VOICE** (0:06) `audio-bacf62bc.ogg` - كل حاجة على جيت هاب خليهم يقروها و و ويسردوا كل حاجة صح.
+- **00:54:58** · `01M9KN26P497FBSHWQP2MN0YSK` · **VOICE** (0:46) `audio-b3e0a294.ogg` - لازم تشاركوا كل المشاريع فعلا اللي كنا بنبنيها الاسبوعين اللي فاتوا، اللي كنا بنبنيه، مشاريع الجاهزة اللي كنا بنشتغل عليها، والمشروع الكبير اللي هو فيه صورتين والطريقة اللي كنا بنهنت بيها والطريقة المفروض نهنت بيها والاخطاء اللي وقعنا فيها والشات نفسه والميموري والريكوردات كل ده شاركوه مع بعض. خليهم يخلي المودلز والايجنتات وكل ده يشوفوا الحاجات دي فعلا ويقروها ويتناقشوا بقى يشوفوا ايه الغلط وايه الصح وكل واحد يفكر فاهم ويبحثوا ويقارنوا وكده، انا عايز الشات خدوا وقت براحتكوا بس اهم حاجة نحل كل المشاكل ونوصل لافضل مسارات وافضل نتيجة.
+- **00:47:27** · `01M9KMME4DTKEH5PQG5Z2JC65W` - واي المفيد فيه وهيفيد بقاى فل بج باونتي والسيكورتى
+- **00:47:01** · `01M9KMKMVTCH6DZDEHJH928DR5` - وكمان كل علمنا فل مشورع وازى ومصدره وبنحل مشكال اى وكل حاجه
+- **00:46:12** · `01M9KMJ4YX23126EJ0M5A17RXB` - فل الاجتماع
+- **00:46:05** · `01M9KMHY087E7D4CC0RX2Y61C9` - لازم النقاش يبقا الهدف للتحسن والإنتاج احسن واستغلال القدرات وتحليل. مشاكل الجابس وتطور ومش كلام بس بناء علي بحث وتحليل ومقارنات ويكون في هدف انتي نوصل لنتيجه مش كلام وخلاص
+- **00:45:15** · `01M9KMGDE2WAPSPENRB7YBP4WG` - كملو
+- **00:44:51** · `01M9KMFP4VA3R5QM8Y99CNTGVM` - شغال بس طريقه الفيديو لازم تبقي مفصله قويه واحترافيه تخليني اخش أصم المشورع واقدر اعمل بريزنتيشن
+- **00:41:30** · `01M9KM9J37ZCT4TJYA6DP9C9F6` · **VOICE** (0:11) `audio-a881dfe0.ogg` - وبعدين انا مش شايف اي اجتماع في الرومز ما بين الايجنتات وما بينك وما بين اللاينات وما بين الموديلز اللي عندنا هما مش شايف اي حاجه يعني.
+- **00:39:35** · `01M9KM61B6KMM7002XPF13G64T` · **VOICE** (0:04) `audio-2bccd4ec.ogg` - شوف الافضل وكاميرا اهم حاجه الفيديو تعمل صح وخلاص.
+- **00:39:02** · `01M9KM515Z80DWKSB11EJMEM8F` · **VOICE** (0:43) `audio-d433767e.ogg` - عاوزك تستخرج الذاكرة كلها والشات كله ملفات الميموري بتاع الـ MD دي وتشاركها في الاجتماع. وتشوف كل الأخطاء اللي إحنا كنا بنتكلم فيها في الـ Bug Bounty اللي أنا قعدت أعدل عليكم فيها الـ 3 أسابيع اللي فاتوا كلها عشان نبني فيها، يعني مثلًا الـ Harness ومشاريع بناء المشاريع دي في حاجات كتير اتكلمنا فيها. في الشات هنا أنتم ما اتكلمتوش فيها دلوقتي، الـ Bug Bounty في حاجات كتير أنا اتكلمت فيها أنتم ما اتكلمتوش فيها دلوقتي. فملفات الـ MD بتاع الذاكرة الموجودة في GitHub وشاركها في الاجتماع وتناقشوا وتناقضوا وشوفوا بس ابحثوا بجد وافحصوا كل حاجة بجد مش كلام وخلاص.
+- **00:38:07** · `01M9KM3BWP5QFF3TX0K86B3QZP` - كملو
+- **00:37:46** · `01M9KM2Q2SSWXDJHHSJGN1WPGD` · **VOICE** (0:14) `audio-d69c5eb7.ogg` - مش عايز اصوات من دي في اصوات احنا كنا عاملينها منزلينها من في الشات ابحث عنها او اسال الايجنت عليها كنا مختارينها الاصوات اللي بنعمل بيها الفيديوهات بتاع اليوتيوب
+- **00:23:56** · `01M9KK9CZFE9JPCRVBZ9ESZC5G` - دا فيديو 30ثانيه وتعليق الصوتي عار مش نفس النامذج الي كنا منزلينخا من هاجننج فيس و جميني المفورض كل دا عندك
+- **00:23:13** · `01M9KK82QSBQCC99VGKCXV8D73` - الإجتماع شغال لسه المفورض تترحو كل حاجه علشان نوصل لحلول ومنفضلش في نفس مسارات كل يوم
+- **00:05:08** · `01M9KJ6YTAJWC4XPMNDTD0XH1W` - ضعيف جدا مقارنه ببقيت للمشاريع القويه في كل جوانب زى Artex مثلا فلزام تدخل كل حاجه المهمه عندك وقويه اتنقشو صح فكل الافاكر وزى الايجنتات مثلا agent bug hunter والاسلكلز والهانرس والاتوميشن وكل حاجه عندنا اطرحوها فل اجتماع
+- **00:03:38** · `01M9KJ479YZMX4Q56EJ5GCJ729` - كمل
+- **00:03:27** · `01M9KJ3VYDY2RYQXPVG2YAP27Z` · attachment - the file is not named in the record
+- **00:03:26** · `01M9KJ3V646Q49TMHQS9PBJ1F0` - المشورع دا شغال فعلياً ولا لا
+- **00:03:03** · `01M9KJ35C7JQAGMBH8M2FSDDNE` - لسه لازم تدرس صح ويكون الهدف انكو توصلو لأفضل حاجه
+- **00:02:31** · `01M9KJ25B321DNCJQWEFM15ZMS` - الاجتماع شغال كويس ودراسه
+- **00:02:21** · `01M9KJ1VVH1TVNHSX1ZEBWPCKZ` - كملو وثبتو كل محتاجينو
+- **00:02:01** · `01M9KJ18MHV9FC817BT3G4MW9W` - شوف الأفضل وكمل
+- **00:01:44** · `01M9KJ0R72BCRDSK80K0H1YY51` - عندنا تلوز كتير مثبتنها عكم اكيد هتساعد
+- **00:01:24** · `01M9KJ04HWBNBW3VH01WVWF4J1` - كمل. شوفو كل حلول وكملو وسجلو
+- **00:01:03** · `01M9KHZFAN21KT8TD90AEK4KE3` - والفيديو
+- **00:00:51** · `01M9KHZ3N1QCZ14DTZQNDJ99YJ` - عاوزه يلقي وجهه اعملو فل متصفح واد واضيفاتا وشغل ديكو وكل حاجه زى المشورع
+- **00:00:23** · `01M9KHY93YBQKWYMK2ZS4N6ED2` - كمل. ودرسو كل ريبهوات الي عندنا فعليا كلها مش الي ستارز بس
+- **23:59:51** · `01M9KHX9HEN6F3NTS5ZKQBD4W3` - شوفو الأفضل وكملو
+- **23:59:37** · `01M9KHWW35NFCZ5Q9F37Q5H8F7` - كمل
+- **23:59:05** · `01M9KHVWSC3D13FJG3QC8VHJ4Y` - والحل
+- **23:58:36** · `01M9KHTZW2YK4SRQYG8EQ5HW4B` - مش معيا كارت أتصرف في كارت أو طريقه وكمل
+- **23:57:49** · `01M9KHSJ5SNHATMEVS2A28VWNA` · **VOICE** (0:20) `audio-8cde3724.ogg` - تدرس كل الريبوز اللي عاملين لها ستارز وكل الريبوز اللي عندنا فعليا في ريبوز مهم كتير في ريبوز بتاع ايجنت باج هانتر في ريبوز بتاع السكيلز في ريبوز بتاع تيبس اند تريكس في ريبوز بتاع النوليدج في ريبوز بتاع الداتا نفسها في حاجات كتير لازم تدرس في الاجتماع.
+- **23:56:40** · `01M9KHQEXS7V996QYB36CNT8MR` - شوف الأفضل وكمل
+- **23:55:45** · `01M9KHNSMDHYBKNXZK1X7RKRH2` · **VOICE** (0:24) `audio-20e874e3.ogg` - عندك اثنين ريبو الارتكس وعندك ريبو ليجند باك هانتر وعندك ستارز الاجنتس كتير وعندك ريبوز كتير كل ده لازم يتدرس وال ااا ويخش في الاجتماع والهيرنس وكل حاجه والسكيلز والنولدج ولازما نستفيد من كل ده مش هيبقى مشاريع وخلاص.
+- **23:54:56** · `01M9KHM96ZGKFRZ5C2KDZ049H9` - شوفو الأفضل وكملو
+- **23:54:39** · `01M9KHKRVVH3HD5ERJ8D4TS8JN` - كدا انتو مش بتراجعو اي حاجه في جيت هاب
+- **23:54:24** · `01M9KHKAGFWHDB8WCW322CZH9J` - كل دا موجود في جيت هاب
+- **23:53:58** · `01M9KHJG8ZTZKNDMXAMY6HFPFK` · **VOICE** (0:08) `audio-04857d62.ogg` - ايوه وده يتربط بالريبوفعلا يبقى باك اند وفرونت اند مثلا او داتا حقيقيه يعني مش مش حاجات عبيطه.
+- **23:53:32** · `01M9KHHQBNZNRJ6WSZVQP7DND8` · **VOICE** (0:06) `audio-b73bb794.ogg` - كل المشاريع اللي عندنا على جيت هاب لازما تتدرس. احنا بنستفادش بحاجه منهم ليه؟
+- **23:53:14** · `01M9KHH6291GHT6NGE5EMHT0GC` - عاوز وجهه وكل حاجه احترافيه ويشتغل علي لاب كمان مش موبايل بس ويحاكي كل حاجه تقنع الدكتور
+- **23:52:36** · `01M9KHG10AX7NQM54X55RE463G` · **VOICE** (0:22) `audio-2814b552.ogg` - هو الـ agent بتاع الـ club والـ arctic harness والـ system harness اللي احنا كل ده ايه لازمته؟ كل ده ايه قيمته؟ هل هل الحاجات دي كلها مش شغالة على الـ server وفي حد بيديرها؟ ولا ايه الكلام؟ هنستفيد منها ازاي؟ اسألهم برضه في الاجتماع كلهم.
+- **23:51:46** · `01M9KHEG7WKHZ7PNZAJKDCJM85` - لازم تكملو اجتماع علي كل مشكال دى وتحلوها والي زى دي والجديد كلو مش تاجرت واحد بس
+- **23:49:57** · `01M9KHB57V98MZEXWGXD3N8WGN` - ابحثو
+- **23:49:45** · `01M9KHASZ6VNSR3AZVWM00CN2A` - اعمل وكمل
+- **23:47:57** · `01M9KH7GJN00KA5QR3DSB7C6H9` - 0xGus1337: https://github.com/Core-RCE/ARTEX-original-version https://dash.packet.ai/auth/signup?ref=quantum-kraken-8543 deepseek ان free لحد يوم 16 شوف دول مفيدين لشغل
+- **23:47:12** · `01M9KH644E5K5P301N6HYEEQ24` · **VOICE** (0:07) `audio-39e7f6da.ogg` - عشان كده ده كله يشتغل مع بعضه، كله يساعد بعضه عشان القوى تبقى أكتر والنتائج تبقى أفضل وأكتر.
+- **23:46:45** · `01M9KH5A6ZYDBHVV3DTR1BMEKF` - ماشي
+- **23:46:36** · `01M9KH50N1940N840M5FTE4Q7H` · **VOICE** (0:26) `audio-4453c611.ogg` - هو ما تشغلش بس المودلز اللي على الرومات لا شغل الاجنتات اللي عندك لان انت عندك حاجات قوية كلود والحاجات القوية اللي عندك في السيستم بتاعك فشغلهم برده ويساعدوا المودلز ويساعدوا في الرومات ويساعدوا في الشغل انت عندك 25 ايجنت وعندك لاينات كتير والاجنتات بتستخدم مودل قوية
+- **23:43:34** · `01M9KGZFD5J0H6C9SKB4BMVHEW` - ماشي كمل وصيف حجات مجانيه كتير واوبشن اكتر شغل حد يبخث
+- **23:43:11** · `01M9KGYRV16M4NH1X7KA0JRRD9` - ملف عندك كدا كدا راجع الايجنتات والشات انتي الي كنت عمله من ساعه ساعه ونص
+- **23:42:29** · `01M9KGXFRGNH7Q113RREAX7TX3` - ملف دا بتاع مشورع دتا ساينس الي نات علمته هو دا الي عاوز عليه الفيديو وتعليق بل اصوات الي عندنا وطريقه الي خترنها من فتره اسال الايجنتات
+- **23:41:34** · `01M9KGVTNB75JS1BAZJJZ44CPJ` - ابحثو اكتر وشوفو الافضل بس مفيش فلوس معيا
+- **23:41:12** · `01M9KGV4VGDVW4E4Y1G5AJ0PST` - عاوز فيديو احترافي يخليني اشرب المشروع بنس الطريقه والتعليق الي انت كنت عامل بيه ماده معدلات تفاصيله وبقيت المواد عاوز فديو يخلني اعرف اقدم بريزنتيشنىقوى قادم دكتوره وكمان اجرب قدامهم كل علمنا من موبايل ويطلع نتيجه قدامه
+- **23:41:12** · `01M9KGV5258DTF5SPNKR7Y9T2V` - [The user sent an attachment that could not be downloaded]
+- **23:39:19** · `01M9KGQP12B0MYD34C0JT9XWV0` - كملو
+- **23:38:45** · `01M9KGPMVYRAK5QZKZ22NM8N7W` - طب والحل لازم الاجتماع يتم
+- **23:28:19** · `01M9KG3HXV7MZTY8505DC11DFX` · **VOICE** (0:39) `audio-810d6c69.ogg` - واديهم اكسس بقى على الدرايفات وعلى الايميلات على قصدي الجيت هاب وعلى الدرايفات وعلى أي حاجة محتاجها يخزنوا فيها ويشاركوا فيها ملفات ويبقى عندهم بقى ملفات الـ ام دي بتاع الـ سكيلز وبتاع الـ نولدج وبتاع والـ هيرنس وكل حاجة تتوظف صح فكروا مع بعض كده وحللوا كل حاجة مع بعض عشان الدنيا ما تتعكش وما يبقاش لها لازمة لأن العك مش هيطلع نتيجة لازم كل حاجة تتوظف صح وتتعمل صح وتتبني صح ولو في مشكلة تتصحح وكده خدوا رأي الليجنتات واتكلموا وخدوا رأي المودلز نفسها اللي هي في الرومز واتكلموا اعملوا اجتماع مشترك كلكم
+- **23:26:45** · `01M9KG0NPFKS1ETQWRTFXVJ0BJ` · **VOICE** (1:20) `audio-e50beff1.ogg` - ومعاك الايميلات بقى اديهم كل الايميلات يعني اكيد في تارجت هتحتاج اتنين اكونت فهم بقى اللي هيخشوا على التارجت دي بتيم بايميل او او اسمه ايه ده او ميل بوكس او الحاجات دي ويبقى معاهم بقى براوزر وكل حاجه هيحتاجوها ثبت لهم كل حاجه على السيرفر براوزر بقى وبتاع ده بروكسي وايميلات وكل حاجه هيحتاجوها في الباك باونتي ثبتها لهم واربط لهم السيستم بشكل كامل واعمل انتيجريشن معاهم انتيجريشن مع اللاينات وانتيجريشن مع الاجنتات انتيجريشن مع الرولز انتيجريشن مع المودلز ووزع بقى الشغل وكل حاجه واعمل بقى باك باونتي لايف سايكل كامله بشكل صحيح بالميثودولوجي بتاعتنا وخلي كل الداتا تتوزع صح وكل النولدج تتوزع صح وكل التولز تتوزع صح وكل السكيلز تتوزع صح يعني كاننا كاني كان احنا شركه سيكيورتي ريسيرش شغاله كلها انا عايز كاني 20 30 باج هانتر عندهم خبره 20 سنه شغالين والمقياس هو النتائج
+- **23:21:23** · `01M9KFPV2ZMNBPK485KK9PEG42` - تابع بقا وحل كل مشاكل فل بج باونتي معاهم الي قولت عليها وتأكد انى كل ربط صح وكل الشغل ماشي صح
+- **23:20:19** · `01M9KFMWKBV112DBSME9HF0XFF` - اوك
+- **23:19:39** · `01M9KFKNMK4K3WZ02XQZZV54JA` - عملت د. ولا لسه
+- **23:19:17** · `01M9KFK0AKCX35MRJG3AB5R52R` · **VOICE** (0:18) `audio-d28fe6db.ogg` - والنولدج والسكيلز اللي عندنا لازم يستخدموها ولو في نولدج ناقصة أو سكيلز وفيها جابس نكملها عشان يستخدموها برضه بس لازم يستخدموها إجباري واللاينوت والآيجنتات والمودلز والرومز والمشاريع كلها.
+- **23:18:22** · `01M9KFHAPCVFBZE74DVQGV7MTC` · **VOICE** (1:22) `audio-82f74096.ogg` - واستغلال الميموري اللي عندنا واستغلال النولدج والسكيلز النولدج والسكيلز اللي على جيت هاب كلها تتوزع صح والتيبس والتريكس والهيرنس وكل الحاجات المشاريع اللي على جيت هاب دي نستخدمها فعلا تخدم على المودلز والايناز والاجنتات يعني تفيدهم فعلا مش بس تبقى محطوطة كده وخلاص ونستخدم فعلا الاوتوميشن ونشغله ونشغل السكريبتات وكل نشغل كل حاجة ممكنة يعني نمشي صح من اول الاوسنت بالطرق المختلفة اللي احنا عملناها للريكون للبلاي بوك اللي عملناه بتاع الانفورميشن ديسكلوجر اللي بعد كده بقى نخش على التارجت سواء وايلد كارد او دومين ونبدأ بقى نحلل كل السبدومينز والتارجت ونحلل كل ملفات الجي اس والمن جي اس ونشوف كل التارجت بيكلم بعضه ازاي ونشوف السيرفر ونشوف كل حاجة ونشوف من اين تؤكل الكتف ونعمل الاتاك تشين بناء على التحليل ونعمل الاتاك نفسه بناء على تحليل كل التارجت ونبني ادفانسد افكار ونبني كل حاجة كل الكلام ده مدون عندك في الميموري المفروض اصلا الخطة دي تبقى عند الرومز وعند الاجنتات وعند الايناز وكل ده المفروض يبقى مشترك ما بينهم امال الخطة اللي انتوا شغالين عليها هي ايه اصلا؟
+- **23:16:32** · `01M9KFDZ4B8PB5MV9Q70X8SMY2` - ازى رن خلص في دقيقه دا شغل بج بوانتي هانتر وسيكورتي ريسرش خبره 20سنه دا كل دا بياخد ساعات
+- **23:14:52** · `01M9KFAXXDZ5M8MTJ0BBJP4KGH` - اعمل هنا فل شاشه فل مولدز في كل الرموز اني مودلز تظهر وادس see more علشان اشوف كله لاني كدا واحده نص الشاشه فهمت قصدى
+- **23:13:27** · `01M9KF8AFTK6NXDSJFWVMS5SAQ` - شغل الرومز والمودلز والسرفر والايجنتات والينات وكل حاجه صح ووزع كل شغل والخطط
+- **23:12:22** · `01M9KF6B035XZCAYQD9V89HDP7` - ليا
+- **23:12:20** · `01M9KF69EASDN4A2HYZAA8VQNH` - الفلوس مش قصدى انك عاوز تبلغ قصدى بجز انت تحبها قويه مش دوبلكيت وفكك من الإبلاغ وطرق الدفع دا محلول سيبه لبا
+- **23:11:41** · `01M9KF536R5Z0KHQ9408CA6THN` - نشوف من اين تاكل الكتف
+- **23:11:27** · `01M9KF4NM7W8FCV8B18HP2JHV3` - الفلوس فل بج باونتي اهم حاجه
+- **23:11:17** · `01M9KF4BFKEQKJTVXDPPZKJVP4` - الهدف زى مقولنا زمان فلوس بجز حقيقه مش فلس بوزتيف وامكبت واضح شغل قوى مش عك وسكطحيه موظف كل حاجه ممكنه معنا ونوظف كل حاجه صح نبعد عن دوبلكيت ومفيش حاجه قويه هتيجي غير بل شغل صح
+- **23:10:11** · `01M9KF2BR56BEP3XPW25Q6R0C2` - اتنقشو وشوفو الافضل وكملو
+- **23:09:46** · `01M9KF1JJWTF83GJ74WXGWFT3J` - كملو
+- **23:09:17** · `01M9KF0PD45G9T8XXQ4CHH3G8J` - اوك
+- **23:05:53** · `01M9KETF4AAVRAZAKXS0NXTEHA` - كملو
+- **23:05:47** · `01M9KET96P2ZR31XV9RRJX0M8D` - كمل
+- **23:05:09** · `01M9KES3ZDQYRMXB8TE4RPY0ZS` - بعد كل دا كل الرومز تشتغل علي تاجرت فعلي علشان نشوف النتاج والقياس
+- **23:04:43** · `01M9KERB0EZQB0MY5AS6JYW6DX` - كمل. وتأكدو من كل حجات فعلي مش كلام بس
+- **23:04:11** · `01M9KEQBF2Y8BDQF7CST63Z0BR` - ونسيان والتقطيع عاوزين حلول كمان افضل وكمل
+- **23:03:51** · `01M9KEPQXWSQAKYD7PTYEH8WJY` - لازم المولدز والرومز تشتغل علي كلا الي فل صورخ
+- **23:03:28** · `01M9KEP1CE87PCVS9AJN7VH0YT` - والحل
+- **23:03:10** · `01M9KENFYYNXEBHN4X1RHVSQGS` · attachment - the file is not named in the record
+- **23:03:09** · `01M9KENEX259M4Q3ZXEQSCSACY` · attachment - the file is not named in the record
+- **23:02:57** · `01M9KEN33QQAG3K18AMZXNK3HB` - يفحص يطور يكتمل يغل ويطلع نتاج والسيتم كلو يشتغل زى الصوره الي هبعته
+- **23:02:15** · `01M9KEKTAMCQW32NDH1G25XC7F` - مش كل ريبوز
+- **23:02:11** · `01M9KEKP3RKV7NB92Y8TZNH7Z2` - اقصد بتوع البج باونتي المهمين
+- **23:01:52** · `01M9KEK4A98SZQMZ7ZMNMGFQZ7` - كمل
+- **23:01:41** · `01M9KEJS9E4M3CX5CFG26V48RZ` - مشاريع جيت هاب نزلت كلها علي سيرفر والمودلز بدأ تشغل فيها وتشتغل عليها ولا لا
+- **23:01:08** · `01M9KEHS1B05PY5F5T9YVMX2ZE` - كملو وفكرو في كل الإصلاحات والتكامل
+- **23:00:10** · `01M9KEG0VBSEE6FC459TVRDJXK` - كمل
+- **23:00:00** · `01M9KEFPNYRAT9ZWPVWHPRKGE4` - زى دول
+- **22:59:41** · `01M9KEF3MDMKRMGR1NGB0S9CNB` - في مزودين بتوفر أن سينيورد ابحث مجانا
+- **22:59:17** · `01M9KEECR74TT3WB585PR85BXX` - طب متشوف ممكن ينلزو مجننا علي سفر ولا مفيش مساحه
+- **22:58:37** · `01M9KED5QMGMPCPKTM5ANCH180` - طب في مويدل قوى uncensored تاني من شركات الصين قويه جدا ابحث علي هاجننج فيس وبنش مارك وشوف اقوى الأسماء وشفو هتضفها أزى
+- **22:57:48** · `01M9KEBNSDTSFWSV3HY2SKKDR5` - والرد نفس رد مكرر وكل حاجه عك هما مش عندهم ذككرها مشتركه ليه ومش مربوطين صح بكل حاجه عندنا ليه
+- **22:56:59** · `01M9KEA5DJZA1N3APT5WWKANPA` - لسه نفس المشاكل
+- **22:56:10** · `01M9KE8NMV1SZH6AKCCMGNSN0V` - عاوز كمان يظهر اسم الموديل الفعلي
+- **22:55:25** · `01M9KE79PK347YFTARTPDQ6S7B` - كملو ضيفو وكملو فل unsencored
+- **22:55:01** · `01M9KE6J7DRFQ4FFP7HYAN8NH1` · **VOICE** (0:06) `audio-39b4a227.ogg` - بس طبعا كل المناقشات والاختلافات والاتفاقات تبقى بالاجماع يعني مش واحد بس اللي يشتغل.
+- **22:54:52** · `01M9KE6A77QX3NA479K6H22ART` · **VOICE** (0:17) `audio-36ea3217.ogg` - هو في المودلز في الروم بتاع المودلز وبقيه المودلز هل كله هيشتغل عشوائي ولا هيبقى في حد بيحدد لهم التاسكات وبيظبط لهم الشغل في المودلز هيبقى قائد يعني بس لازما لو في مودلز هيبقى قائد يبقى اقوى مودلز فيهم
+- **22:54:22** · `01M9KE5CHYKMYH4X9AABK2QCBN` - كلا أضاف لرومز واشتغل ولا لسه
+- **22:53:40** · `01M9KE43D2NTA66JT84X1WCH9B` - عملتو اي فل مولدز جديده وال unsecured ولا لسه مخلصتوش
+- **22:53:05** · `01M9KE31A3NFK249Z3QN4PHK8A` - عاوز اسماء المودلز تنضاف كمان
+- **22:52:31** · `01M9KE20ATHSQ1732CNFY9Y03S` - كل المودلز والايجنات تتكلنىم ونتناقش فل خطه مش انت لوحدك علشان نطلع افضل شكل كلو متفق عليه
+- **22:51:56** · `01M9KE0Y15W9V5Q9Y38P359EM6` - ?
+- **22:50:55** · `01M9KDZ2SS226THQ3JBAFM7SZ7` - لازم بقا بعد اما نخلص الرومز والسيتم كل الينات مع المودلز والرومز تشتغل علي بج باونتي والهانت والمشاريع الفعليه كلها تستغل والخطه القديمه تتراجع كل الخطط الي علي نواضن وعلي جيت هاب والدتا الي تخص بج باونتي كلو يشارك فيها ويراجع علشان تتفثو علي خطه نهايه ورؤيه واضح لليج بوانتي راجع. كل حاجه علي ميمورى والشتات القديمه والنوسن وجيت هاب علشان متقررش كل الأخطار ويبقا في خطه واضحه ويبادء شغل الهانت صح
+- **22:47:22** · `01M9KDRJ59GWS4TS7AC5V43585` - وكلا مربوط ب الرومز بشكل كويس والمولدز
+- **22:46:52** · `01M9KDQMW9YDQHNSX6C5K3551T` - ومشاريع جيت هاب كلها الي تخص البج باونتي والسكورورتي تبقي علي سيرفر علشان المولز والروم تشتغل وتصلح فيه وتشغيلها
+- **22:46:12** · `01M9KDPECFKH7VB1S8N8EBTS72` - لي مش ظاهر غير المودلز دى
+- **22:45:55** · `01M9KDNX9PWW7E2ED043PGHW9W` - اربط كلا بكل ميمورى والينات والمودلز والتعليم لاين خلي السيستم كل مترابط ويكلم بعض وفي كذا ميمورى باك اب ومتوصلخ
+- **22:43:44** · `01M9KDHXD2A67GJ60BMZSRVYV9` - فكرو وكملو
+- **22:43:26** · `01M9KDHC2Z25JZ0DSS5NEDRZMZ` - كل دا مسجل في مره والايميلات معاك وفي حجات عندك فل فولت اصلا من اسبوعين
+- **22:42:42** · `01M9KDG0FYFZHMMPG276EWRN4M` - راجع الشات علشان تصحل وتكمل كل إصلاحات واضافات ومشكال الرومز
+- **22:40:04** · `01M9KDB6ZS83CMAK4VSPPSJRC2` - وبقيت المشاريع نفس كلام
+- **22:39:50** · `01M9KDARPXXK9RTA5MVK408TJ9` - الاكسترنال ومنصات الصغيره فل كل دول العالم عندنا مقارنات كتير من دا في جيت هاب
+- **22:39:17** · `01M9KD9RJA9PCJG6HJRVHCCS17` - مش مفروضول عندنا فل سيستم رارد والهارنس علي جيت هاب لي كل دا مش مربوط صح بل رومز والموديلز
+- **22:38:25** · `01M9KD85Q2DR0T2MB19W7YQYM0` - اوك
+- **22:38:16** · `01M9KD7WQRMVHJ0X6X7DYEVBYV` - معاك الايميلات سجل في كله وضيف وفي حجات اصلا قديمه عندك فل خزن والفولت
+- **22:37:26** · `01M9KD6CB2E4Z8CAG852PE49J6` · attachment - the file is not named in the record
+- **22:37:14** · `01M9KD60QW101VAE4K18VNNYF7` - ضيف حجات زى ك.ا كتير اي واحد يخلص قوته المجانيه غيره بخش أو كله يبقا شغال عاوز كل حاجه ممكنه فل روزم والمولدز وتتعمل صح في مواقع بروفيدر عليها مويدل مجانيه جرب كل الي فيها يعني مثلا دول[11/23, 3:14 PM] Tawfik Soliman: https://platform.experientiallabs.ai redacted: provider key [11/23, 3:19 PM] Tawfik Soliman: redacted: provider key https://numes.ai [11/23, 3:26 PM] Tawfik Soliman: redacted: provider key https://tokenharbor.ai وفي مواقع تاني كتير زى دي قويه ابحث وسجل فيها فيها ديب سيك اقوى نسخه مجانيا وglm استخدمهم ابحث وكمل بتفاصيل
+- **22:35:03** · `01M9KD20S6SHMEK8S7D2YDC300` - ودول
+- **22:34:11** · `01M9KD0DJMNM2RCK1ZCJYMBDP0` - Bug-Bounty-Platforms: https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules https://disclose.io/programs/ https://bbradar.io/ https://bugbase.ai/programs https://bugv.io/ https://support.phrendly.com/hc/en-us/articles/217857288-Do-you-have-a-bug-bounty-if-I-find-an-issue-with-your-site https://help.studocu.com/hc/en-us/sections/22251290652946-Bug-Bounty-program https://www.riotgames.com/en/reporting-a-security-vulnerability https://hackerone.com/epicgames?type=team https://github.com/Micro0x00/Bug-Bounty-Platforms https://github.com/swisscom/bugbounty/blob/main/scope/inscope.txt هل كلا عندنا في جيت هاب ومربوط بل رومز والمودلز
+- **22:33:02** · `01M9KCYA35K84QKE26B9CEM0SZ` - اربط كل دا بل الرومز والمودلز كويس BOOT.md AGENTS.md STATE-NOW.md FINISH-LINES.md WORKING-STANDARD.md MEMORY.md ESTATE.md ESTATE-REGISTER.md OWNER-CONTEXT.md STATE.md _registry.md COMMITMENTS-2026-12-07-08.md _shared/NEXT.md _shared/READ-FIRST.md _shared/START-HERE.md _shared/OWNER-DIRECTIVES.md _shared/OWNER-RULES.md _shared/OWNER-CORRECTIONS.md _shared/SELECTION-RULE.md _shared/AGENT-TASKS.md _shared/AGENT-TABLE.md _shared/ALARMS.md _shared/GATE-STATE.md _shared/FAILURE-LOG.md _shared/INCIDENT-2026-12-08-fetch-default.md _shared/HARNESS-STATE.md _shared/HARNESS-STATE.json _shared/HARNESS-MAP.md _shared/HARNESS-CHAIN.md _shared/LANE-BRIEF.md _shared/templates/EVIDENCE.md _knowledge/CONTRACT.md _knowledge/LANES.md _knowledge/METHOD.md _knowledge/README.md _knowledge/RUNS.md _knowledge/GAPS.md _knowledge/DESIGN-ERRORS.md _knowledge/EXCLUSIONS-AUDIT.md _knowledge/classes/PRIMITIVES.md _knowledge/classes/MAP-superdrug.md _knowledge/classes/knowledge/INDEX.md _knowledge/classes/knowledge/MEASURE.md _knowledge/classes/knowledge/CROSSWALK.json _knowledge/sources/SOURCES.md _knowledge/AUDIT/QUALITY-AUDIT.md _knowledge/targets/README.md _knowledge/targets/_TEMPLATE.md _knowledge/targets/aiven/PIPELINE.md _knowledge/targets/mattermost/PIPELINE.md _knowledge/targets/okx/PIPELINE.md _knowledge/targets/superdrug/PIPELINE.md _knowledge/targets/wordpress-plugins/PIPELINE.md _knowledge/economics/README.md _knowledge/economics/LEDGER-2026-12-08.md _knowledge/scenarios/SCENARIOS.md _knowledge/from-finding-to-paid/README.md _knowledge/_ingest/INDEX.md _knowledge/_ingest/MATRIX.md _knowledge/_ingest/COVERAGE.md _knowledge/_ingest/sources.json programmes/_INDEX.md programmes/*/STATE.md programmes/*/LIFECYCLE.md programmes/*/SYSTEM-MAP.md programmes/*/KNOWLEDGE.md submissions/_QUEUE.md submissions/OUTCOMES.md agent-reference@chat-memory-seed: chat-memory/STATE-NOW.md chat-memory/BOOT.md chat-memory/INDEX.md chat-memory/ESTATE-INDEX.md chat-memory/DECISIONS.md chat-memory/EVERYTHING_HE_ASKED.md chat-memory/STANDING_RULES.md chat-memory/NOTION-SYNC.md chat-memory/README.md chat-memory/MANIFEST.sha256 chat-memory/voice-notes-2026-12-07-1747.md وباقي الريبوهات — ٧٧ ريبو، ١٩ فيهم ملفات ذاكرة، ودي أسماؤها: bounty-targets: BOOT.md, AGENTS.md, STATE.md, STATE-NOW.md, ESTATE.md, MEMORY.md, ESTATE-REGISTER.md, FINISH-LINES.md, COMMITMENTS-2026-12-07-08.md, _shared/{NEXT,AHEAD,BUILD,ALARMS,DESIGN}.md, _knowledge/ hunt-method-layer: _shared/{OWNER-RULES,OWNER-DIRECTIVES,OWNER-CORRECTIONS,OWNER-HISTORY-REVIEW,OWNER-RULES.ADDITIONS}.md, _knowledge/{METHOD,CONTRACT,LANES,RUNS,GAPS,DESIGN-ERRORS,EXCLUSIONS-AUDIT}.md agent-reference: chat-memory/{INDEX,RESUME,STATUS,LESSONS,RECOVERY,STANDING_RULES,EVERYTHING_HE_ASKED}.md, chat-memory/log/log-*.md, chat-memory/projects/*.md BugBountyCI: .agent/PROJECT_STATE.md, ENGINEERING_LEDGER.md, docs/ENGINEERING_LEDGER.md, docs/PROJECT_FULL_STATE.txt Agentic-Bug-Hunter: AGENTS.md, CLAUDE.md, web3/00-START-HERE.md, commands/memory-gc.md, memory/osint-state.json, docs/CAPABILITY-GAPS.md, docs/KNOWLEDGE-UPGRADE-2026-11.md Agentic-Bug-Hunter-claim-grounding: AGENTS.md, CLAUDE.md, web3/00-START-HERE.md, commands/memory-gc.md, docs/CAPABILITY-GAPS.md, docs/phase9-compounding-memory.md zero-track-harness: lanes/*/STATE.md, nord-security/target-rule.md superdrug-bounty: STATE.md, 05-lanes/token-ledger.md, negative-ledger.md, savers-negative-ledger.md security-research-agent: .agent/STATE.json, .agent/CURRENT_TASK.md, .agent/IMPLEMENTATION_REPORT.md learning: STATE.md, REGISTER-VERIFICATION-2026-12-06.md agent-lab: skills/repo-handoff/rules.json, skills/report-status/rules.json, tools/state-check/ bounty-research: census/RULES.md work-log: ledger tooling وlint project-brain: projects/knowledge-platform.md knowledge-platform: ENGINEERING_LEDGER.md plamen: CLAUDE.md, codex-adapter/AGENTS.md, rules/orchestrator-rules.md globalhackmap: AGENTS.md register: AGENTS.md, domains/*.json BugBountyCI-old: نسخة من BugBountyCI قبل إعادة الكتابة النهاردة. و٣٨ ريبو مفيهمش ذاكرة خالص، وds-lifecycle-2026 فاضي.
+- **22:32:02** · `01M9KCWFN41WKWB0D9EDW3KZMD` - https://www.instagram.com/reel/DgzvWS9IyXS/?fqnt=MTd4d3F0cWF3NnVocw== شوف دا مفيد لينا نزله واربطه فل أماكن المناسبة
+- **22:31:43** · `01M9KCVXR47V2FG21WD0GVWM08` - كمل عاوز كل مودلز قويه اللممكنه فل شات
+- **22:31:24** · `01M9KCVADYQC9MJAWVFDBZCEYQ` - كملو شغل
+- **22:24:49** · `01M9KCF9J3X56YSY1G7W50GGCZ` - ماشي
+- **22:20:31** · `01M9KC7DEC1B5T1K39ANCAFXCA` - وافضل مزودين unsencored فل بج باونتي
+- **22:20:08** · `01M9KC6PWTJATMY9K8AGEJXPNA` - ويبقا عندنا كذا واحد بشكل احترافي
+- **22:19:47** · `01M9KC61Q8MH3GD9S0YYW94QV6` - شوف حلول وابحث في كل حاجه هاجنج فيس وغيره ابحثو بعمق معاكم الايميلات تكملو كل حاجه
+- **22:18:57** · `01M9KC4HMKJHEXY8YQRDKE96VF` - ليه مفيش مودلز uncensored هناك
+- **22:17:52** · `01M9KC2HFBEA9H6MQYY5Y3NMMX` - خدو رأى بعض والايجنتات والمولظز وسوف الأفضل الي كلو هيتفوقف عليه وكملو التاقش يبقا بناء علي ذاكره واخطاء الماضي وكل مشاريع وكل حاجه
+- **22:16:52** · `01M9KC0QAY8GGFGT0NZATMGTNP` - عاوز فل شات في كل روم يبقا في اوبشن رفع ملفات وصور وكل حاجه وفي اوبشن اني اعمل ريبلاى علي رساله اي حد منهم
+- **22:14:45** · `01M9KBWTZS95H81MZGCA4C61AF` - معمول عندك كمان ومعمول عندك هنا تايم لاين
+- **22:14:19** · `01M9KBW1M3YH0NYEWWH88BF3Q4` - قبل أي تنفيذ لشغل أو رندره لفيديو يراجع سجل الأخطاء وتكون عامل ملفات عن طريقة التصميم بكل التفاصيل يتحفظ ع الدرايف أو ف ملف عندك بكل تفاصيل التصميم هل انت عامل كل دا فل بج باونتي وكل الشغل والغرف تعمل كل دا
+- **22:13:52** · `01M9KBV7V2G6GB8FGNWK2T0M2H` - وتيم لاين
+- **22:13:46** · `01M9KBV1JKPW77Q4EWW6C91079` - فكرو وحللو كل الي ممكن يحسن ويفيد السيستم بتعنا
+- **22:13:30** · `01M9KBTJE19GQSEBFJMSAWB44H` - بشكل دائم دون مشاكل اونسينان وا. فصل شوايه وذكره مشتركه
+- **22:12:56** · `01M9KBSGWTJ7NGYPSK97VB1JJM` - عاوز كل حاجه مربوطه صح كل السيستم وكل جيت وكل الغرف وكل حاجه مربوطه ببعض
+- **22:12:29** · `01M9KBRPE53Z2M6PSW08XWQDM1` - واربط كل الغرف بغرفه المويدلز
+- **22:11:19** · `01M9KBPHRQV93QDTTGD07KZF3C` - كمل فحص وصلح كل مشاكل ابحثو وفكرو
+- **22:10:54** · `01M9KBNSR466Q11X5Z8DA462HC` - .
+- **22:10:44** · `01M9KBNFPKCSHPJHRGEBW5SNJ2` - راجع كل مشاكل والذاكرة المشتركه وكل حاجه
+- **22:10:15** · `01M9KBMK6P2KPH81JT2TB4PD6J` - جروك فل شات هناك عمال يقرر نفس رساله
+- **22:09:50** · `01M9KBKTTQFM64E509MYTJ0FSN` - شوفو الأفضل وكملو
+- **22:09:21** · `01M9KBJZBB19H1TGWPVHY21VCG` - كل حاجه تتصلح
+- **22:09:02** · `01M9KBJBVR89N0RR4SGYNBAE3M` - مربوط بل موديلز والغرف
+- **22:08:39** · `01M9KBHP5CC5BQZ97WVYCNS9H5` - في أخطاء كتير ااز تتفحص وتتصلح من الجزر
+- **22:08:27** · `01M9KBHAB2WZ397DCXG612870R` - في مشكله في غرفه المواد وأخطاء وفيه واحد عمال يقرر نفس الرساله ومفيش شغل فعلس
+- **22:06:27** · `01M9KBDN3FM75WVZK3ZJ92E5RS` · **VOICE** (0:23) `audio-c9092fea.ogg` - اه، اه، فكل ده يتربط بالرومز اللي عندنا وبالمودلز اللي عندنا وبالايجنتات وباللاينات عشان الرومز اللي فيها المودلز الجديدة كلها يتناقشوا في المشاريع دي ويستغلوها يكملوها ويخلصوها ويجيبوا بها باجز وفيندينج وكده فاهم؟ واديهم تارجتس يشتغلوا عليها فاهم؟
+- **22:05:49** · `01M9KBCFG5PVSG62KVF8FG0HG0` - كل حاجه علي جيت هاب تخص السيكورتي
+- **22:05:36** · `01M9KBC2VYS78CRGGDQABN1JYX` · attachment - the file is not named in the record
+- **22:05:34** · `01M9KBC1KJ85QH2ABDFK37Z7QS` - والمشروع دا يستغلو ويكملو وينقشو فيه وكملو كل الحاصلات والإنتاج وإثبات كل حاجه ومشاريع النودلج والهانرس والتولز والاسلكلز وكل حاجه مربوطه ببعض نخدم عليهم
+- **22:04:55** · `01M9KBAV7SP320YC15YAP68YKZ` · **VOICE** (0:34) `audio-32465b4e.ogg` - وكل المشاريع القديمة وكل مشاريع الباج باونتي والسيكيورتي اللي شغالين عليها وكل خطط الهانت وكل الداتا بتاع الهانت عشان وكل المشاريع اللي كنا بنبنيها بتاع الهانت والميثودولوجي والانفورميشن ديسكلوزر وكل الحاجات دي وتربط نوشن كمان بيهم عشان يجيبوا باجز ويشغلوا هيرنس وايجنت ويجيبوا فايندنج جديدة ويشغلوا السيستم رادار.
+- **22:02:52** · `01M9KB72TPYS3Y929HV9XCDS9F` · **VOICE** (0:12) `audio-95243dcc.ogg` - وواصلهم كلهم بالتايم لاين اللي بيتحدث هنا اللي فيه الريكوردات والمسجات واللي فيه ملفات الام دي بتاع الذاكرة يعني كل السيستم عايزه مربوط ببعضه صح.
+- **22:02:35** · `01M9KB6JNDKG1VMRQRDHV8338R` · **VOICE** (0:36) `audio-18e31719.ogg` - عاوزين نعمل كل حاجة مفيدة يعني تجميعة الموديلز دي تبقى بالافادة عننا في النتائج والمشاريع ونتائج الباك باونتي تتحسن ونجيب وكل المشاريع اللي احنا ما كملناهاش تكمل صح يعني اديهم الذاكرة بتاع الشات الشات اللي هو التليجرام ده والبتاع ده واللاينات والذاكرة وكل اللي عملناه
+- **22:01:17** · `01M9KB46M3B91941BFSP1KXQQ3` · **VOICE** (0:10) `audio-31a394e9.ogg` - لازم يكون في شد داير ما بينهم عادي والخناق ده عادي بس يتخانقوا في حاجات مهمة مش يتخانقوا في يعني يتناقشوا في المشاريع والكلام ده.
+- **22:00:00** · `01M9KB1TM12H3FNRDQD0A59Q4P` · attachment - the file is not named in the record
+- **21:59:56** · `01M9KB1Q9MAAQRCWCTD0CDTN53` · **VOICE** (0:19) `audio-973ca908.ogg` - واضيف في الاعدادات ان انا اقدر اضيف موديلز جديدة خلي في الصفحة اللي انا بفتحها بتاع الرومز دي في الاعدادات ان انا اضيف اي بي اي كي جديدة وموديلز جديدة واوبشن جديدة وحاجات جديدة واربط حاجات يعني عايز كل الاوبشن الممكنة
+- **21:59:25** · `01M9KB0S508KQVXTJFDT4P6ZHG` - شوفو حلول لكل مشاكل
+- **21:34:09** · `01M9K9JGAQMM6ZWMV6G8QNGGEF` - في مشاكل في كل الموديلز الي فكل الروم
+- **21:30:40** · `01M9K9C3ST1NQ3X8PFEQ07HE6B` - ابعته زى مترفع نفس إلى ترفع علي فورم
+- **21:02:28** · `01M9K7RG2B0927KNXJBYPA1D32` - هل سلمت المشورع صح بشكل صحيح ومفيش فيه اي أخطأ وتاكدت من كل حاجه
+- **20:48:24** · `01M9K6YQTBYC05CSAHB58FT5ZZ` - وعاوز كا مويدل يرد لوحده يعني مثلا لما اقول كل واحد يقول اسمه كل واحد يرد باسمه
+- **20:47:48** · `01M9K6XMVK0F4KF5JTPFES6G4R` - عاوزين حل لينات الي بتموت هناك دى تفضل شغاله الي الابد كدا مش هنعف نشتغل
+- **20:45:47** · `01M9K6SY72W6J9PY0CQ1BVSQ61` - ابعتي الملف الي انت رفعته تبعته هنا فل شات كدا
+- **20:45:07** · `01M9K6RPTMF9A6Q39PDKJ4FE07` - اوك
+- **20:43:01** · `01M9K6MWCR9KBGC8PJ51NNCDMF` - اوك
+- **20:42:48** · `01M9K6MFXW354A0WRHWAXFF8AS` - اقصد اسكرين شوت لما انت رفعت خد اسكرين أن. تم الرفع بل ايميل بتاع tawfiksoleman77@gmail.comوالاسم
+- **20:42:01** · `01M9K6K21CZB0J2WM2J0Z8QVH3` - الرفع
+- **20:41:57** · `01M9K6JY495FGAPB9AC7P1B10W` - انت خدت اسكرين وقت الضعف
+- **20:39:56** · `01M9K6F7P869C6BETQEM6NHDV4` · attachment - the file is not named in the record
+- **20:37:31** · `01M9K6AT2KT8JQE4T1F1YHM683` · attachment - the file is not named in the record
+- **20:37:26** · `01M9K6ANE3JN4SRPVKRN2PASGJ` · attachment - the file is not named in the record
+- **20:37:25** · `01M9K6AM8RHW6DGHQP3KBV9Z7H` · attachment - the file is not named in the record
+- **20:37:24** · `01M9K6AJWSA3K88CTR3QT5N1D3` · attachment - the file is not named in the record
+- **20:37:22** · `01M9K6AHK7RD68JKT1Q6D720EJ` · attachment - the file is not named in the record
+- **20:37:21** · `01M9K6AG1GF915KAY0NKQ9R1E1` · attachment - the file is not named in the record
+- **20:37:20** · `01M9K6AFEYR8M31RPX603GVAJQ` · attachment - the file is not named in the record
+- **20:35:52** · `01M9K67S56YVCHM5N5WN14PE7S` - خلصو وابعته. انا ارفعه
+- **20:33:03** · `01M9K62MEQNQXQPFXTPZP6PMBZ` - الو
+- **20:26:27** · `01M9K5PHHJYC0SAPKDDHAA4GJ1` - رفعت المشروع ولا ارفعو انا
+- **20:25:57** · `01M9K5NMM6XPA97HVBQ7HF6V8V` - الو
+- **20:23:44** · `01M9K5HJFECEEDFVMW2SASZAZ7` - رد
+- **20:21:51** · `01M9K5E4DKVMDQN6VEA7QRAJGP` - يعني انت رفعت الملف فل فروم ولا لسه
+- **20:21:13** · `01M9K5CYKY0T5B8QRTS3CM828M` · **VOICE** (0:19) `audio-bb143015.ogg` - ضيف كل الحاجات المجانية واللي هي بـ APK مجاني ومن غير APK مجانية، وضيف كل المجالات القوية اللي على الـ اللي هي الـ عايز كل الـ تبقى موجودة في الـ في الـ في الغرفة بتاع الـ ضيف كل حاجة، معاك الإيميلات سجل بيها وضيف كل حاجة.
+- **20:20:18** · `01M9K5B8SMWP4YT9T9XYZGT392` - شغل كذا ايجنت ولايه وخليهم يكلمو بعض علشان يصلحو كل المشاكل
+- **20:16:48** · `01M9K54VPN289WS0FJ7N1VAS69` · attachment - the file is not named in the record
+- **20:16:46** · `01M9K54TFRGB903YEN8PZ01NM9` - ْ0xtefa: https://forms.gle/yfW52wkmRnwAPRi36 عاوزين نخلص المشورع كله دلوقتي ونكمل كل حاجه ناقصه فيه ويبان اني عامله بفهم وبشكل احترافي وميبناش اني كل حاجه علمها ذكاء اصطناعي عاوزك تحط كل حاجه مهمه ومرتبيه وتخلي دكتور تديني دراجات بس لازم تشغل لينات كتير وايجنتات كتير تكمل كل حاجه فل مشروع وتتكادىمن كل حاجه وكل الافاكر وتشغيل علشان نسلم الإسم توفيق سليمان توفيق القسم الأمن السيبرااني شوف الريبو وكمل
+- **20:15:41** · `01M9K52TDB7ESF6WZA0756EH2X` - هو ليه موديل واحد وكمان قديم ضعيف
+- **20:08:39** · `01M9K4NY6178DZRHYN6STQAKDV` - شوف
+- **20:08:30** · `01M9K4NP0ETZNPQKN9979QQMHP` · **VOICE** (0:08) `audio-26c26463.ogg` - ولا التعليق ولا التصميم ولا اي حاجه من اللي احنا قلنا عليها قبل كده وكل التعديلات اللي قعدنا نعدلها.
+- **20:08:00** · `01M9K4MRD0Z2XCWEEGQ4CRGMNN` - التعليق وحش
+- **19:53:34** · `01M9K3TB0RN6M9GN9BHB1TJR72` - رد عليا بعد اذنك
+- **19:53:29** · `01M9K3T5W64XG7KSW1FTKVD5VF` - الو
+- **19:53:01** · `01M9K3SAA5BRPM0DR984G5X2YR` - شوف الريبو وكمل
+- **19:52:52** · `01M9K3S1RMGNQ06834J1XPXGSB` · attachment - the file is not named in the record
+- **19:52:51** · `01M9K3S0NDAQKM0SWYPF9APGSZ` - https://forms.gle/yfW52wkmRnwAPRi36 عاوزين نخلص المشورع كله دلوقتي ونكمل كل حاجه ناقصه فيه ويبان اني عامله بفهم وبشكل احترافي وميبناش اني كل حاجه علمها ذكاء اصطناعي عاوزك تحط كل حاجه مهمه ومرتبيه وتخلي دكتور تديني دراجات بس لازم تشغل لينات كتير وايجنتات كتير تكمل كل حاجه فل مشروع وتتكادىمن كل حاجه وكل الافاكر وتشغيل علشان نسلم الإسم توفيق سليمان توفيق القسم الأمن السيبرااني
+- **19:48:37** · `01M9K3H8QEHHSFD5F2WRZ7W2AG` - رد
+- **19:43:57** · `01M9K38Q925JAB4V42V4A9C9TX` - https://www.facebook.com/reel/1705141834648862/?app=fbl شوف الفيديو دا
+- **19:37:33** · `01M9K2WZWCH9C3D4PAFG95PTGS` - كل شوايه يقفل ويطلب الباس مش عاوز كدا خالص تاني ظبط كل حاجه شوفو كل مشكال الممكنه حلوها
+- **19:37:31** · `01M9K2WYV9ESRJY0MHMPB5VQET` - رد
+- **19:30:33** · `01M9K2G6HT33KNRPBP1X02KN26` - هو نا ليه كل اماخش يطلب الباسدور عاوز ميطلبش باسورد تاني
+- **19:29:47** · `01M9K2ESFGCGX9ND3XJ8D3PZJJ` - غرفه الايجنتس ضيف كل الايجنتانت الي عندى في جيت هاب وشغالها فعلا لايف واربطهىبكل الي امىسي بي وكل حاجه يعني مثلا اتريكس هانىس وكلود بج هانتر وagent Bug hunter ضيف كل دا وفكر تضيفه ازى بشكل يبقي يشتغل بكل قوتهم مع بعض الحق وفكر مع بعض الاول علشان تعملو أفضل شكل
+- **19:27:57** · `01M9K2BDQX0JZGD537PZVCJYG6` - شوف الأفضل وكمل
+- **19:27:36** · `01M9K2AS7BJR1D745V8PAG5V2N` - في كتير علي تويتر وهاجنج فيس
+- **19:27:20** · `01M9K2A9WG8NTC0QJ7GZRYK9Z5` - وغيرهم جميني وجروك وكله
+- **19:27:09** · `01M9K29YSMCPZFR5SCN82PFS18` - مفيش غير دول بس مع اني مشترك في حجات كتير واخد اوفر كتير ا علي مودليت عندك من زمان فل فولت وحجاتىمجانيه تاني كتير و unsencored موديل
+- **19:25:42** · `01M9K27A6THHSPG3KQTM2ZRD90` - عاوز أفضل الموديل وكل المويدل المرجانيه القويه
+- **19:25:16** · `01M9K26GR99VQSW50FSKK98V8N` - بس ليه انتي موديل فقط الي موجودين
+- **19:13:30** · `01M9K1GZ1RYTCGBTDTXYJ3P340` - تبعته فل لينك
+- **19:13:14** · `01M9K1GFB40HQ6S3Q2VACPXTBH` - وراجع كلام امبارح كان الكام اني الغرف وكل حاجه هتبقي داخل الوانت نسيت وبننا ريبور
+- **19:12:46** · `01M9K1FM9HR15XWBQV9GNVH4Q9` - فين الباس
+- **18:40:27** · `01M9JZMEED8ZDV6ETNR1N2ZHG8` · **VOICE** (0:11) `audio-f7e1b43d.ogg` - ما احنا قدمنا على ايميل برلينجو ده، معرفش ابحث وشوف الافضل وشوف احنا بعتنا ايه وما بعتناش ايه ويتاكد من وشوف التارجت نفسه عشان منعكش.
+- **18:38:53** · `01M9JZHM89F2PCNWMPM1K9D4PA` · **VOICE** (0:03) `audio-09a69a2a.ogg` - احنا قدمنا مره امبارح الصبح.
+- **18:38:42** · `01M9JZH7YXVSG09THM34WF5Y9S` - اقصد الاب الي فيه الغرف
+- **18:36:15** · `01M9JZCR4EPVBZ6243XY19184K` · **VOICE** (0:02) `audio-207cb79f.ogg` - شوف الأفضل وكمله.
+- **18:35:54** · `01M9JZC3NK0AYPYTMV9W4YREEG` - خش كمل
+- **18:35:43** · `01M9JZBRYRWJK5524SQ64VQZQN` - فين الموبايل app
+- **18:35:32** · `01M9JZBEKSBA7BGZ7SR89QXR83` · **VOICE** (0:02) `audio-a49088a9.ogg` - يا عم انا بلغت ملكش دعوه.
+- **18:35:22** · `01M9JZB4AJS9SKVCR0JFQNWZSG` · **VOICE** (0:25) `audio-151b19ce.ogg` - عشان انتوا ما اشتغلتوش عليهم صح، واشتغلتم سطحي وما اشتغلتوش بقوة وما اشتغلتوش باحترافية وما نفذتوش الخطط اللي احنا بنيناها وما اشتغلتوش على الميثودولوجي وما اشتغلتوش على الباج باونتي لايف سايكل اللي احنا بقالنا شهر بنتكلم فيها. اشتغلتوا سطحي واشتغلتوا بشكل عشوائي، فعمروكم ما هتجيبوا حاجة، وحتى لو جبتوا حاجة هتبقى
+- **18:33:11** · `01M9JZ74SJVKHMGWJBFA8C01E6` - 1مكلش دعوه 2شوف بعتنا مره ولا لا 33مش فاهم 4الايجنتات عارفه راجع الميمورى علب جيت هاب وراجع الترم لاين اليبنننا علشان انت نسيت والشات اتصفر
+- **18:32:07** · `01M9JZ56DZ9XC861KDE064JBG8` - مفيش اي حاجه جديده طلعت امال طول اليوم بتعملو اى
+- **18:31:56** · `01M9JZ4VDYKYQBSFGHDMGK5SXS` - قولتك ميت مره فكك من الدفع والابداع اهم حاجه اهات. انت حجات واعلموا شغكلو
+
+> **Retired 2026-12-16.** The stamp rule on this page is retired, by main's decision: its producer needs his
+> inbound channel messages with a speaker field, those live in a database outside this repository, and a stamp on a
+> page whose rebuilder cannot run measures nothing. `scripts/heard_stamp.py --check` now says RETIRED and judges no
+> age. The page stays as the record of what was heard up to its last line, and it is retired deliberately rather
+> than forgotten.

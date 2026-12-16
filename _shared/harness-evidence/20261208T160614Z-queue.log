@@ -1,0 +1,76 @@
+$ /usr/bin/python3 scripts/ahead.py --fail-on-stale
+# exit 0 in 0.04s
+
+## stdout
+AHEAD = 0.09
+  answered by a programme: 11 of 39 rows (8 sent and not answered, 17 not sent, 0 unknown, 0 unparsed, 3 unverified)
+  unverified, outside the denominator: S-013, S-014, S-015 (a verdict the record states and the mail does not show)
+  with those 3 counted at each extreme the figure runs 0.07 to 0.29: a range over a hole,
+  not a rate. The 8 rows sent with no verdict put a floor under the sample as well.
+  verdicts: duplicate 3, not_an_issue 2, rejected 5, valid 1
+
+REGISTERS
+  ably                   2 classes killed, 0 bars, read 2d ago
+  aiven                  9 classes killed, 0 bars, read 2d ago
+  ankr                   1 classes killed, 0 bars, read 2d ago
+  automattic             0 classes killed, 0 bars, read 2d ago
+  capital                2 classes killed, 0 bars, read 2d ago
+  cloudinary             1 classes killed, 0 bars, read 2d ago
+  doctolib               1 classes killed, 0 bars, read 2d ago
+  gitlab                10 classes killed, 1 bars, read 2d ago
+  google-vrp             1 classes killed, 0 bars, read 2d ago
+  litellm                0 classes killed, 0 bars, read 2d ago
+  make-com               0 classes killed, 0 bars, read 2d ago
+  mattermost             6 classes killed, 1 bars, read 2d ago
+  mcp-use                0 classes killed, 0 bars, read 2d ago
+  okx                   48 classes killed, 0 bars, read 2d ago
+  rowi                   0 classes killed, 0 bars, read 2d ago
+  shopify                1 classes killed, 0 bars, read 2d ago
+  ssv                    3 classes killed, 0 bars, read 2d ago
+  superdrug             24 classes killed, 2 bars, read 2d ago
+  temu                   2 classes killed, 0 bars, read 2d ago
+  tiktok                 2 classes killed, 0 bars, read 2d ago
+  vercel                21 classes killed, 0 bars, read 2d ago
+  volkis                 6 classes killed, 0 bars, read 2d ago
+  wordpress-plugins     31 classes killed, 1 bars, read 2d ago
+
+QUEUE
+  AV-1 dropped  HOLD   ssrf                       no attacker win
+  AV-2 closed   HOLD   command_injection          no attacker win
+  MM-1 submitted PASS   authorization              
+  MM-2 queued   PASS   authorization              
+  MM-3 queued   PASS   authorization              
+  MM-4 closed   PASS   authorization              
+  F1   gated    HOLD   authorization              bar not met: SD-BAR-01, SD-BAR-02
+  F5   closed   REFUSE username_enumeration       clause SD-EX-03
+  F7   gated    HOLD   business_logic             no attacker win; clause SD-EX-09
+  F8   gated    HOLD   business_logic             no attacker win; clause SD-EX-09
+  F17  closed   REFUSE session_not_invalidated    clause SD-EX-16
+  F14  dropped  REFUSE verbose_listing            clause SD-EX-04
+  MU-1 gated    PASS   authentication             
+  OKX-1 closed   HOLD   authn                      no attacker win
+  F10  submitted HOLD   authorization              bar not met: SD-BAR-01, SD-BAR-02
+  F11  closed   HOLD   authentication             no attacker win; clause SD-EX-09
+  F12  closed   REFUSE session_not_invalidated    clause SD-EX-16
+  F9   closed   REFUSE config_disclosure          clause SD-EX-04
+  WP-1 closed   REFUSE authorization              clause WF-EX-10, WF-EX-11
+  F13  dropped  HOLD   cache_misconfiguration     no attacker win; clause SD-EX-09
+  F2   dropped  REFUSE verbose_listing            clause SD-EX-04
+  F3   dropped  REFUSE username_enumeration       clause SD-EX-03
+  F4   dropped  REFUSE api_key_leak               clause SD-EX-05
+  F6   dropped  REFUSE rate_limit_absence         clause SD-EX-02
+  GL-1 dropped  HOLD   authorization              no attacker win
+  MM-5 dropped  HOLD   authorization              bar not met: MM-BAR-01
+  VC-1 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  VC-2 dropped  HOLD   authorization              no attacker win; clause VC-EX-15
+  VC-3 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  VC-4 dropped  HOLD   ssrf                       no attacker win; clause VC-EX-15
+  WP-2 dropped  REFUSE xss                        clause WF-EX-07
+
+  tally: HOLD 15, PASS 5, REFUSE 11
+  ready to file: 0 -> 0 after the gate
+  queued with no lane to carry them: 2 - MM-2 (mattermost); MM-3 (mattermost)
+  active targets: MU-1 (gated, measurement, lane unassigned)
+
+## stderr
+

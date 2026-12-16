@@ -1,0 +1,26 @@
+# Finding files the citation check (scripts/finding-cite.py) does not refuse, and why.
+#
+# One path per line, then the reason. Same shape as scripts/secret_scan_allow.txt: an exception is
+# written down with its reason, counted in the gate's own output, and never silent.
+#
+# These 0 were written before the rule existed. Measured 2026-12-09 at cdb8d3a3: of the 130 markdown
+# files under programmes/*/findings/ and programmes/*/reports/, three cite a library row (the citation
+# audits written that day) and none of the finding statements did. Retro-citing them is not the job - a
+# citation added to a report after the fact is a claim about a report somebody else wrote - so they
+# stay here as counted debt and the gate stops the next one.
+#
+# This list is keyed on PATH, so a rename has to be followed here or every file it covers turns into a refusal
+# (2026-12-09: the wc-vendors evidence directory was renamed and 16 grandfather entries stopped matching).
+# scripts/secret_scan_history_allow.txt is the opposite and must not be followed: it is keyed on commit and path.
+#
+# The list is CLOSED. It may shrink and it may not grow: the count in this header is checked by the
+# gate, and a new finding that names no row is refused rather than added here. Remove a line when its
+# file gains a real citation.
+#
+# entries: 0
+# 2026-12-09: 16 retired - the aiven findings were read against the library and each now either cites a row or
+# carries a no-row line naming the gap. The list shrinks as the reading lands; it never grows.
+# 2026-12-09 (second batch): 30 retired - gitlab, mcp-use, okx, shopify, superdrug and vinted findings, read the same way.
+# 2026-12-09 (third batch): 46 retired - the whole mattermost set, findings and reports.
+# 2026-12-09 (fourth batch): the last 35 retired - the wordpress-plugins set. The list is empty and stays closed:
+# every finding and report file in the tree now either names a row or carries a no-row line naming the gap.

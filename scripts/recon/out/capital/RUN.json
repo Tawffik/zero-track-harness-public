@@ -1,0 +1,240 @@
+{
+ "apex": "capital.com",
+ "counts": {
+  "active_requests": 33,
+  "archived_urls_in_scope": 0,
+  "fuzz_targets": 18,
+  "hosts_admitted": 353,
+  "hosts_enumerated": 368,
+  "hosts_refused": 15,
+  "live_hosts": 7,
+  "params": 0,
+  "paths": 18,
+  "seeds": 14
+ },
+ "date": "2026-12-10",
+ "events": [
+  {
+   "hosts": 353,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "subfinder"
+  },
+  {
+   "hosts": 0,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "crt"
+  },
+  {
+   "hosts": 92,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "certspotter"
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "gau",
+   "urls": 0
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "cdx",
+   "urls": 0
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "waybackurls",
+   "urls": 0
+  },
+  {
+   "kind": "active",
+   "rc": 0,
+   "requests": 14,
+   "seconds": 15.1,
+   "tool": "httpx"
+  },
+  {
+   "in_scope": 17,
+   "kind": "active",
+   "rc": 0,
+   "seconds": 29.6,
+   "tool": "katana",
+   "urls": 19
+  },
+  {
+   "bundles": 0,
+   "candidates": 0,
+   "findings": 0,
+   "kind": "active",
+   "tool": "jsminer"
+  }
+ ],
+ "gate": {
+  "admitted_seeds": [
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://aff.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://careers.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://go.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://register.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://help.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://relocate-with-us.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://220-sender.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://3.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://academy.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://admin-cc.stations-ws.test.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://admin-cx.stations-ws.test.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://affiliates.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://affiliates1.capital.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://angelinvestor.capital.com/"
+   }
+  ],
+  "authority": "bbci-measurement",
+  "authority_evidence": "legacy_label_copied_unverified",
+  "refused_hosts_sample": [
+   "backend-capital.com",
+   "capital.com",
+   "help.capitalccau.com",
+   "help.capitalccbah.com",
+   "help.capitalccber.com",
+   "help.capitalccke.com",
+   "help.capitalccmena.com",
+   "help.capitalccsa.com",
+   "help.capitalccsg.com",
+   "help.capitalccsv.com",
+   "help.capitalccuk.com",
+   "help.investmate.com",
+   "help.shares.com",
+   "imperva.com",
+   "shares.com"
+  ],
+  "refused_seeds": [
+   {
+    "allowed": false,
+    "bound_by": "authority",
+    "reason": "not_in_authority: no in_scope pattern covers this host",
+    "url": "https://3cxby.itcapital.io/"
+   },
+   {
+    "allowed": false,
+    "bound_by": "authority",
+    "reason": "not_in_authority: no in_scope pattern covers this host",
+    "url": "https://texis.itcapital.io/"
+   },
+   {
+    "allowed": false,
+    "bound_by": "authority",
+    "reason": "not_in_authority: no in_scope pattern covers this host",
+    "url": "https://affiliates.backend-capital.com/"
+   },
+   {
+    "allowed": false,
+    "bound_by": "authority",
+    "reason": "not_in_authority: no in_scope pattern covers this host",
+    "url": "https://eduapp.backend-capital.com/"
+   },
+   {
+    "allowed": false,
+    "bound_by": "authority",
+    "reason": "not_in_authority: no in_scope pattern covers this host",
+    "url": "https://education.backend-capital.com/"
+   }
+  ],
+  "scope_md": "scope/capital-scope.md",
+  "scope_read": ""
+ },
+ "programme": "capital",
+ "sha256": {
+  "FUZZ-TARGETS.txt": "677593659924a0dfd6b11b768394c1b79befda7e129c82755e09c8a4c0d62f94",
+  "PARAMS.txt": "63231c87189b7117d99ef86c1459b51e1492b0178c4a526f678e516d866a66e8",
+  "PATHS.tsv": "dc8679ad3eb84442c00b5d7ba83122b17caf6cab324bfdc7039c4bcecf621bfc",
+  "wordlist/PATHS.txt": "02f71c8479847c07c614fdb2c5698d98dd29336604203e8e07cb3ace09283266"
+ },
+ "tools": {
+  "amass": "v5.1.3",
+  "dnsx": "1.3.1",
+  "gau": "2.2.4",
+  "httpx": "v1.13.0",
+  "katana": "v1.9.0",
+  "kr": "Error: unknown flag: --version",
+  "subfinder": "v2.17.0",
+  "waybackurls": "Usage of /home/sandbox/recon/bin/waybackurls:"
+ }
+}

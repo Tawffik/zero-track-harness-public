@@ -1,0 +1,30 @@
+# Cloudinary l_fetch SSRF test — 2026-11-20
+
+Endpoint:
+  https://res.cloudinary.com/demo/image/upload/l_fetch:<urlsafe-base64>/w_100/h_100/dog.jpg
+
+## External fetch works (documented feature)
+
+URL: https://httpbin.org/image/png
+Result: HTTP 200 image/jpeg (Cloudinary transformed the fetched image).
+
+## Private / loopback / metadata
+
+| URL | Result |
+|---|---|
+| http://127.0.0.1:80/ | 400 — `Error in loading ... - 403 Forbidden` |
+| http://127.0.0.1:8080/ | 400 — 403 Forbidden |
+| http://127.0.0.1:3000/ | 400 — 403 Forbidden |
+| http://127.0.0.1:9090/ | 400 — 403 Forbidden |
+| http://0177.0.0.1/ | 400 — 403 Forbidden |
+| http://0x7f000001/ | 400 — 403 Forbidden |
+| http://127.1/ | 400 — 403 Forbidden |
+| http://127.0.0.1.nip.io/ | 400 — 403 Forbidden |
+| http://localtest.me/ | 400 — 403 Forbidden |
+| http://[::1]/ | 400 — Invalid URI |
+| http://169.254.169.254/latest/meta-data/ | timeout (no response) |
+| file:///etc/passwd | 400 — `public_id (file:///etc/passwd) is invalid` |
+| file:///etc/hostname | 400 — `public_id ... is invalid` |
+
+Conclusion: outbound image fetch is intended; private-IP/metadata filtering is
+effective in the tested variants. No SSRF/LFI finding.

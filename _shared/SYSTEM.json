@@ -1,0 +1,218 @@
+{
+  "what": "The machine copy of the estate's one system. _shared/SYSTEM.md is the readable one; this file is what scripts/system-check.py reads. A number that appears in both must appear here once, and the check fails when the document carries a sha256 this file does not declare.",
+  "generated": "2026-12-14",
+  "state_file": "_shared/STATE.md",
+  "registry": "_shared/LANE-REGISTRY.md",
+  "counts_from": [
+    "scripts/registry.py",
+    "scripts/registry-counts.py"
+  ],
+  "vocabularies": {
+    "work": {
+      "what": "The ladder a target is worked in. A lane reports its stage from this list and no other.",
+      "source": "_knowledge/METHOD.md",
+      "stages": [
+        {
+          "id": "S0",
+          "name": "Authorisation and scope",
+          "silent": true
+        },
+        {
+          "id": "S1",
+          "name": "The duplicate floor",
+          "silent": true
+        },
+        {
+          "id": "S2",
+          "name": "Estate recon",
+          "silent": true
+        },
+        {
+          "id": "S3",
+          "name": "Endpoint inventory",
+          "silent": true
+        },
+        {
+          "id": "S4",
+          "name": "Identity and permission map",
+          "silent": true
+        },
+        {
+          "id": "S5",
+          "name": "The endpoint sweep, connected",
+          "silent": "leads only"
+        },
+        {
+          "id": "S6",
+          "name": "The chain",
+          "silent": false
+        }
+      ],
+      "files": [
+        "_knowledge/METHOD.md",
+        "_knowledge/CONTRACT.md",
+        "AGENTS.md",
+        "BOOT.md",
+        "README.md",
+        "_shared/STATE.md",
+        "_shared/NEXT.md",
+        "_shared/PLAN.md",
+        "_shared/LANE-BRIEF.md",
+        "WORKING-STANDARD.md"
+      ],
+      "globs": [
+        "programmes/*/PIPELINE.md",
+        "_knowledge/targets/*/PIPELINE.md"
+      ]
+    },
+    "lifecycle": {
+      "what": "The lifecycle of a programme from discovery to the cold reader's entry. Not a rival to the work ladder: a different job.",
+      "source": "_shared/BUG-BOUNTY-LIFECYCLE-2026-12-10.md",
+      "stages": [
+        {
+          "id": "S1"
+        },
+        {
+          "id": "S2"
+        },
+        {
+          "id": "S3"
+        },
+        {
+          "id": "S4"
+        },
+        {
+          "id": "S5"
+        },
+        {
+          "id": "S6"
+        },
+        {
+          "id": "S7"
+        },
+        {
+          "id": "S8"
+        },
+        {
+          "id": "S9"
+        },
+        {
+          "id": "S10"
+        },
+        {
+          "id": "S11"
+        },
+        {
+          "id": "S12"
+        },
+        {
+          "id": "S13"
+        },
+        {
+          "id": "S14"
+        },
+        {
+          "id": "S15"
+        }
+      ],
+      "files": [
+        "_shared/BUG-BOUNTY-LIFECYCLE-2026-12-10.md"
+      ],
+      "globs": []
+    }
+  },
+  "gates": [
+    {
+      "job": "submission",
+      "what": "The gate a bounty lane runs before a report is filed or a queue row moves.",
+      "path": "scripts/ahead.py",
+      "repo": "Tawffik/bounty-targets",
+      "version": "scripts/ahead.py at 278d1f294 (STATE.md head)",
+      "sha256": "f71f387b0916f396b06d4a48296c1f377d0b5617f216388a2a1de00a36f2aea3",
+      "lines": 1783,
+      "external": false,
+      "bytes": 104505,
+      "commit": null,
+      "read": {
+        "how": "tools github get-file-content, no ref (ref: null), 2026-12-14T01:57+02:00",
+        "corroborated_by": "landing lane, hashed from a clone, 2026-12-14T02:04 EET",
+        "pin": "hash reproducible from two reads, one of them a clone; commit sha still owed by the clone"
+      }
+    },
+    {
+      "job": "ci-workflow",
+      "what": "The phase gate the BugBountyCI workflow runs; reads raw step outcomes through toJSON(steps) so continue-on-error cannot hide a failure.",
+      "path": "scripts/phase_gate.py",
+      "repo": "Tawffik/BugBountyCI",
+      "version": "scripts/phase_gate.py on main, read 01:32 and 01:57 on 2026-12-14",
+      "sha256": "25993032fdfe5b4a574106b55975654addb88043f75f6b7c5544a94692100da9",
+      "lines": 156,
+      "external": true,
+      "bytes": 5823,
+      "commit": null,
+      "read": {
+        "how": "tools github get-file-content, no ref, 2026-12-14T01:57+02:00",
+        "corroborated_by": null,
+        "pin": "hash from one integration read; no clone has confirmed it and no commit sha is established"
+      }
+    },
+    {
+      "job": "series-production",
+      "what": "The production gate the series lanes run on an episode build.",
+      "path": "dist/live-gate-1.1.7.pyz",
+      "repo": "Tawffik/bounty-targets",
+      "version": "live-gate/1.1.7",
+      "sha256": "d93fcfd5e404098c2e129b8e74c52afa44ba20aabdd0e60aa7b08f90e452430c",
+      "lines": null,
+      "external": true,
+      "attested_by": "gate lane, 2026-12-14T02:05 EET",
+      "bytes": 54218,
+      "defective_before": "1.1.0-1.1.6; 1.1.4 and earlier read two of six timeline key names, 1.1.4 crashed on a string src, 1.1.6 made the seam check run at row boundaries, 1.1.7 only adds the flags file"
+    }
+  ],
+  "handoff": {
+    "wire": "_shared/bus/<topic>.json",
+    "fields": [
+      "seq",
+      "topic",
+      "from",
+      "at",
+      "payload",
+      "repo_path",
+      "sha256"
+    ],
+    "consumed": "_shared/bus/consumed/<topic>.<lane>.json",
+    "landing_queue": "_shared/bus/landing/"
+  },
+  "claimants_that_must_not_carry_state": [
+    "BOOT.md",
+    "STATE-NOW.md",
+    "AGENTS.md",
+    "_knowledge/CONTRACT.md",
+    "_shared/NEXT.md",
+    "_shared/START-HERE.md"
+  ],
+  "any_family": [
+    "_shared/SYSTEM.md",
+    "_shared/DOC-AUTHORITY.md",
+    "BUG-BOUNTY-PLAN-2026-12-11.md"
+  ],
+  "standard": {
+    "version": "v2.19",
+    "bytes": 135754,
+    "body_md5": "e4b78d39",
+    "checked_by": "tools/check-standard.sh",
+    "at": "511805a",
+    "superseded": "docs/SUPERSEDED-COPIES.md",
+    "why": "the only copy whose bytes are checked against its own header, which is what settles the three sizes"
+  },
+  "rules": [
+    "a number without the gate hash beside it is a candidate, not a measurement",
+    "a number a version produced stands, quoted with that version's hash; an absence does not carry forward",
+    "newest does not win: where two files claim the same thing, the one that matches the artefact wins, not the later timestamp",
+    "a duration comes from a rendered file, not a plan; a cost that sums planned durations is wrong by an unmeasured amount",
+    "never hash the output of a filter: jq -r appends a newline, and a filtered copy's hash is not a pin",
+    "two lanes agreeing on a hash is not confirmation when both read it the same wrong way; corroboration is a second method, not a second reader"
+  ],
+ "pin_provenance": "A sha256 pins the bytes and nothing else. The commit a gate sits at is unknown for every gate in this declaration, not because nobody looked, but because the surface we read files through returns content and a path and never a commit sha: tools github get-file-content has no commits endpoint beside it. So the commit field is null on every row and means unknown, not unstarted. A gate is verified here when its bytes hash to the declared sha256; a gate is pinned to a commit only when a clone produces one, and no clone exists in this estate yet."
+}

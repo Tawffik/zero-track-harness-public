@@ -1,0 +1,10 @@
+$ /usr/bin/python3 scripts/zt_fetch.py --repo . --limit 0 --max-endpoint-hosts 25 --only superdrug
+# exit 2 in 30.76s
+
+## stdout
+superdrug            superdrug.com                no CT answer (all sources failed)
+source failures: superdrug.com ct_crtsh: TimeoutError; superdrug.com ct_certspotter: HTTPError; superdrug.com pd_otx: HTTPError
+::error:: every CT source failed for every target; this run proves nothing
+
+## stderr
+

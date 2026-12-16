@@ -1,0 +1,15 @@
+# Programmes that owe a TARGET-ANALYSIS.md and are counted as debt rather than as a red.
+#
+# Seeded 2026-12-09 from the tree as it stood when the rule was written: every programme with an attempt
+# file and no analysis file. One line each: the slug, then the reason. A line comes out when the analysis
+# lands, and target-analysis.py reds a line whose programme no longer owes one, so the file cannot
+# quietly become a place to hide a target.
+
+aiven  1 attempt file(s), no analysis file
+hubstaff  3 attempt file(s), no analysis file
+mattermost  3 attempt file(s), no analysis file
+perlego  1 attempt file(s), no analysis file
+shopify  1 attempt file(s), no analysis file
+superdrug  14 attempt file(s), no analysis file
+make-com  1 attempt file(s), no analysis file - the 2026-12-09 two-account object read; the analysis is owed and not yet written
+ankr  1 attempt file(s), no analysis file - added 2026-12-09 at main's ruling: the programme is in the vendor's own wind-down (closed to new deposits 2026-12-10, app shutting February 2027), its single attempt is a first pass on a programme the estate is not hunting further, and the file is owed but will probably be retired with the programme rather than written. A second attempt file on ankr takes this line off and the analysis gets written.

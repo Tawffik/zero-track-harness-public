@@ -1,0 +1,18 @@
+# Registers shorter than the programme's published refusals, counted as debt rather than as red.
+#
+# Seeded 2026-12-10 from _knowledge/EXCLUSIONS-AUDIT.md, which measured each register against the page it was
+# built from. A short register cannot answer an eligibility question, so the number is printed on every run
+# rather than left in an audit nobody opens. One line per programme. exclusion-quotes.py reds a line whose
+# register has since caught up with its published count, so this list cannot become a place where a programme
+# hides a register it has not finished reading.
+
+mattermost
+aiven
+gitlab
+temu
+tiktok
+cloudinary
+capital
+doctolib
+ably
+volkis

@@ -1,0 +1,14 @@
+# Register rows that record a state and name no source class (page, mail, vault, brief).
+#
+# `scripts/state-source.py --check` reds on a row that names none of the four, and this file is how an old row is
+# grandfathered: one id per line, `path<TAB>row-id`, with the reason on the same line after a `#`. The count of lines
+# here prints on every run because it has to reach zero, and a new row cannot join it without a line somebody wrote on
+# purpose and can be asked about.
+#
+# It is empty on the day it was created, 2026-12-10, and that is the result of the work rather than a default. The first
+# run reported six rows and every one of them named its source in words the check's first patterns missed - "the page
+# still read Open", "the triager's own activity", "the page was never read" - so the patterns were widened and the six
+# came out of the list. A grandfather list filled to avoid fixing the check would have been the same defect as the check
+# that reds on a correct row.
+#
+# What this file must never become: a place to put a row that genuinely names no source. Those are the HackerOne shape.

@@ -1,0 +1,216 @@
+{
+ "schema": "zt-lane-moves/1",
+ "generated_at": "2026-12-12T17:17:01+02:00",
+ "inputs": {
+  "tasks": "/tmp/tasks.json",
+  "todos": "/tmp/todos.json",
+  "distribution": "_shared/DISTRIBUTION.json",
+  "read": {
+   "tasks": {
+    "path": "/tmp/tasks.json",
+    "taken": "2026-12-12T17:15:47+02:00",
+    "age_minutes": 1.2350430727005004
+   },
+   "todos": {
+    "path": "/tmp/todos.json",
+    "taken": "2026-12-12T17:15:47+02:00",
+    "age_minutes": 1.2347766717274984
+   }
+  },
+  "snapshot_age_minutes": {
+   "/tmp/tasks.json": 1,
+   "/tmp/todos.json": 1
+  }
+ },
+ "rule": "no wake, or no movement in 120 minutes with open work; a finished lane is closed, not nudged",
+ "counts": {
+  "lanes": 13,
+  "to_move": 0,
+  "finished": 1,
+  "quiet": 9,
+  "stood_down": 1,
+  "row_closed": 2
+ },
+ "moves": [],
+ "finished": [
+  {
+   "lane": "class knowledge",
+   "agent_id": "agent-01M9MPG5ERSEW7MMK9EZBE5ABV",
+   "wakes": 1,
+   "idle_minutes": 164,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T12:33:01Z",
+   "expires_at": "",
+   "row": "AT-06",
+   "row_state": "open",
+   "reason": "no movement in 164 minutes and no open item: finished, close its todo rather than nudge it",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  }
+ ],
+ "quiet": [
+  {
+   "lane": "كل مشكلة تتقفل",
+   "agent_id": "agent-01M9M0FE0YFKXVPA4HQ7CDQBCD",
+   "wakes": 1,
+   "idle_minutes": 10,
+   "open_items": 1,
+   "next_action": "take the next item off the list, close it with its file, then the next",
+   "last_active": "2026-12-12T15:06:58Z",
+   "expires_at": "",
+   "row": "AT-57",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "measure and improve while hunting",
+   "agent_id": "agent-01M9MCB4D7JPGQYMK53REPSDR8",
+   "wakes": 3,
+   "idle_minutes": 25,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T14:51:27Z",
+   "expires_at": "",
+   "row": "AT-54",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "shopify first row",
+   "agent_id": "agent-01M9MSN2J45QT803EMHKT9TCDT",
+   "wakes": 1,
+   "idle_minutes": 109,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T13:27:17Z",
+   "expires_at": "2026-12-13T09:34:25Z",
+   "row": "AT-65",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "cloudinary aiven plan",
+   "agent_id": "agent-01M9MN3BRNJNJ9A5VVE34F5S3T",
+   "wakes": 1,
+   "idle_minutes": 9,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T15:07:22Z",
+   "expires_at": "2026-12-13T08:14:50Z",
+   "row": "AT-51",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "24h plan",
+   "agent_id": "agent-01M9MPGE049SV5F8YXPDC63EZ5",
+   "wakes": 2,
+   "idle_minutes": 28,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T14:48:30Z",
+   "expires_at": "",
+   "row": "AT-37",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "knowledge quality filter",
+   "agent_id": "agent-01M9MPGME6GFXSMCDQQZ1S1YZV",
+   "wakes": 1,
+   "idle_minutes": 7,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T15:09:36Z",
+   "expires_at": "",
+   "row": "AT-09",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "entry files",
+   "agent_id": "agent-01M9MPG6QKW76NXPXKC42MD9AD",
+   "wakes": 2,
+   "idle_minutes": 42,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T14:34:10Z",
+   "expires_at": "",
+   "row": "AT-18",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "payout rail",
+   "agent_id": "agent-01M9MSE1GH67A5HNJJ89QT936A",
+   "wakes": 1,
+   "idle_minutes": 24,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T14:52:55Z",
+   "expires_at": "2026-12-13T09:30:34Z",
+   "row": "AT-64",
+   "row_state": "open",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "Proactive value creation",
+   "agent_id": "agent-01M869HCGFD8CDN8ZFG0TVRXVV",
+   "wakes": 1,
+   "idle_minutes": null,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "",
+   "expires_at": "",
+   "row": "AT-28",
+   "row_state": "dormant;",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  }
+ ],
+ "stood_down": [
+  {
+   "lane": "standoff target pick",
+   "agent_id": "agent-01M9MT8ZY8NJXTN5RFY4C482AV",
+   "wakes": 0,
+   "idle_minutes": 271,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T10:45:11Z",
+   "expires_at": "2026-12-13T09:45:18Z",
+   "row": "AT-66",
+   "row_state": "open",
+   "reason": "no wake and no open todo: stood down (the rebuild records it as stood down) - a wake would have nothing to check, so this is not a move",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  }
+ ],
+ "row_closed": [
+  {
+   "lane": "hubstaff api",
+   "agent_id": "agent-01M9MMRTSFVVVJD1A5B2Y54YGV",
+   "wakes": 1,
+   "idle_minutes": 172,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T12:24:22Z",
+   "expires_at": "2026-12-13T08:09:05Z",
+   "row": "AT-53",
+   "row_state": "done",
+   "reason": "its row AT-53 is done and the scheduler still keeps the agent: not a move - what needs stopping is the agent, not the row",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  },
+  {
+   "lane": "perlego plan",
+   "agent_id": "agent-01M9MMRSWWZEDX4RE81G71FC4W",
+   "wakes": 1,
+   "idle_minutes": 256,
+   "open_items": 0,
+   "next_action": "",
+   "last_active": "2026-12-12T11:00:24Z",
+   "expires_at": "2026-12-13T08:09:04Z",
+   "row": "AT-56",
+   "row_state": "stopped",
+   "reason": "its row AT-56 is stopped and the scheduler still keeps the agent: not a move - what needs stopping is the agent, not the row",
+   "read_at": "2026-12-12T17:15:47+02:00"
+  }
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "schema": "zt-gate-state/1",
+ "generated_by": "scripts/gate-proof.py",
+ "provenance": "loop-run",
+ "reading": "Verdicts are the loop's own, read from the working state named in `source_state` and sealed here. A `fail` on a blocking gate is the estate's red at the commit below, not a mistake in this file.",
+ "loop_run": {
+  "run_id": "2026-12-15T21:22:33+0200-10840",
+  "started_at": "2026-12-15T21:22:33+0200",
+  "finished_at": "2026-12-15T21:22:33+0200",
+  "loop": "gate-loop/1"
+ },
+ "tree_commit": "1ad1575018a9fdfa674f72115ab42482f78814dd",
+ "source_state": {
+  "path": "_shared/GATE-STATE.json",
+  "present": true,
+  "sha256": "e45df6b82036a2c47b366ad895f0d6b391e0acfe838bb8d43ac4cf01de612ee0",
+  "why_absent": null
+ },
+ "counts": {
+  "pass": 49,
+  "fail": 15,
+  "not_measured": 4,
+  "not_proven": 5,
+  "not_run": 31,
+  "total": 104,
+  "blocking_red": [
+   "state-now-stamp",
+   "heard-stamp",
+   "read-paths",
+   "radar-board",
+   "harness-map",
+   "gate-modes",
+   "target-methodology",
+   "archive-check",
+   "r8-idle-programme",
+   "assign-loop",
+   "daily-file",
+   "programme-records",
+   "committer-gate",
+   "secret-scan",
+   "ingest-fresh"
+  ]
+ },
+ "gates": [
+  {
+   "name": "state-file-guard",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a commit that carries nothing but the loop's own state is a diff of the loop talking to itself"
+  },
+  {
+   "name": "start-here",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a doc the index cannot describe is a doc no lane will find"
+  },
+  {
+   "name": "resume",
+   "blocking": true,
+   "verdict": "not_proven",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "RESUME.md is generated from the tree, and a generator that only runs when someone remembers is why the file went stale"
+  },
+  {
+   "name": "state-now-direct",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "the one-page state file has to be fresh, short and whole, and a check that only fires when somebody remembers is how it went stale before"
+  },
+  {
+   "name": "patch-base",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a patch cut against a tree it never saw applies cleanly and dies at run time; the seven planted cases are the only tree-level mode this check has"
+  },
+  {
+   "name": "state-now-stamp",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "the STATE-NOW stamp is the moment of the rewrite; with nothing running the generator the stamp is typed and the file claims a time nothing measured"
+  },
+  {
+   "name": "state-facts",
+   "blocking": true,
+   "verdict": "not_proven",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the file every lane reads as current state had no generator and no check, so a stale paragraph and a fresh one looked identical; this refuses a facts region that no longer matches its sources"
+  },
+  {
+   "name": "heard-stamp",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a page that says it is rebuilt every 30 minutes and was last written 42 hours ago is read as current by every lane; the stamp is only an edge if something compares it to the clock"
+  },
+  {
+   "name": "index-lint",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the index is the map a lane reads before it opens a target"
+  },
+  {
+   "name": "scope-one-authority",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "two files claimed to be the scope authority on 2026-12-12 (this repo's 11-programme snapshot and BugBountyCI's generated 45); a lane told to read 'the scope' could pick either, so this names the one and refuses a second"
+  },
+  {
+   "name": "stage-knowledge",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "each of the seven stages declares what a lane must have read before it works it; this fails when the committed gap list stops matching the tree, so the list a lane reads is never stale"
+  },
+  {
+   "name": "findings-memory",
+   "blocking": true,
+   "verdict": "not_proven",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a finding is keyed programme|host|class so a second lane merges instead of adding a row; without the key the board counts the same finding twice and a lane reads a duplicate as independent evidence"
+  },
+  {
+   "name": "verifier-count",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the diagram claims 17 verifiers and no file says 17; this gate prints the sets that are countable, so the number cites the tree instead of a picture"
+  },
+  {
+   "name": "recon-gate",
+   "blocking": true,
+   "verdict": "not_proven",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the recon triage is the queue a lane opens first, and it is hand-written, so nothing in it passes the scope gate on the way in: on 2026-12-12 the cloudinary triage promoted source maps on two hosts the programme's page excludes. Every promotion in every programme's triage queue is joined against that programme's own allowlist, and a host the allowlist does not carry fails the push"
+  },
+  {
+   "name": "read-paths",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "his instruction on 2026-12-12 that the room's participants open the memory files, the chat transcripts and the repositories by path: a path that stops resolving is a participant reading a copy, so this fails on any path in those three classes that does not resolve in this tree"
+  },
+  {
+   "name": "report-rule",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "his ruling of 2026-12-12 (rule 90): a lane reports the path, what it reached and whether the bug is real, and the payment route is not lane work - so this fails when a lane row or the lane brief leads with submission mechanics"
+  },
+  {
+   "name": "timeline-append",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "his instruction on 2026-12-12 that the timeline update itself from the chat every half hour: the job's refusals are what keep it honest - no citation, a citation already in the file, a time before the watermark, and a voice note with no transcript, which must be listed rather than dropped"
+  },
+  {
+   "name": "timeline-path",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "he asked on 2026-12-12 that every lane, agent, model and room reach the timeline by one path; the timeline was reachable for a week and no brief named it, so this fails when the path stops resolving, when a second file claims to be the timeline, or when a side that must carry the path stops carrying it"
+  },
+  {
+   "name": "registry-counts",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "on the night of 2026-12-11 \"how many lanes are working\" had two answers because two files both called themselves the lane registry; the count is `_shared/LANE-REGISTRY.md` now, and this fails when a claimant states another number, loses its pointer, or calls itself the registry"
+  },
+  {
+   "name": "lane-brief",
+   "blocking": true,
+   "verdict": "not_proven",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the four reads (STATE, rules, last five decisions, the plan for the lane's stage) and the one decision line are all a lane resumes from; if they break, a lane that resets re-derives the programme or invents it"
+  },
+  {
+   "name": "skill-receipt",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a class skill no attempt ever cited is a library nobody opened, and a receipt rule that nothing refuses is why 78 attempts carry none"
+  },
+  {
+   "name": "table-fragment",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a table row that lost its table reads as a table to a person and as a paragraph to every parser"
+  },
+  {
+   "name": "map-ids",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "an id cited in a map that no row defines reads as a row to a person and as nothing to a search"
+  },
+  {
+   "name": "rules-index",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a rule that is not in the index is a rule nobody will cite"
+  },
+  {
+   "name": "rulings-rows",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a rule with no row in the rulings file is a rule nobody has asked whether anything refuses a relapse"
+  },
+  {
+   "name": "self-claims-manifest",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a manifest that does not match the files it names is a check a reader will trust and nothing performed"
+  },
+  {
+   "name": "self-claims-red",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a Red line that reads clean beside an advisory failure is a summary that cannot fail"
+  },
+  {
+   "name": "self-claims-cap",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a line count quoted in the file it describes has to describe that file"
+  },
+  {
+   "name": "self-claims-repo",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a repository cited in the record that nobody resolved is a name, not a source"
+  },
+  {
+   "name": "handover",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the first thing a morning reads is this section; if it carries no quote of his, the day starts from our notes instead of his words"
+  },
+  {
+   "name": "radar-board",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "the ranked board a person reads is derived from the scope objects; a board that no longer matches them is the estate choosing a target off a record that has moved"
+  },
+  {
+   "name": "clock-free",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a derived file must not change because the date did: the whole tree went red at midnight on 2026-12-08 because the generator wrote the age of each read as days from today"
+  },
+  {
+   "name": "run-register",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "the one file a lane reads before its first request: if the register of runs is stale against the attempt headers, a lane spends a request on something the estate has already run"
+  },
+  {
+   "name": "lifecycle-claims",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a map a lane reads for authority that overstates its own enforcement is worse than no map: every stage's Gate line is checked against the loop, and a gate that does not exist, or exists advisory, is refused with the stage and the gate named"
+  },
+  {
+   "name": "state-source",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a submission state carried as a fact is the one place a claim costs him a report: a row that records a state and names none of page, mail, vault or brief is the HackerOne shape, and it is cheapest to refuse as it is written"
+  },
+  {
+   "name": "queue-order",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a step run before the head is a queue nobody is working from, and a done step with no register row is work the next agent cannot find"
+  },
+  {
+   "name": "push-base",
+   "blocking": true,
+   "verdict": "not_measured",
+   "exit": 6,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a push built on a base the remote has moved past is either rejected or lands as a merge that hides it, and a report that says landed while the remote does not carry the commit is the same failure as a wrong number"
+  },
+  {
+   "name": "queue-handover",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a lane that ends with the queue open and names nobody is the estate stopping, which is the one thing he has asked twice not to happen"
+  },
+  {
+   "name": "queue-claim",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a step held by two lanes is the duplicate the queue exists to prevent, and a claim that never expires is a lane that stopped with the queue behind it"
+  },
+  {
+   "name": "attempt-gate",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "the gate that decides whether a claim is admissible at all, and whether its derived files are what the generator produces"
+  },
+  {
+   "name": "attempt-verdict",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a surface declared over from a sitemap count is a target closed on a search that gave up, and the row and the falsifier are what tell the two apart"
+  },
+  {
+   "name": "sha-cite",
+   "blocking": false,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a commit we cite has to exist in the repository we cite it from (advisory: intermittent, no captured cause yet)"
+  },
+  {
+   "name": "harness-map",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a script nothing invokes is a claim about work that will rot without anyone noticing"
+  },
+  {
+   "name": "gate-modes",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a gate invoked in a mode that cannot return non-zero is a gate that cannot say no"
+  },
+  {
+   "name": "harness-run",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "the chain that turns a fetch into a report: a link that exits zero and produces nothing is red"
+  },
+  {
+   "name": "harness-run-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the runner's own cases: exit 0 with nothing written is EMPTY, exit 2 is FAIL, a link whose script is absent is MISSING, and the chain stops on each instead of recording a PASS"
+  },
+  {
+   "name": "corpus-guard",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the duplicate guard stops refusing a reworded finding the moment nobody rewords one; this asks it every run"
+  },
+  {
+   "name": "link-verdict-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "queue, hunt, report and dupe must each persist their exact exit verdict; seeded control and refusal runs prove the artifact is not decorative"
+  },
+  {
+   "name": "scope-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a scope object built by a parser nobody tests is a host list we assert without evidence"
+  },
+  {
+   "name": "scope-gate",
+   "blocking": true,
+   "verdict": "not_measured",
+   "exit": 6,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a ledger that names a host its own scope page excludes is work the estate cannot file, and a scope that names no host cannot judge one"
+  },
+  {
+   "name": "scope-verdict-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the two hand-maintained scope files: a verdict reason outside the closed vocabulary, a verdict naming a row the ledger does not carry, and a prose quote that does not name its host are all refused"
+  },
+  {
+   "name": "scope-gate-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the scope gate's seeded cases: a programme with no scope object is not judged, a file name is not a host"
+  },
+  {
+   "name": "scope-backing",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "an authorised host with no asset row behind it is a target no attempt can be filed against, and the count is not the finding: the hosts are"
+  },
+  {
+   "name": "one-entry",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "exactly one file may call itself the start, and every other front-door file has to send a lane to it"
+  },
+  {
+   "name": "finding-cite",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a finding that cites no library row is a report the library cannot learn from"
+  },
+  {
+   "name": "operating-rules",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a lane brief that does not name the operating rules is a lane working without the rule that keeps it on two paths to the end"
+  },
+  {
+   "name": "target-analysis",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a target worked without a written map is an attempt at whatever the lane happened to notice"
+  },
+  {
+   "name": "target-methodology",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a per-target methodology that is regenerated from the estate is the difference between a lane that starts from the tree and a lane that starts from a blank page, and the kill and the response are what make it a gate"
+  },
+  {
+   "name": "target-plan",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a plan assembled from the library, the chain and the tools is the difference between a lane that starts from the estate and a lane that starts from nothing"
+  },
+  {
+   "name": "archive-check",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 3,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a voice archive that has fallen behind the record is the loss he named as the worst one, and the check writes nothing so it can run every loop"
+  },
+  {
+   "name": "r8-idle-programme",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a programme whose current stage declares an artefact that is not in the tree, with no live agent carrying it, is the shape R8 exists for: nothing is happening on it and nobody is on it while lanes are opened elsewhere"
+  },
+  {
+   "name": "assign-loop",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a lane idle with the queue non-empty is the night ending with agents idle and the queue full, which is the outcome he named on 2026-12-09 and again in voice 87371376; it also refuses a task whose benchmark a measurement of zero would satisfy, because a task a dead repository can pass reports green on work nobody did"
+  },
+  {
+   "name": "swallow",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a step whose failure does not fail the run is how an absent tool becomes a green run, and the number can only go down if something counts it"
+  },
+  {
+   "name": "target-recon",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a hunt path on a target with no recon record is a habit, and the record is a dated run page per source"
+  },
+  {
+   "name": "method-instance",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a per-target lifecycle that restates the base stops tracking it the day the base moves, and still reads as current"
+  },
+  {
+   "name": "daily-file",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a day with no decisions file is a day whose state nobody can explain the next morning"
+  },
+  {
+   "name": "programme-files",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a programme directory with no scope, exclusions or lifecycle file is a programme nobody can work from"
+  },
+  {
+   "name": "exclusion-quotes",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a clause stated twice in one programme folder is two conclusions a lane can be confident in, and only one of them can be the register's"
+  },
+  {
+   "name": "lifecycle-rows",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "an attempt its programme's LIFECYCLE.md does not name is work whose state nobody can read"
+  },
+  {
+   "name": "programme-records",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a programme with a scope and no STATE.md compiles no ledger, so scope-gate cannot judge its hosts"
+  },
+  {
+   "name": "bind",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "an attempt with no map row and no primitive is an attempt at nothing"
+  },
+  {
+   "name": "queue-ahead",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a queue row that cannot pass its own claim is not ready to file"
+  },
+  {
+   "name": "dupe-gate",
+   "blocking": true,
+   "verdict": "not_measured",
+   "exit": 2,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a report with no duplicate check beside it is a filing a programme may already have answered"
+  },
+  {
+   "name": "committer-gate",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a commit written through the GitHub web editor says so, or his name sits on work he did not write and nothing in the commit says otherwise"
+  },
+  {
+   "name": "ahead-drift",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "the estate's headline number is written by the instrument that computes it, or the page a lane quotes is a hand-copied number nobody rebuilt"
+  },
+  {
+   "name": "record-claims",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a record that says what another file says is checked against that file, or the page a reader trusts has drifted"
+  },
+  {
+   "name": "module-evidence",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a module may not exist without a dated evidence row: the file existing is not evidence, and a commit that touches it is not a landing"
+  },
+  {
+   "name": "secret-scan",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a credential in a tracked file is on the path to every report that follows it, and one that was committed and then deleted is still a credential that leaked: --history reads the added lines of every commit, so the gate answers the question the tree cannot. A shallow checkout exits 2 rather than reporting a history it never read"
+  },
+  {
+   "name": "conflict-scan",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a conflict marker means a merge was committed unresolved"
+  },
+  {
+   "name": "evidence-header",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "an evidence file with no map row and no primitive is a lane working off the record"
+  },
+  {
+   "name": "lane-register-join",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a lane file that calls an item blocked or open after the register closed it sends the next lane to a dead end"
+  },
+  {
+   "name": "knowledge-join",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a KNOWLEDGE status claim that disagrees with the row it cites sends a lane to a dead end that is not dead; it cannot see a claim made only inside brackets, and it prints both cells rather than judging which is right"
+  },
+  {
+   "name": "bounty-cadence",
+   "blocking": false,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "advisory: a live programme with no bounty work since the start of the working day"
+  },
+  {
+   "name": "measure",
+   "blocking": false,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "advisory: it reports the three numbers, and nothing downstream reads it yet"
+  },
+  {
+   "name": "knowledge-catalogue",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a catalogue that no longer matches the rows it indexes sends a lane to a row that has moved, and a lane with no index cites nothing because it could not find what to cite"
+  },
+  {
+   "name": "knowledge-class-axis",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a class file that does not point at its family's class-axis rows leaves a lane working the technique it remembers instead of the one the library ranks; the block is generated, so a stale one is a row that moved and nobody regenerated"
+  },
+  {
+   "name": "knowledge-anchors",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "advisory until the backfill lands: 54 rows still carry no anchor"
+  },
+  {
+   "name": "knowledge-sign",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a refuted row that still reads as a measurement is the library telling itself it knows more than it does; the sign lives in the evidence cell and nothing read it"
+  },
+  {
+   "name": "knowledge-measure",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a measurement a person has to remember to run is a number that goes stale in place; this refuses one that is absent, undated, past its bar, or that disagrees with the cells it counts"
+  },
+  {
+   "name": "payload-presence",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a row stating a payload no capture it cites carries is a lane sending a request the source never printed, and the class closes as a false negative"
+  },
+  {
+   "name": "knowledge-sync",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "the mirror drifted twice in an hour and only a person caught it; this reports the drift, it never syncs"
+  },
+  {
+   "name": "harness-scope",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a run that contacted third-party hosts without naming its links and its scope is a red, not a note"
+  },
+  {
+   "name": "state-now",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a state file that has gone stale, long or incomplete is a memory nobody is reading; this gate covers the landing rule and the file's shape, and it does not evaluate lane health - it hands the checker one line per lane, with the bar that lane's own alarm column in `_shared/AGENT-TASKS.md` states, so a bar is a decision made in one place and not a copy; a lane the table marks dormant carries no bar"
+  },
+  {
+   "name": "ingest-fresh",
+   "blocking": true,
+   "verdict": "fail",
+   "exit": 1,
+   "last_pass_at": null,
+   "failing_since": "2026-12-15T21:22:33+0200",
+   "why": "a snapshot past its cadence is a register that reads current and is not"
+  },
+  {
+   "name": "snapshot-shrink",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a snapshot more than a tenth smaller than the last one replaces a platform with the smaller file and reads as a shorter programme list"
+  },
+  {
+   "name": "agent-table",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a lane registry that names an agent the registry does not carry, or a lane with no row, is a board that reads green while nobody is on it"
+  },
+  {
+   "name": "agent-alarms",
+   "blocking": false,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "a lane that has stopped - no mechanism, no agent, or nothing moved inside its own alarm - has to be seen on every push, and a red row that refuses nothing is still a red row"
+  },
+  {
+   "name": "agent-table-selftest",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a table gate whose own cases nobody runs is a green line about a check that does not happen"
+  },
+  {
+   "name": "day-scope",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a day planned on two targets that ran on eleven is the hop he named, and the plan is not the record of it"
+  },
+  {
+   "name": "attempt-cite",
+   "blocking": true,
+   "verdict": "not_run",
+   "exit": null,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "an attempt that cites nothing the estate built is a page of prose about the internet: on 2026-12-10, 38 of 45 attempts cited no tool that ran, no prior report and no recon artifact, so the gate that accepted them measured that a file exists"
+  },
+  {
+   "name": "attempt-depth",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "an attempt that closes a path in minutes and writes no negative is the shallow hunt he has named three times"
+  },
+  {
+   "name": "programme-tier",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a tier line that disagrees with the programme's own record is a target that reads as open and is finished"
+  },
+  {
+   "name": "scope-authority",
+   "blocking": true,
+   "verdict": "not_measured",
+   "exit": 2,
+   "last_pass_at": null,
+   "failing_since": null,
+   "why": "two scope files in two repositories, both claiming to be the authority, with nothing comparing them - a lane told to work a target from the record is refused at the pipeline's first gate and nobody finds out until the run"
+  },
+  {
+   "name": "scope-record-consistency",
+   "blocking": true,
+   "verdict": "pass",
+   "exit": 0,
+   "last_pass_at": "2026-12-15T21:22:33+0200",
+   "failing_since": null,
+   "why": "a prose scope page that stops naming a host its record holds is a lane reading a page that disagrees with the authority, and nothing else in this repo compares the two"
+  }
+ ],
+ "proof_digest": "sha256:ff796e9ad2085e1d1c6555744d32dcea32008431a8794071f9a5cd57d1897717"
+}

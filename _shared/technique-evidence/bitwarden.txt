@@ -1,0 +1,164 @@
+Skip to main content  >
+Hai
+Security page
+Program guidelines
+Scope
+Hacktivity
+Thanks
+Updates
+Safe harbor
+Program highlights
+Gold Standard Safe Harbor
+Adheres to Gold Standard Safe Harbor. 
+Top Response Efficiency
+This program's response efficiency is above 90%. 
+Signal Requirement
+1.0 or higher past-year Signal required, with use of trial reports for hackers below it.
+15 hours
+Average time to first response
+18 hours
+Average time to triage
+Scope exclusions
+Core Ineligible Findings are out of scope. 
+Learn more 
+Overview
+Last updated on November 10, 2026. View changes 
+Bitwarden believes that working with security researchers across the globe is crucial to keeping our users safe. If you believe you've found a security issue in our product or service, we encourage you to notify us. We welcome working with you to resolve the issue promptly. Thanks in advance!
+Response targets
+Bitwarden will make a best effort to meet the following response targets for hackers participating in our program:
+Time to first response (from report submission): 3 business days
+Time to triage (from report submission): 5 business days
+Time to resolution (from triage): Varies by severity, anywhere from 1-90 business days
+We'll keep you informed about our progress as appropriate throughout the process.
+Disclosure policy
+Let us know as soon as possible upon discovery of a potential security issue, and we'll make every effort to quickly resolve the issue.
+Provide us a reasonable amount of time to resolve the issue before any disclosure to the public or a third-party. We may publicly disclose the issue before resolving it, if appropriate.
+Follow HackerOne's disclosure guidelines.
+Program rules
+Reports must be written in clear, human-comprehensible language with detailed, reproducible steps and an accompanying proof-of-concept. While we support the use of AI/LLM tools for research, the report itself must be authored in a human-comprehensible manner. Reports that are not detailed enough to reproduce the issue will be closed and are not eligible for a bounty.
+Use the built-in CVSS 3.0 calculator for the severity of your reported finding; do not submit findings with general or undefined severity values.
+Submit one vulnerability per report, unless you need to chain vulnerabilities to provide impact.
+Social engineering (e.g. phishing, vishing, smishing) is prohibited.
+Make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service. Only interact with accounts you own or with the explicit permission of the account holder.
+AI-Assisted Research
+AI tools may be used to help find and document vulnerabilities, but the reporter remains fully accountable for what is submitted.
+Verify the finding against a running instance of the affected client or server before submitting. Static or AI-generated code analysis and plausible-sounding exploit narratives are not vulnerability reports.
+Check whether the preconditions assumed by the report already give an attacker what they're after, e.g. code execution on the device, an unlocked vault, a phished session, or a malicious browser extension already installed. Chained or precondition-heavy scenarios must still demonstrate real, additional impact.
+Do not rely on an AI tool's judgment about scope, severity, or exploitability. Verify any such claim against this policy and the live product before submitting.
+Include reproduction evidence (screen recording, screenshots, or logs) with the report. This is required for all submissions per the Program rules above, and is strongly encouraged as a full exploit-chain recording for AI-assisted reports specifically.
+Reports consisting of AI-generated vulnerability hypotheses without independent verification, a working reproduction, or demonstrated product impact will be closed as Not Applicable.
+In-scope
+Security issues in the current release of all Bitwarden products, including Bitwarden Password Manager, Bitwarden Secrets Manager, and Bitwarden Passwordless.dev. This encompasses all clients, including the web app, browser extension, mobile apps (iOS and Android), desktop app, CLI, and SDKs, as well as server-based code. Product downloads are available at https://bitwarden.com. Source code is available at https://github.com/bitwarden.
+Out-of-scope
+The following classes are out-of scope:
+Authorization state and session expiration on bearer tokens e.g. using a still-valid token after authorization changes elsewhere
+Bugs that are already reported on any of Bitwarden's issue trackers or that we already know of; note that some of our issue tracking is private
+Any Bitwarden project that is currently in a early/preview stage of development
+Issues in an upstream software dependency (e.g. ASP.NET) that are already reported to the upstream maintainer
+Attacks requiring physical access to a user's device
+Self-exploitation
+Bugs/Defects that do not cross a security boundary
+Username / email enumeration
+Issues related to software or protocols not under Bitwarden's control
+Vulnerabilities in outdated versions of Bitwarden
+Missing security best practices that do not directly lead to a vulnerability
+Missing HTTP security headers, e.g. Strict-Transport-Security, X-Frame-Options, X-XSS-Protection, Content-Security-Policy, etc.
+CSV injection
+Lack of Secure / HTTPOnly flags on non-sensitive cookies
+Issues that do not have any impact on the general public
+Any activity that could lead to the disruption of our service (DoS)
+Content spoofing and text injection issues without showing an attack vector/without being able to modify HTML/CSS
+Rate limiting or brute-force issues on non-authentication endpoints
+Issues that require unlikely user interaction
+Unencrypted authentication tokens
+KDF count disclosure on the /prelogin server API
+Race conditions affecting business logic
+Exposing "hidden" passwords through client-side manipulation
+Client manipulation or other techniques that lead to the use of premium features not otherwise enabled or allowed
+DMARC, SPF, or other email server or DNS configuration settings and policies
+Broken links
+Recommendations or concerns over sweeping areas of the application’s architecture and/or design
+Scenarios that are extremely complex, difficult, or unlikely when utilizing already compromised administrative accounts, self-hosted server, networks, or physical devices which would render much easier, and alternate means of compromising the data contained within Bitwarden
+While researching, we'd like to ask you to refrain from:
+Denial of service
+Spamming
+Social engineering (including phishing) of Bitwarden staff or contractors
+Any physical attempts against Bitwarden property or data centers
+A note on rate limiting
+There are rate limiting controls present on the application, so be careful in running scanners or anything that might send an excessive number of requests and add additional wait times to your testing. * If you exceed the rate limit too often your IP will be banned. For this program we request that you submit flaw hypotheses for any enumeration vulnerabilities you believe you have found.
+Test plan
+Please use your @wearehackerone.com email alias when signing up for an account.
+For Enterprise access for testing, please create a test organization that is separate from any personal account, then contact us to upgrade.
+We want to help you!
+If you have something that you feel is close to exploitation, or if you'd like some information regarding the internal API, or generally have any questions regarding the app that would help in your efforts, please contact us and ask for that information. As stated above, Bitwarden wants to help you find issues, and is more than willing to help.
+If you feel you have a history of quality reports under this program and should be invited to our private bounty program, please reach out.
+Thank you for helping keep Bitwarden and our users safe!
+Top hackers
+See all hackers 
+1
+dilip_prakash
+Reputation: 24
+2
+quexten
+Reputation: 21
+3
+robwu
+Reputation: 21
+4
+drakokorian
+Reputation: 14
+5
+paresh_parmar
+Reputation: 14
+6
+b3nac
+Reputation: 14
+7
+giant_anteater
+Reputation: 14
+8
+akashhamal0x01
+Reputation: 14
+9
+adamkorcz
+Reputation: 11
+10
+moonlight26
+Reputation: 9
+11
+lathiat
+Reputation: 7
+12
+kcup
+Reputation: 7
+Bitwarden
+https://bitwarden.com/
+@bitwarden
+Open source password management solutions for individuals, teams, and business organizations.
+Response launched in Sep 2017
+Response efficiency: 100%
+Faster triage for your report
+
+Submit your report with the Report Assistant to provide all the information our team needs to
+start working on it right away.
+
+Submit report
+Submit without Report Assistant
+Stats
+Reports received | 90 days	125
+Last report resolved	4 days ago
+Reports resolved	113
+Hackers thanked	155
+Assets In Scope	29
+© HackerOne
+Opportunities
+Security
+Leaderboard
+Blog
+Status
+Docs
+Support
+Disclosure Guidelines
+Press
+Privacy
+Terms

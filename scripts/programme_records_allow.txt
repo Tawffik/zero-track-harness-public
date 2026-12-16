@@ -1,0 +1,11 @@
+# Programmes that hold a scope and no STATE.md, and why.
+#
+# One slug per line, then the reason. Same shape as scripts/evidence_header_allow.txt and scripts/programme_files_allow.txt:
+# an exception is written down with its reason or it is not an exception. A STATE.md is a programme's own record, so it
+# is the holding lane's to write; this list names where it cannot be written yet, and the count is printed on every run.
+doit  the programme's plan and class fit are in programmes/doit/ (PLAN.md, CLASS-FIT.md), and its record is the plan lane's to write; until then zt_gate.py compiles no LEDGER.json for it and scope-gate cannot judge its hosts
+airwallex  the record was written on 2026-12-11 from his URL list and is not_approved; no lane has picked it, so there is no STATE.md and no LEDGER.json to compile. Remove this line when a lane opens it: the record alone authorises nothing
+phrendly  the record was written on 2026-12-11 from his URL list and is not_approved; no lane has picked it, so there is no STATE.md and no LEDGER.json to compile. Remove this line when a lane opens it: the record alone authorises nothing
+studocu  the record was written on 2026-12-11 from his URL list and is not_approved; no lane has picked it, so there is no STATE.md and no LEDGER.json to compile. Remove this line when a lane opens it: the record alone authorises nothing
+riot-games  the record was written on 2026-12-11 from his URL list and is not_approved; it names no host at all because its scope lives behind a private HackerOne programme, so there is nothing for a ledger to judge. Remove this line when a lane opens it
+standoff-365  the scope page has never been read (radar/SCREEN-2026-12-12.md row 6 reads unread in both columns), so there is no authorised host list to record and no STATE.md a lane could honestly write; the record follows the first real read of the page

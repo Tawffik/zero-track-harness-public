@@ -1,0 +1,335 @@
+Public
+Open
+Software
+intigriti
+/
+intigriti
+/
+Detail
+Detail Updates Leaderboard
+Description
+
+At intigriti, we practice what we preach. We’ve built the platform with the greatest care and attention for security, but all software contains bugs and we are no exception to this rule. We encourage you to responsibly disclose any security vulnerabilities you may encounter and we will reward you accordingly.
+
+Bounties
+Low
+0.1 - 3.9
+Medium
+4.0 - 6.9
+High
+7.0 - 8.9
+Critical
+9.0 - 9.4
+Exceptional
+9.5 - 10.0
+Tier 2
+min. €
+max. €
+50
+500
+1,000
+3,000
+4,000
+6,000
+8,000
+12,000
+13,337
+13,337
+Tier 3
+min. €
+max. €
+50
+200
+200
+600
+600
+1,000
+1,000
+3,000
+3,000
+5,000
+Tier 4
+min. €
+max. €
+0
+0
+0
+0
+250
+500
+500
+1,000
+1,000
+1,500
+View changes
+Rules of engagement
+@intigriti.me
+Not applicable
+User agent
+Not applicable
+Automated tooling
+max. 10 requests /sec
+Request header
+X-Intigriti-Username:{Username}
+By participating in this program, you agree to:
+Respect the Community Code of Conduct
+Respect the Intigriti Terms and Conditions
+Respect the scope of the program
+Not discuss or disclose vulnerability information without prior written consent (including PoC's on YouTube and Vimeo)
+
+Validation times
+
+We will validate all submissions within the below timelines, once your submission has been verified by intigriti.
+Submissions validated outside of this may be awarded a €25 bonus.
+
+Vulnerability Severity	Time to validate
+Exceptional	2 Working days
+Critical	2 Working days
+High	5 Working days
+Medium	15 Working days
+Low	15 Working days
+
+This remains at the discretion of intigriti to award.
+
+Check our fix
+We offer up to €50 bonus to verify a resolved issue for us (when requested).
+This remains at the discretion of intigriti to award.
+
+Safe harbour for researchers is applied
+Show safe harbour 
+View changes
+Assets 
+TIER
+All
+TYPE
+All
+SKILLS
+All
+Expand all
+*.pwn.intigriti.rocks
+3 Skills
+Wildcard
+Tier 2
+www.intigriti.com
+1 Skill
+URL
+Tier 3
+*.intigriti.me
+Wildcard
+Tier 3
+https://vpn.intigriti.rocks/*
+Wildcard
+Tier 4
+https://metabase.pwn.intigriti.rocks/
+1 Skill
+URL
+Tier 4
+16
+Out of scope
+*.intigriti.io
+Wildcard
+Out of scope
+*.intigriti.net
+Wildcard
+Out of scope
+any intigriti CTF or challenge
+Other
+Out of scope
+*.intercom.io
+Wildcard
+Out of scope
+autodiscover.intigriti.com
+URL
+Out of scope
+careers.intigriti.com
+URL
+Out of scope
+click.intigriti.com
+URL
+Out of scope
+go.intigriti.com
+URL
+Out of scope
+kb.intigriti.com
+URL
+Out of scope
+mail.intigriti.com
+URL
+Out of scope
+newsletter.intigriti.com
+URL
+Out of scope
+status.intigriti.com
+URL
+Out of scope
+swag.intigriti.com
+URL
+Out of scope
+trust.intigriti.com
+URL
+Out of scope
+posthog.intigriti.com
+URL
+Out of scope
+our hubspot pages (/hs-fs/, /hubfs/, /hs/, /_hcms/, landing/, report/, webinar/, /datasheet, /customer/, /video/...)
+Other
+Out of scope
+View changes
+In scope
+
+Introduction
+
+We are happy to announce a brand new look for our program! We've made a lot of changes to the platform over the years and you have been there alongside to help us.
+All the tests will now be performed on our test (PWN) environment, which will allow you to play around without any restrictions.
+
+Our worst-case scenarios are:
+
+access to submission data from unauthorised users - submissions are our most prized and security sensitive asset
+disclosure of PII from any of our platform's users
+vertical and horizontal privilege escalation
+View changes
+Out of scope
+General
+In case that a reported vulnerability was already known to us from our own tests, it will be flagged as a duplicate
+Theoretical security issues with no realistic exploit scenario(s) or attack surfaces, or issues that would require complex end user interactions to be exploited
+Spam, social engineering and physical intrusion
+DoS/DDoS attacks or brute force attacks
+Vulnerabilities that only work on software that no longer receive security updates
+Attacks requiring physical access to a victim's computer/device, man in the middle or compromised user accounts
+Recently discovered zero-day vulnerabilities found in in-scope assets within 14 days after the public release of a patch or mitigation may be reported, take a look at our Zero Day program
+Reports that state that software is out of date/vulnerable without a proof-of-concept
+Be aware that client isolation is turned off on our VPN to facilitate mobile testing, as always run an endpoint firewall.
+Application
+Prompt injection without proven business impact (e.g. extracting content from another submission)
+API key disclosure without proven business impact
+Wordpress usernames disclosure
+Self-XSS that can't be used to exploit other users
+Verbose messages/files/directory listings without disclosing any sensitive information
+CORS misconfiguration on non-sensitive endpoints
+Missing cookie flags
+Missing security headers
+Cross-site Request Forgery with no or low impact
+Presence of autocomplete attribute on web forms
+Reverse tabnabbing
+Bypassing rate-limits or the non-existence of rate-limits.
+This also includes: Bypassing submission create rate-limits via race conditions.
+Best practices violations (password complexity, expiration, re-use, etc.)
+Clickjacking without proven impact/unrealistic user interaction
+CSV Injection
+Sessions not being invalidated (logout, enabling 2FA, etc.)
+Tokens leaked to third parties
+Anything related to email spoofing, SPF, DMARC or DKIM
+Content injection without being able to modify the HTML
+Username/email enumeration
+Email bombing
+HTTP Request smuggling without any proven impact
+Homograph attacks
+XMLRPC enabled
+Banner grabbing/Version disclosure
+Not stripping metadata of files
+Same-site scripting
+Subdomain takeover without taking over the subdomain
+Arbitrary file upload without proof of the existence of the uploaded file
+Blind SSRF without proven business impact (pingbacks aren't sufficient)
+Disclosed/misconfigured Google Maps API keys
+Host header injection without proven business impact
+Infrastructure
+Open ports without an accompanying proof-of-concept demonstrating a vulnerability
+Recently disclosed 0day vulnerabilities in commercial products where no patch or a recent patch (< 2 weeks) is available. We need time to patch our systems just like everyone else - please give us 2 weeks before reporting these types of issues.
+Weak/expired SSL configurations and SSL/TLS scan reports (this means output from sites such as SSL Labs)
+View changes
+Severity assessment
+
+We use our triage standards, using CVSSv4 as a scoring system and applying a business impact modifier if needed.
+
+You can find more details about it here.
+
+Exceptions to these standards may apply and are listed below:
+
+Actual subdomain takeovers on out-of-scope assets without any further exploitation will be rewarded with a maximum bounty of €50.
+View changes
+FAQ
+How do I access the test environment?
+
+In order to access the PWN environment you have to use our VPN.
+There are 4 easy steps for that:
+
+Visit the VPN portal.
+Navigate to your profile and download the peer (VPN config).
+Load this config in your preferred WireGuard client.
+Browse to https://app.pwn.intigriti.rocks. You should be able to access the PWN environment now.
+How do I get credentials?
+
+We don't offer credentials, but you can create your own researcher account on the PWN environment at https://login.pwn.intigriti.rocks and start testing.
+Feel free to create as many accounts you need.
+
+How do I get access to multiple types of programs on the testing environment?
+
+We will make sure that the PWN environment has all the program types that are present on production. We will proactively invite new researcher on private programs, but feel free to reach us at securitytesting@intigriti.com for any requests regarding invites and applications.
+
+Why does https://www.pwn.intigriti.rocks not work?
+
+We do not have a version of our public/marketing website for the PWN environment. We have added that as a separate domain in our scope and can be tested at www.intigriti.com.
+
+View changes
+All aboard!
+Please log in or sign up on the platform
+
+For obvious reasons we can only allow submissions or applications for our program with a valid Intigriti account.
+
+It will only take 2 minutes to create a new one or even less to log in with an existing account, so don't hesitate and let's get started. We would be thrilled to have you as part of our community.
+
+Log in or sign up
+Program specifics
+Not managed by Intigriti
+Researchers
+LAST CONTRIBUTORS
+foobar7
+kyy
+sklon
+mattibijnens
+karel_origin
+0xw2w
+LEADERBOARD
+arneswinnen
+m0chan
+robin
+svennergr
+0xw2w
+ladecruze
+Last 90 day response times
+AVG. TIME FIRST RESPONSE
+< 3 days
+AVG. TIME TO DECIDE
+< 3 days
+Activity
+intigriti
+accepted a submission
+12/11
+intigriti
+accepted a submission
+12/11
+intigriti
+accepted a submission
+12/11
+intigriti
+accepted a submission
+12/11
+intigriti
+accepted a submission
+12/11
+karel_origin
+created a submission
+12/11
+foobar7
+created a submission
+12/10
+mattibijnens
+created a submission
+12/9
+intigriti
+closed a submission
+12/9
+abha_hakker
+created a submission
+12/9

@@ -1,0 +1,16 @@
+{
+ "submissions": 26,
+ "programmes": 11,
+ "answered": 17,
+ "adverse": 16,
+ "valid": 1,
+ "no_verdict": 7,
+ "never_delivered": 2,
+ "paid_usd": 0,
+ "source": "submissions/LEDGER.md",
+ "window": [
+  "2026-03-31",
+  "2026-12-07"
+ ],
+ "rule": "one row per report a platform received or a mailbox accepted and sent; attempts are not rows"
+}

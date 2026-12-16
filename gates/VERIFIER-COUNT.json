@@ -1,0 +1,34 @@
+{
+ "falsifier_present": true,
+ "gate_check_names": [],
+ "gate_checks": null,
+ "gate_source": "not counted: no harness checkout on this box",
+ "generated_by": "scripts/verifier-count.py",
+ "note": "The drawing says 17 verifiers. This file owns the number: it is verifier_modules above, counted from the checkout named in source, and the drawing drops 17 unless it equals this.",
+ "schema": "zt-verifier-count/1",
+ "source": {
+  "commit": "a471dd6",
+  "commit_kind": "the upstream commit the copy was taken from, not this tree's HEAD",
+  "dir": "verification/verifiers",
+  "upstream": "Tawffik/Agentic-Bug-Hunter",
+  "vendored": true
+ },
+ "verifier_modules": 15,
+ "verifier_names": [
+  "auth_bypass",
+  "business_logic",
+  "cache_poison",
+  "cors",
+  "graphql_idor",
+  "idor",
+  "llm_exfil",
+  "mass_assignment",
+  "oob",
+  "redirect",
+  "sensitive_file",
+  "sqli",
+  "ssrf",
+  "ssti",
+  "xss"
+ ]
+}

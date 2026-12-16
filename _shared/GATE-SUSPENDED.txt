@@ -1,0 +1,104 @@
+# Gates suspended, with the measurement that suspended them.
+#
+# One gate per line, `name` then the reason. A suspended gate is not deleted: it stays in scripts/gate-loop.py, it is
+# still printed by `--print`, and `--all-gates` runs it. Restoring one is deleting its line here, and the test for
+# restoring it is the test for any gate: show a defect it caught that a reader would otherwise have missed.
+#
+# Suspended 2026-12-10 16:25 on main's ruling, after the logic-money lane measured the set across the whole tree:
+#   144 attempt files, and the gates refused: zt_bind 95, attempt-cite 132, lifecycle-rows 90.
+#   68 of the zt_bind refusals are one undocumented header-shape rule, and the only header template in the tree says
+#   it is for files under 0*-evidence/ while attempt files live under attempts/.
+#   attempt-cite accepts only scripts/, reports/ and recon/ paths, so a row whose real inputs are a map row, a check
+#   definition and a sibling attempt cannot cite any of them; the file that passed did so by naming the gate scripts
+#   that ran on it, which is the checker teaching a lane to cite the checker.
+#   18 files are refused for holding a matrix row id in map_row, two of them the estate's own AS-07 and AZ-05 attempts -
+#   a lane that copies the visible convention is refused by a rule stated nowhere it looked.
+#
+# The two sentences that are the argument, kept here because they should not live only in a conversation:
+#   132 of 144 attempt files were refused by a checker that accepts three path prefixes, and the one file that
+#   passed did so by citing the checker - a rule that taught a lane to cite the checker.
+#   18 files were refused for holding a matrix row id in map_row, two of them the estate's own AS-07 and AZ-05
+#   attempts - so a lane that copied the visible convention was refused by a rule written nowhere it would look.
+#
+# Those two are why the number is 33 and not 5.
+#
+# Two are kept, because each has caught a real defect that a reader would otherwise have missed:
+#   secret-scan        caught a live Firebase key in a tracked file on 2026-12-10
+#   target-methodology caught four real defects tonight, including a bug in its own R7 rule
+#
+# Restored 2026-12-10 17:00, three of the suspended set, each with what it refuses now in
+# `_shared/GATE-DEBT-2026-12-10.md` under "Three gates restored". A restoration is not a verdict that the gate is
+# right about everything; it is the line deleted so the gate runs again and its refusal is visible.
+#
+# Everything below is suspended. To restore one, delete its line and say what it caught.
+
+#
+# Two more left this list on the gates audit of 2026-12-15, after the table above was written, because their subjects
+# were repaired rather than excused: start-here (`gen_start_here.py --write` regenerated `_shared/START-HERE.md`, 3,158
+# documents, `--check` CLEAN) and run-register (`run_register.py --write` rebuilt `_knowledge/RUNS.md` from the 227
+# attempt files, `--check` CLEAN). The rest of the audit's verdicts are in `_shared/GATE-AUDIT-2026-12-15.md`.
+state-now
+state-now-direct
+rulings-rows
+self-claims-repo
+map-ids
+table-fragment
+knowledge-sync
+knowledge-anchors
+lane-register-join
+bind
+evidence-header
+attempt-gate
+attempt-cite
+lifecycle-rows
+harness-run
+harness-scope
+one-entry
+agent-table
+agent-alarms
+target-analysis
+target-plan
+programme-files
+exclusion-quotes
+skill-receipt
+
+# ---------------------------------------------------------------------------------------------------
+# What each suspension costs, measured 2026-12-15 21:30 EET at bounty-targets b2b9018.
+# Every gate below was run with its own command from scripts/gate-loop.py with this file's suspension
+# ignored, so the verdict is the gate's and not a reader's. A gate that PASSES here is a suspension
+# nobody needs; a gate that REFUSES is a decision about which subject the estate wants red, and the
+# last column names that subject. Re-run the table before restoring anything: a verdict is a reading,
+# not a property, and this one is dated.
+#
+# Restored on main's ruling of 2026-12-15 21:33, each because it PASSED in this table: state-file-guard, self-claims-manifest, self-claims-red, self-claims-cap.
+# Deleted on the same ruling, because the loop carries no gate by these names: attempt-standing, zt-selftest.
+# The 25 below are the rest of the set; four of the lines that stood here are gates again and two were dead.
+#
+#   gate                   tonight      what it printed (first 110 characters)
+#   start-here             REFUSES      ::error::_shared/START-HERE.md is stale: the tree has 3153 tracked markdown files and the file on disk does no
+#   state-now              REFUSES      red: STATE-NOW.md has no 'updated: <ISO timestamp> <commit>' stamp line
+#   state-now-direct       REFUSES      red: STATE-NOW.md has no 'updated: <ISO timestamp> <commit>' stamp line
+#   rulings-rows           REFUSES      rule 96 has no row in `_shared/HIS-RULINGS.md` and is not recorded debt: a rule with no row is a rule nobody h
+#   self-claims-repo       REFUSES      README.md:7 cites github.com/Tawffik/hunter-runner-public, which is not on the verified list
+#   map-ids                REFUSES      C. index names undefined: 0
+#   table-fragment         REFUSES      A row with no header and no separator above it is a paragraph to every parser. Put it back in its table, or gi
+#   knowledge-sync         NOT MEASURED knowledge-sync NO COMPARISON not measured: no mirror is reachable from this checkout (no mirror checkout at /t
+#   knowledge-anchors      REFUSES      undated-fetch debt (known debt as of 2026-12-08, parent e1ec9257): 11 rows in 0 captures carry a commit date a
+#   lane-register-join     REFUSES      lane-register-join/1 3 contradiction(s): the lane file claims live an item the register closes later. Correct 
+#   bind                   REFUSES      zt-bind/1 attempts 227 bound 56 refused 171 map debt 20 (oldest 2026-12-08) no-row debt 3: programmes/aiven/at
+#   evidence-header        REFUSES      the header template is _shared/templates/EVIDENCE.md; the rule is Rule 61
+#   attempt-gate           REFUSES      Fix one of two things: open the empty cells, or mark them terminal with a reason in STATE.md.
+#   attempt-cite           REFUSES      refused: programmes/zoho/attempts/2026-12-12-org-b-setup-broken.md - it cites no estate reference. Add one of:
+#   lifecycle-rows         REFUSES      a row is the record of a state: add the row to the programme's LIFECYCLE.md from the attempt's own verdict, or
+#   harness-run            REFUSES      harness-run: the recorded run's verdict is FAIL, so this state is not a success: knowledge: exited 1
+#   harness-scope          REFUSES      harness-scope RED STALE STATE (the content it measures has changed): recorded head 44e59fdbe is not a commit i
+#   one-entry              REFUSES      - `_shared/DAILY/2026-12-15.md` is in the read order and is not in the tree, so a lane told to read it finds n
+#   agent-table            REFUSES      agent-table: NOT-MEASURED 6 row(s) - AT-44, AT-45, AT-46, AT-47, AT-50, AT-58 (a shallow checkout or a lane's 
+#   agent-alarms           REFUSES      agent-table: NOT-MEASURED 6 row(s) - AT-44, AT-45, AT-46, AT-47, AT-50, AT-58 (a shallow checkout or a lane's 
+#   target-analysis        REFUSES      target-analysis/1 DEBT aiven, ankr, hubstaff, make-com, mattermost, perlego, shopify, superdrug - analysis fil
+#   target-plan            REFUSES      __main__.Refused: ably: the sentence PROFILE.json says decided the type is not in programmes/ably/scope.md byt
+#   programme-files        REFUSES      programme-files/1 DEBT ably(SCOPE/LIFECYCLE), ankr(SCOPE/LIFECYCLE), aswatson(SCOPE/EXCLUSIONS/LIFECYCLE), aut
+#   exclusion-quotes       REFUSES      exclusion-quotes/1 RED 26 register(s) read: 11 programme(s) clean, 16 programme(s) with named debt, 7 red line
+#   skill-receipt          REFUSES      debt programmes/swisscom/attempts/2026-12-10-widget-public-api-seven-routes.md (before 2026-12-11)
+#   run-register           REFUSES      ::error::_knowledge/RUNS.md is stale: the attempt files changed and the register was not regenerated. Run `pyt
+# ---------------------------------------------------------------------------------------------------

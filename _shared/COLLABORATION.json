@@ -1,0 +1,39 @@
+{
+ "schema": "zt-collaboration/1",
+ "rule": "A programme whose payout the estate cannot receive is not lost: it is worked, and the submission goes through a named collaborator who can receive it. No submission goes under a collaborator's name without his word, and no route is written before the platform's own rule on delegated submission has been read.",
+ "his_ask": "01M94CZS9G6M8NZMKAPYZTHPQ8",
+ "asked_on": "2026-12-06 02:45",
+ "fields": {
+  "programme": "the folder under programmes/",
+  "blocker": "what the estate cannot provide, quoted from the programme's own text with the file it was read in",
+  "needs_collaborator": "true when the blocker is something a partner can hold instead of him",
+  "collaborator": "the person, or null. Never a placeholder and never an agent",
+  "platform_rule": "what the platform says about a third party submitting, quoted, or 'unread'",
+  "his_word": "the message id of his approval for this route, or null",
+  "status": "open | dropped - dropped requires why_not"
+ },
+ "routes": [
+  {
+   "programme": "ssv",
+   "blocker": "KYC is required before a reward is paid: \"The provision of KYC is required to receive a reward for this bug bounty program\", with a government identity document",
+   "read_in": "programmes/ssv/scope.json",
+   "needs_collaborator": true,
+   "collaborator": null,
+   "platform_rule": "unread",
+   "his_word": null,
+   "status": "open",
+   "why_not": "no route exists yet: no collaborator is named and the platform's rule on delegated submission has not been read"
+  },
+  {
+   "programme": "make-com",
+   "blocker": "Payment is by bank transfer only, to a checking account (no savings, no PayPal); Wise is recommended",
+   "read_in": "programmes/make-com/README.md",
+   "needs_collaborator": true,
+   "collaborator": null,
+   "platform_rule": "unread",
+   "his_word": null,
+   "status": "open",
+   "why_not": "no route exists yet: a partner with a checking account would receive the payout, and neither the partner nor his word exists in the record"
+  }
+ ]
+}

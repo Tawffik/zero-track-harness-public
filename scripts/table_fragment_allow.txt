@@ -1,0 +1,15 @@
+# Rows that are already outside a table, recorded as debt on 2026-12-08 when the check was written.
+# One per line: the file, two spaces, the row's own first 60 characters. Not a pass: the count is printed
+# on every run so the number has to reach zero. A new fragment in the same file does not match these.
+_shared/FAILURE-LOG.md  | A claim that said "no X" was true of five endpoints and wa
+programmes/_INDEX.md  | 5 | `gitlab` maven | Highest ceiling (High $5,000–15,000)
+programmes/superdrug/02-findings/INDEX.md  | F14 | Unhandled platform exceptions on seven unauthenticat
+programmes/superdrug/07-dossier/runs.md  | 2026-12-07 12:45 | lane 1 | `api.superdrug.com` `/configur
+programmes/superdrug/07-dossier/stack.md  | **Akamai** at the edge | the `api` and `www` hosts, and th
+programmes/superdrug/CHAINS-2026-12-07.md  | 3 | **`sso_token` grant** - **narrowed 2026-12-07, still o
+programmes/superdrug/CHAINS-2026-12-07.md  | 6 | **`fields` + anonymous cache** - **CLOSED 2026-12-07,
+programmes/superdrug/CHAINS-2026-12-07.md  | 10 | **Pharmacist route from a patient token** - **CLOSED
+programmes/superdrug/CHAINS-2026-12-07.md  | 11 | **`service/article?path=` and `/{baseSiteId}/wp/**`**
+programmes/superdrug/LIFECYCLE.md  | 42 | Quote reach across three open OCC routes and two para
+programmes/superdrug/STATE.md  | Aiven on Bugcrowd | agent-01M926Q6WD1TM1ZRENA34NY4AH | wor
+programmes/superdrug/findings/healthera-session-outlives-signout/CANDIDATE.md  | F17 | superdrug | app.pharmacy.superdrug.com | session_not

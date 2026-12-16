@@ -1,0 +1,4 @@
+{"row": "AT-14", "ts": "2026-12-08T23:59:36+00:00", "exit": 0, "first": "CLEAN - the board matches radar/pool.csv: 3,097 rows, 1,881 ranked", "cmd": "python3 radar/radar_board.py --repo . --check"}
+{"row": "AT-07", "ts": "2026-12-08T23:59:36+00:00", "exit": 0, "first": "indexed 15 files into /tmp/corpus-scenarios.db (0 skipped: too large or unreadable)", "cmd": "python3 scripts/corpus-index.py build _knowledge/scenarios /tmp/corpus-scenarios.db"}
+{"row": "AT-14", "ts": "2026-12-09T10:13:23+00:00", "exit": 0, "first": "radar_board: CLEAN - 29 ranked row(s), 3 on their face, 1 with no scope page, input 0f5edf71657d", "cmd": "python3 radar/radar_board.py --repo . --check"}
+{"row": "AT-14", "ts": "2026-12-09T10:16:15+00:00", "exit": 0, "first": "radar_board: CLEAN - 28 ranked row(s), 3 on their face, 1 named and not ranked, 1 with no scope page, input 0f5edf71657d", "cmd": "python3 radar/radar_board.py --repo . --check"}

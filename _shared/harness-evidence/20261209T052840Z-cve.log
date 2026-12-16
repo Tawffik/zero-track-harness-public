@@ -1,0 +1,8 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T052840Z
+# exit 2 in 0.15s
+
+## stdout
+::error::the advisory API returned nothing usable (critical: HTTPError; high: HTTPError)
+
+## stderr
+

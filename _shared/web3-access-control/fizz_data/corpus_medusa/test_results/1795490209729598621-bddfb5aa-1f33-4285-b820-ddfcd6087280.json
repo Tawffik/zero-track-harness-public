@@ -1,0 +1,26 @@
+[
+ {
+  "call": {
+   "from": "0x0000000000000000000000000000000000010000",
+   "to": "0x5b73c5498c1e3b4dba84de0f1833c4a029d90519",
+   "nonce": 0,
+   "value": "0x0",
+   "gasLimit": 12500000,
+   "gasPrice": "0x1",
+   "gasFeeCap": "0x0",
+   "gasTipCap": "0x0",
+   "data": "0x75ea1bc6feba86747b0568cb3fcb4a8a46d2075adfa2c2d68a6a9b97c5c2e29d61d48131",
+   "dataAbiValues": {
+    "methodSignature": "mintClamped(uint256)",
+    "inputValues": [
+     "115217025068518362610450230083132582805653685944879342525394129688360813625649"
+    ]
+   },
+   "AccessList": null,
+   "SkipNonceChecks": true,
+   "SkipFromEOACheck": true
+  },
+  "blockNumberDelay": 45691,
+  "blockTimestampDelay": 427862
+ }
+]

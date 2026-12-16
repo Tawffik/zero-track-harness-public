@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "link": "report",
+  "command": [
+    "python3",
+    "scripts/zt_evidence.py",
+    "--repo",
+    "."
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "summary": "zt-evidence/1  candidates backed 7  ready rows backed 0  refused 0",
+  "stdout_sha256": "8ea46871e9e80bd0a5f558f10940d25fbcf5a8865fa599b26b3426c45f37d8f8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recorded_at": "2026-12-10T03:43:06.453732+00:00"
+}

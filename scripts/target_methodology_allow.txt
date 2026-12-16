@@ -1,0 +1,3 @@
+# Debt for scripts/target-methodology.py, one line per file, with the reason printed on every run.
+# A line whose file no longer carries the defect is RED, so the list shrinks instead of hiding.
+programmes/aiven/findings/valkey-migration-host-filter/REPORT.md  The word `finding:` in this report is a heading for a finding that already has its capture beside it; the file is a finished report and its response is the evidence directory next to it, not a `response:` line. Owed: the line, when the report is next touched.

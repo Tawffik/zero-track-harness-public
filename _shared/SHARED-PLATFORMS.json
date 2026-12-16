@@ -1,0 +1,104 @@
+{
+  "_what": "Hosts that are never the target's own service. A scope record's in_scope_hosts is where a tool looks before it sends a request, so an entry matching this list sends that request to somebody else. Written 2026-12-16 after four lanes made the same mistake in one night: the asset-delta watcher hit github.com under shopify, the bounty lane found the field defect in eight records, and the estate-recon lane sent one GET / to apps.apple.com (twice) and github.com once.",
+  "_rule": "_knowledge/METHOD.md, the section added 2026-12-16: 'A repository, a registry, a store and a mail domain are never hosts.'",
+  "_how_to_check": "python3 - <<'PY'\nimport json,glob,os\nS=json.load(open('_shared/SHARED-PLATFORMS.json'))\nskip=set(S['platform_as_target'])\nfor p in sorted(glob.glob('programmes/*/scope.json')):\n    t=os.path.basename(os.path.dirname(p)); d=json.load(open(p))\n    for h in d.get('in_scope_hosts') or []:\n        b=h.lstrip('*').lstrip('.')\n        for s in S['never_a_host']:\n            if b==s or b.endswith('.'+s):\n                if t in skip: break\n                print('%-18s %-32s %s' % (t,h,s)); break\nPY",
+  "never_a_host": [
+    "github.com",
+    "githubusercontent.com",
+    "gitlab.com",
+    "bitbucket.org",
+    "npmjs.com",
+    "npmjs.org",
+    "pypi.org",
+    "rubygems.org",
+    "crates.io",
+    "packagist.org",
+    "hub.docker.com",
+    "docker.com",
+    "ghcr.io",
+    "quay.io",
+    "apps.apple.com",
+    "itunes.apple.com",
+    "play.google.com",
+    "chromewebstore.google.com",
+    "addons.mozilla.org",
+    "apps.microsoft.com",
+    "twitter.com",
+    "x.com",
+    "facebook.com",
+    "linkedin.com",
+    "youtube.com",
+    "instagram.com",
+    "discord.com",
+    "slack.com",
+    "medium.com",
+    "t.me",
+    "gmail.com",
+    "outlook.com",
+    "yahoo.com",
+    "protonmail.com",
+    "bugcrowd.com",
+    "hackerone.com",
+    "intigriti.com",
+    "yeswehack.com",
+    "immunefi.com",
+    "wordfence.com",
+    "patchstack.com",
+    "standoff365.com",
+    "cloudflare.com",
+    "amazonaws.com",
+    "azure.com",
+    "google.com",
+    "etherscan.io",
+    "bscscan.com"
+  ],
+  "platform_as_target": {
+    "github": "the programme's whole target is GitHub itself",
+    "google-vrp": "the programme's whole target is Google and Alphabet",
+    "intigriti": "the programme's whole target is Intigriti",
+    "wordpress-plugins": "Wordfence's own site is the programme's own record, not a third party",
+    "_note": "A record may only be listed here when its own scope page states that the platform is the target. Do not add a record here to make a scan quiet."
+  },
+  "measured_2026-12-16": {
+    "entries_matching": 11,
+    "records": 7,
+    "records_that_are_the_defect_class": [
+      "ankr",
+      "bitwarden",
+      "doctolib",
+      "mcp-use",
+      "okx",
+      "ssv",
+      "vercel"
+    ],
+    "detail": {
+      "ankr": [
+        "etherscan.io"
+      ],
+      "bitwarden": [
+        "github.com"
+      ],
+      "doctolib": [
+        "apps.apple.com",
+        "play.google.com"
+      ],
+      "mcp-use": [
+        "github.com"
+      ],
+      "okx": [
+        "apps.apple.com",
+        "play.google.com",
+        "chromewebstore.google.com",
+        "github.com"
+      ],
+      "ssv": [
+        "etherscan.io"
+      ],
+      "vercel": [
+        "github.com"
+      ]
+    }
+  },
+  "why_a_scope_check_did_not_catch_it": "scripts/scope-record-consistency.py compares the host field with the programme's prose, and the prose names the app store too, so the two agree while both are wrong. This list is compared against the field, which is the only side a tool reads.",
+  "_false_positives_found_and_removed": "reddit.com, vercel.app and netlify.app were in the first version of this list and are not third parties: reddit.com is a programme's own target and the two .app domains are products a programme may own. A list that flags the target is a list people switch off."
+}

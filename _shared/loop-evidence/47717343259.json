@@ -1,0 +1,24 @@
+{
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "5c88d2cabfcf5914cbb803ba024469dbdfae3f8f6970bfa7dd997af0eca38520",
+  "finished": "2026-12-06T23:40:05Z",
+  "hosts_read": 97,
+  "mode": "live",
+  "prev_sha256": "98bcd32976e73c82ca4b61ccd0d6ea3140fefc98383b4737b52448b981d7e708",
+  "queue_sha256": "324f586ebe2ea3b508439160062c46d93cea54290387710b5f590057b053061d",
+  "rows": [
+    "| TRI-098 | shopify | shopify.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 1 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-099 | shopify | your-store.myshopify.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 1 clauses, none matched: the fetch reads no content) |  |"
+  ],
+  "rows_written": 2,
+  "run_id": "47717343259",
+  "seal_sha256": "6483bdb869108593185484689b54f1c8bf96c2bc87c25634a0d9838eaed5da77",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 97 candidate hosts against scope.md",
+    "queue: 2 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-06T23:40:05Z"
+}

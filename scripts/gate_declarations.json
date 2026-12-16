@@ -1,0 +1,114 @@
+{
+ "what": "Reds that are declared, with the lane that owns each and the date it comes back for review. push.py reads this: a red here does not stop a push unless the push touches one of its files, or the review date has passed. A red not named here blocks every push, because nobody owns it.",
+ "declared": [
+  {
+   "gate": "master-hash",
+   "owner": "the series lane - ep05's gate sheet is theirs to re-take; this gate only refuses it",
+   "reason": "ep05-gate-v10.json judged master sha256 aae994d2 at 21:46 on 2026-12-15; the master was rebuilt at 23:11 the same night and now hashes to 73a67ba5. The verdict is about an artefact that no longer exists, so the sheet is refused by name until live-gate is re-run on the current master and the old sheet is marked superseded. Declared rather than softened: the gate is right and the record is stale.",
+   "review": "2026-12-16",
+   "measures": [
+    "series/STATE.md",
+    "series/episodes/*/GATE.md",
+    "*.mp4"
+   ]
+  },
+  {
+   "gate": "attempt-gate",
+   "owner": "the landing lane (this one) - the ledger declarations main decided at 22:15",
+   "reason": "wordpress-plugins/LEDGER.json names no host and declares no host axis; the fix is the declaration row main ruled on, one field per ledger, not a softened gate",
+   "review": "2026-12-10",
+   "measures": [
+    "programmes/*/LEDGER.json"
+   ]
+  },
+  {
+   "gate": "harness-scope",
+   "owner": "the harness/lifecycle lane",
+   "reason": "main's ruling, 2026-12-09 23:23: a gate that measures a generated file measures the artifact and not the behaviour, and since every script change regenerates the map it becomes a universal blocker; RESUME.md is worse because the loop rewrites it, so the gate can never be green for long by construction. Its measured set keeps the scripts and drops _shared/HARNESS-MAP.md and _shared/RESUME.md. The staleness it was catching is real and becomes its own gate, generated-fresh, handed to the harness lane as a named job on its AT-03 row with two planted cases. The gate's own MEASURED tuple is the harness lane's file and this lane did not edit it",
+   "review": "2026-12-10",
+   "measures": [
+    "scripts/harness-*.py",
+    "scripts/zt_harness.py"
+   ]
+  },
+  {
+   "gate": "harness-run",
+   "owner": "the harness/lifecycle lane",
+   "reason": "the chain stops at its first blocking link in this checkout: data exited 3 with no reason given (external) and cve exited 2, so 0 of 10 is where the chain stopped, not ten findings. It measures the chain's runner; the scripts it runs are measured by their own selftests, and zt_harness.py passes 8 of 8 with the ledger-carry fix",
+   "review": "2026-12-10",
+   "measures": [
+    "scripts/harness-run.py",
+    "scripts/harness-run-selftest.py"
+   ]
+  },
+  {
+   "gate": "day-scope",
+   "owner": "the lifecycle lane, and it stays red by design",
+   "reason": "nine programmes against a plan naming two; the red is the finding, not a fault, and it must not stop a lane landing a programme it is working",
+   "review": "2026-12-10",
+   "measures": [
+    "_shared/PLAN.md",
+    "programmes/*/attempts/*",
+    "programmes/*/STATE.md"
+   ]
+  },
+  {
+   "gate": "gate-modes",
+   "owner": "the landing lane (this one)",
+   "reason": "the modes table is hand-kept and the gate set is 69; it needs a --write mode and a loop regeneration, which is queued",
+   "review": "2026-12-10",
+   "measures": [
+    "scripts/gate-modes.py",
+    "scripts/gate-loop.py"
+   ]
+  },
+  {
+   "gate": "archive-check",
+   "owner": "the landing lane (this one) - demoted by main's ruling of 2026-12-10 07:16",
+   "reason": "demoted to warn on main's ruling, 2026-12-10: the gate reads the voice archive through one path in scripts/loop-paths.json and no path is configured, so it can only ever print CANNOT CHECK until an archive path exists. A gate that can produce one unactionable verdict on every push is noise, and noise is how the other 23 reds get ignored. It stays in the loop and keeps its proof; what changes is that it warns instead of blocking until a path is configured.",
+   "review": "2026-12-11",
+   "measures": [
+    "scripts/archive-check.py",
+    "scripts/loop-paths.json"
+   ]
+  },
+  {
+   "gate": "finding-cite",
+   "owner": "unowned tonight: programmes/cloudinary has no lane in _knowledge/LANES.md (its row reads `(no lane)`, 0 of 65 cells terminal) and main holds this until a lane is put on it",
+   "reason": "the 11 refused documents are all under programmes/cloudinary/findings/ (C1-APPENDIX, C1-REPORT-DRAFT and its four revisions, C1-REPORT-FILING, C1-SECTION-THIRD-PARTY, C1-SEVERITY-P1, C1-SUBMISSION, C2-SUBMISSION) and none names a library row. Cloudinary has no library for them to cite: the programme's LANES.md row records 0 of 65 cells terminal and no lane, so the documents exist before the rows they must cite. The two honest fixes are to write the row each finding comes from, or to name the file in scripts/finding_cite_allow.txt with the reason it has no row; both decide what those findings are, and there is no lane on the programme to make that decision tonight. The red is the finding, not a fault in the gate",
+   "review": "2026-12-11",
+   "measures": [
+    "programmes/cloudinary/findings/*",
+    "scripts/finding_cite_allow.txt"
+   ]
+  },
+  {
+   "gate": "scope-record-consistency",
+   "owner": "each programme's own scope lane; aiven's record was fixed by the permanent bug-bounty lane on main's instruction, 2026-12-16",
+   "reason": "The gate gained the both-lists refusal on 2026-12-16 and at once found the same defect in five records it had passed for months: automattic, shopify, tiktok, vercel and vinted. Each needs its own prose page read before a host comes off its in-scope list, and at least one is a documented tension rather than a mistake: vinted's record says of *.integrations.vintedgo.com that it is in scope as row 10 and out of scope under the any/all subdomains rule, so the fix there is the programme owner's call and not a deletion. aiven is fixed and green: its in_scope_hosts holds nine entries where it held fifteen, and the gate prints 10 for it because one more host token comes from its asset rows Two more records were found on 2026-12-16 by the check added the same night, which reads a record's own known_disagreements against its in-scope field: tiktok lists five hosts its entry calls excluded (pipopay.com, soundon.global, www.soundon.global, tiktokcdn-us.com, tiktokv.us) and vercel lists vercel.com against its own entry. They are a different contradiction from the five both-lists records and each needs its own reading: which half of the record is right, the prose or the field. tiktok is recon-only and vercel has no tier line, so neither is live.",
+   "review": "2026-12-17",
+   "measures": [
+    "programmes/automattic/scope.json",
+    "programmes/shopify/scope.json",
+    "programmes/tiktok/scope.json",
+    "programmes/vercel/scope.json",
+    "programmes/vinted/scope.json"
+   ]
+  },
+  {
+   "gate": "scope-platform-hosts",
+   "owner": "each programme's scope lane; shopify fixed by the permanent bug-bounty lane on main's instruction, 2026-12-16",
+   "reason": "Sixteen host entries in eight records name a shared platform in a host field. shopify was the only live one and is fixed: github.com, itunes.apple.com and play.google.com off the host list, the app listings recorded as a named asset, and the fourteen hosts its own known_disagreements had already resolved out of scope came off with them. The seven that remain each need their own record read: github (4 entries) and google-vrp (1) have the platform as the entire target, so the host belongs and the repo assets are what need work; okx is closed since 2026-12-07, doctolib paused, mcp-use held, google-vrp parked, and bitwarden and vercel carry no tier line at all, which is the separate defect now written into METHOD.md.",
+   "review": "2026-12-17",
+   "measures": [
+    "programmes/bitwarden/scope.json",
+    "programmes/doctolib/scope.json",
+    "programmes/github/scope.json",
+    "programmes/google-vrp/scope.json",
+    "programmes/mcp-use/scope.json",
+    "programmes/okx/scope.json",
+    "programmes/vercel/scope.json"
+   ]
+  }
+ ]
+}

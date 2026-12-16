@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "link": "hunt",
+  "command": [
+    "python3",
+    "scripts/zt_gate.py",
+    "--repo",
+    "."
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "summary": "CLEAN - no programme is closed ahead of its coverage, and no candidate is unguarded.",
+  "stdout_sha256": "fe15e7403069a0ed7fade07df2f354d892a6e2bbfb03795e18dd4e4f6de2f194",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "recorded_at": "2026-12-10T03:43:06.396061+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "020756b56bb2929091823d05e14c73ba173c2edb05bc186bbd826bc6bc8901a0",
+  "finished": "2026-12-07T00:58:26Z",
+  "hosts_read": 105,
+  "mode": "live",
+  "prev_sha256": "a489669e9db3d3b4f91bbdf8699e1dfa37b6b471f3979a53bab8eaaf351e2661",
+  "queue_sha256": "cf0808128aeaab786f593fbb6fa7bf9b64b0a7739097145a03816f01d597c64e",
+  "rows": [
+    "| TRI-101 | cloudinary | cloudinary.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 1 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-102 | cloudinary | mediaflows.cloudinary.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 1 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-103 | cloudinary | res.cloudinary.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 1 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-104 | vinted | careers.vinted.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |",
+    "| TRI-105 | vinted | qnrs.vintedgo.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |",
+    "| TRI-106 | vinted | test-escalations.vintedgo.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |",
+    "| TRI-107 | vinted | www.vinted.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |",
+    "| TRI-108 | vinted | www.vintedgo.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |"
+  ],
+  "rows_written": 8,
+  "run_id": "47725207839",
+  "seal_sha256": "8cc25dd031bd94bf3f8b70c4694e55463b075afa78dbccc69d716c19f8698bde",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 105 candidate hosts against scope.md",
+    "queue: 8 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "claims: 0 lane claim(s) copied into submissions/_QUEUE.md as ready",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-07T00:58:26Z"
+}

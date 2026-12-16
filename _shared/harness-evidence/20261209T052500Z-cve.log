@@ -1,0 +1,10 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T052500Z
+# exit 0 in 0.71s
+
+## stdout
+cve: 30 advisories written to _shared/CVE-LEDGER.md sha256:3edbcf14caca602e
+cve: sources that failed: high: HTTPError
+cve-ledger-sha256=3edbcf14caca602e01b4f984ea98760a5efc8ec667b78f8d1c622a1ccbd58de0
+
+## stderr
+

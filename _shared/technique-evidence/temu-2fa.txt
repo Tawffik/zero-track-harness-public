@@ -1,0 +1,249 @@
+Skip to main content  >
+Hai
+Security page
+Program guidelines
+Scope
+Hacktivity
+Thanks
+Updates
+Collaborators
+Safe harbor
+Program highlights
+Gold Standard Safe Harbor
+Adheres to Gold Standard Safe Harbor. 
+Platform Standards
+Fully compliant with Platform Standards. 
+Top Response Efficiency
+This program's response efficiency is above 90%. 
+Managed by HackerOne
+Collaboration Enabled
+Includes Retesting
+1 hour
+Average time to first response
+2 days, 7 hours
+Average time to triage
+1 week, 6 days
+Average time to bounty
+2 weeks, 2 days
+Average time from submission to bounty
+1 month, 2 weeks
+Average time to resolution
+Rewards summary
+Last updated on August 4, 2024. View changes 
+Each severity lists the 90-day average bounty and the percentage of total resolved reports, if applicable.
+Low
+
+Avg. bounty $800
+27.03% submissions
+
+Medium
+
+Avg. bounty $2,327
+51.35% submissions
+
+High
+
+Avg. bounty n/a
+18.92% submissions
+
+Critical
+
+Avg. bounty n/a
+2.70% submissions
+
+$500 – $800
+$1,000 – $4,500
+$5,000 – $10,000
+$12,000 – $25,000
+Our rewards are based on the severity of a vulnerability. HackerOne uses CVSS 3.0 (Common Vulnerability Scoring Standard) to calculate severity. Where a monetary bounty is presented, eligible reports will be awarded based on severity after identifying final impact, as determined by Temu.
+Scope exclusions
+Core Ineligible Findings are out of scope. 
+Learn more 
+Overview
+Last updated on January 23, 2025. View changes 
+Temu looks forward to working with the security community to find vulnerabilities in order to keep our businesses and customers safe.
+Response Targets
+Temu will make a best effort to meet the following SLAs for hackers participating in our program:
+Type of Response	SLA in business days
+First Response	2 days
+Time to Triage	2 days
+Time to Bounty	14 days
+Time to Resolution	depends on severity and complexity
+We’ll try to keep you informed about our progress throughout the process.
+Disclosure Policy
+Please do not discuss this program or any vulnerabilities (even resolved ones) outside of the program without express consent from the organization.
+Follow HackerOne's disclosure guidelines.
+Program Rules
+Please provide detailed reports with reproducible steps. If the report is not detailed enough to reproduce the issue, the issue will not be eligible for a reward.
+Submit one vulnerability per report, unless you need to chain vulnerabilities to provide impact.
+When duplicates occur, we only award the first report that was received (provided that it can be fully reproduced).
+Multiple vulnerabilities caused by one underlying issue will be awarded one bounty.
+Social engineering (e.g. phishing, vishing, smishing) is prohibited.
+Make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service.
+Ask the program team before submitting vulnerabilities on unscoped subdomains
+Only interact with accounts you own or with explicit permission of the account holder.
+Test Plan
+Users are able to sign up for a free account through our website.
+Please use your hacker email alias when testing (h1username@wearehackerone.com).
+Claim credentials (when applicable) for additional testing.
+Session Layer: HTTP Headers
+Researchers should add headers to requests such as:
+“X-HackerOne-Research: [H1 username]”
+Out of scope vulnerabilities
+When reporting vulnerabilities, please consider (1) attack scenario / exploitability, and (2) potential security impact of the bug. The following issues are considered out of scope:
+CRLF
+Self-XSS
+Tabnabbing
+Email Spoofing
+Session fixation
+Content Spoofing
+Account brute force
+Missing cookie flags
+Best practices/issues
+HTML content injection
+Clickjacking/UI redressing
+DOM Cross-site Scripting (XSS)
+Reflected Cross-site Scripting (XSS)
+HTTPS/SSL/TLS Related Issues
+Physical or social engineering attacks
+Issues that require unlikely user interaction
+Login/logout/unauthenticated/low-impact CSRF
+Unverified Results of automated tools or scanners
+No SPF/DMARC/DKIM in non-email domains/subdomains
+Attacks requiring MITM or physical access to a user's device
+Any activity that could lead to the disruption of our service (DoS)
+Vulnerabilities affecting users of outdated browsers or platforms
+Rate limiting or bruteforce issues on non-authentication endpoints
+Error information disclosure that cannot be used to make a direct attack
+Previously known vulnerable libraries without a working Proof of Concept
+Open redirect - unless an additional security impact can be demonstrated
+Comma Separated Values (CSV) injection without demonstrating a vulnerability
+Missing security-related HTTP headers which do not lead directly to a vulnerability
+Cross-Site Request Forgery (CSRF) on unauthenticated forms or forms with no sensitive actions
+Public Zero-day vulnerabilities that have had an official disclosure less than 1 month before are on a case by case
+Information leakage that cannot be used to make a direct attack,like server IP, server version, path, error message, internal IP, etc
+Out of Scope vulnerabilities for Mobile Apps (Android & iOS)
+When reporting vulnerabilities, please consider (1) attack scenario / exploitability, and (2) potential security impact of the bug. The following issues are considered out of scope:
+Hardware attacks
+Path disclosure in the binary
+Absence of certificate pinning
+Lack of obfuscation and binary protection
+Intent or URL Redirection leading to phishing
+User data stored unencrypted on the file system
+Shared links leaked through the system clipboard
+Clickjacking/UI redressing with minimal security impact
+Lack of Exploit mitigations ie PIE, ARC, or Stack Canaries
+Any kind of sensitive data stored in app private directory
+Attacks requiring MITM or physical access to a user's device
+Reports on outdated version/builds of in-scope Mobile Apps
+Vulnerabilities requiring a rooted, jailbroken, or otherwise modified device
+Scenarios requiring excessive user interaction or tricking users like phishing
+Any URIs leaked because a malicious app has permission to view URIs opened
+Vulnerabilities on third-party libraries without showing specific impact to the target application
+App logging (logcat, console logs) sensitive information unless you can provide a proof with a malicious app stealing the data from logs
+Third-party API Keys/Secrets embedded in mobile applications, without a clear impact, as many third- parties require this for their own client attribution purposes
+Crashes due to malformed Intents sent to exported Activity/Service/BroadcastReceive (exploiting these for sensitive data leakage is commonly in scope) and due to malformed URL Schemes
+Thank you for helping keep Temu and our users safe!
+Top hackers
+See all hackers 
+1
+xavoppa
+Reputation: 121
+2
+fr4via
+Reputation: 114
+3
+oolongeya
+Reputation: 89
+4
+pactrickbatman
+Reputation: 79
+5
+wilsonking16
+Reputation: 57
+6
+ratrarity
+Reputation: 57
+7
+aapo
+Reputation: 57
+8
+luffy_bounty
+Reputation: 57
+9
+m4ddy
+Reputation: 54
+10
+gutytox
+Reputation: 44
+11
+gregxsunday
+Reputation: 44
+12
+iizo
+Reputation: 44
+Temu
+https://temu.com
+@shoptemu
+Temu is an online marketplace that connects consumers with millions of sellers, manufacturers, and brands around the world.
+Bounty launched in Nov 2023
+Response efficiency: 92%
+Faster triage for your report
+
+Submit your report with the Report Assistant to provide all the information our team needs to
+start working on it right away.
+
+Submit report
+Submit without Report Assistant
+Rewards
+
+Severity
+
+Rewards
+
+Low
+
+Avg. bounty $800
+27.03% submissions
+
+$500 – $800
+Medium
+
+Avg. bounty $2,327
+51.35% submissions
+
+$1,000 – $4,500
+High
+
+Avg. bounty n/a
+18.92% submissions
+
+$5,000 – $10,000
+Critical
+
+Avg. bounty n/a
+2.70% submissions
+
+$12,000 – $25,000
+Stats
+Total bounties paid	$82,760
+Average bounty range	$800 - $1,361
+Top bounty range	$5,000 - $7,895
+Bounties paid | 90 days	$5,454
+Reports received | 90 days	280
+Last report resolved	15 days ago
+Reports resolved	37
+Hackers thanked	38
+Assets In Scope	6
+© HackerOne
+Opportunities
+Security
+Leaderboard
+Blog
+Status
+Docs
+Support
+Disclosure Guidelines
+Press
+Privacy
+Terms

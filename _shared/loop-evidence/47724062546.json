@@ -1,0 +1,21 @@
+{
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "6734fc1320ab4c215380ca3dddd34ef9aca977ecc2c8f355783647675c80add2",
+  "finished": "2026-12-07T00:44:03Z",
+  "hosts_read": 97,
+  "mode": "live",
+  "prev_sha256": "3bfa8ca5e0321bb7eee59a4f88dd8eb1b0771c739e2f656161bd3331b4c328e0",
+  "queue_sha256": "3de592aa3f811b587ae2e7cd6590ff5b5e555eb939231190caaa4ebd853c8c42",
+  "rows": [],
+  "rows_written": 0,
+  "run_id": "47724062546",
+  "seal_sha256": "a489669e9db3d3b4f91bbdf8699e1dfa37b6b471f3979a53bab8eaaf351e2661",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 97 candidate hosts against scope.md",
+    "queue: 0 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-07T00:44:03Z"
+}

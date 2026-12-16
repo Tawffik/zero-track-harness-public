@@ -1,0 +1,92 @@
+REPORT GATE - proof run, 2026-12-15
+estate clone: ef65845 report gate: two arms, one stored row per report, proven by three fixtures
+artex clone:  09010bc report gate: the estate root is config, not an unset variable (on top of 69d7e11)
+
+=== 1. fixture A: a report with '## Measured impact' deleted
+report-gate: REFUSED programmes/acme/findings/tenant-read/REPORT-1.md - 2 check(s) failed; gate row #1
+  FAIL section:Measured impact - missing section heading `## Measured impact`
+  FAIL impact:measured-number - `## Measured impact` carries no number with its denominator and no statement of what was attempted and why it was not measurable
+exit=1
+
+=== 2. fixture B: a finding folder with no DUPECHECK.md
+report-gate: REFUSED programmes/acme/findings/tenant-read/REPORT-2.md - 1 check(s) failed; gate row #2
+  FAIL dupe:dupe_gate.py - dupe_gate.py exited 1: dupe-gate: 1 report(s) without a usable duplicate check | programmes/acme/findings/tenant-read: holds REPORT-2.md and no dupecheck.md. A report cannot be filed from this repo without a documented duplicate check: write dupecheck.md with the sources read and a verdict, or dupecheck-na.md with the reason the check cannot be made
+  dupe_gate.py said: dupe-gate: 1 report(s) without a usable duplicate check
+exit=1
+
+=== 3. fixture C: a complete report with an answered duplicate check
+report-gate: PASS programmes/acme/findings/tenant-read/REPORT-7.md - 19 checks, 0 failed; gate row #3
+exit=0
+
+=== 4. the stored rows
+id  verdict  report_path                                       failed_checks                                 
+--  -------  ------------------------------------------------  ----------------------------------------------
+1   refuse   programmes/acme/findings/tenant-read/REPORT-1.md  section:Measured impact,impact:measured-number
+2   refuse   programmes/acme/findings/tenant-read/REPORT-2.md  dupe:dupe_gate.py                             
+3   pass     programmes/acme/findings/tenant-read/REPORT-7.md                                                
+
+=== 5. the 19 checks on row 3, each with its pass/fail
+check_name                   passed
+---------------------------  ------
+section:Overview             1     
+section:Impact               1     
+section:Measured impact      1     
+section:Affected scope       1     
+section:Reproduction steps   1     
+section:Evidence             1     
+section:PoC                  1     
+section:Root cause analysis  1     
+section:Remediation          1     
+impact:severity-named        1     
+impact:measured-number       1     
+repro:numbered-steps         1     
+evidence:verbatim-block      1     
+poc:runnable                 1     
+remediation:concrete         1     
+single-finding               1     
+no-placeholder               1     
+dupe:columns-answered        1     
+dupe:dupe_gate.py            1     
+
+=== 6. audit: a tree whose reports all have a passing row
+report-gate audit: 1 report(s) on disk, every one with a passing gate row for its current bytes
+exit=0
+
+=== 7. audit: a tree holding one report that was never gated
+report-gate audit: programmes/acme/findings/tenant-read/REPORT-9.md has no passing gate row for its current bytes
+report-gate audit: 1 report(s) on disk were never gated
+exit=1
+
+=== 8. the ARTEX hook through its own save path (report/gate_test.go, -count=1)
+=== RUN   TestGateRefusesReportWithNoMeasuredImpact
+    gate_test.go:103: refusal the agent sees:
+        report refused by the estate gate (row #1): programmes/acme/findings/tenant-read-nomeasured/REPORT-1.md
+          FAIL section:Measured impact - missing section heading `## Measured impact`
+          FAIL impact:measured-number - `## Measured impact` carries no number with its denominator and no statement of what was attempted and why it was not measurable
+        The report was not saved. Fix the named checks and call update_finding_report again.
+--- PASS: TestGateRefusesReportWithNoMeasuredImpact (0.09s)
+=== RUN   TestGateRefusesFindingWithNoDuplicateCheck
+    gate_test.go:136: refusal the agent sees:
+        report refused by the estate gate (row #2): programmes/acme/findings/tenant-read-nodupe/REPORT-2.md
+          FAIL dupe:dupe_gate.py - dupe_gate.py exited 1: dupe-gate: 1 report(s) without a usable duplicate check | programmes/acme/findings/tenant-read-nodupe: holds REPORT-2.md and no dupecheck.md. A report cannot be filed from this repo without a documented duplicate check: write dupecheck.md with the sources read and a verdict, or dupecheck-na.md with the reason the check cannot be made
+          dupe_gate.py said: dupe-gate: 1 report(s) without a usable duplicate check
+        The report was not saved. Fix the named checks and call update_finding_report again.
+--- PASS: TestGateRefusesFindingWithNoDuplicateCheck (0.09s)
+=== RUN   TestGatePassesAndStoresARow
+--- PASS: TestGatePassesAndStoresARow (0.10s)
+PASS
+ok  	github.com/Autumn-27/artex/report	0.286s
+
+=== 9. rows written by the hook itself
+id  verdict  report_path                                                  failed_checks                                 
+--  -------  -----------------------------------------------------------  ----------------------------------------------
+1   refuse   programmes/acme/findings/tenant-read-nomeasured/REPORT-1.md  section:Measured impact,impact:measured-number
+2   refuse   programmes/acme/findings/tenant-read-nodupe/REPORT-2.md      dupe:dupe_gate.py                             
+3   pass     programmes/acme/findings/tenant-read-pass/REPORT-3.md                                                      
+
+=== 10. what the hook left on disk: a refused report is not in the candidate folder
+programmes/acme/findings/tenant-read-nodupe/.gate-refused/REPORT-2.md
+programmes/acme/findings/tenant-read-nomeasured/.gate-refused/REPORT-1.md
+programmes/acme/findings/tenant-read-nomeasured/DUPECHECK.md
+programmes/acme/findings/tenant-read-pass/DUPECHECK.md
+programmes/acme/findings/tenant-read-pass/REPORT-3.md

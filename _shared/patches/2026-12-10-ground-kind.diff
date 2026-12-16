@@ -1,0 +1,161 @@
+--- a/scripts/target-methodology.py
++++ b/scripts/target-methodology.py
+@@ -30,6 +30,14 @@
+ Both refusals have a write side and a check side, because a rule that only refuses new writes lets the files already on
+ disk stay wrong, and a rule that only checks lets a lane write the bad file and find out at the gate.
+ 
++**R3, added 2026-12-10: a step says what kind of evidence its ground is.** `ground_kind` takes one of four words -
++response, record, published case, static reading - and a step whose ground is a mix is recorded at the weakest kind it
++names, because a plan should understate its evidence rather than overstate it. A step that does not say is counted as
++`unstated` and counts as nothing, and `--check` prints, per plan, how many of its steps rest on a static reading. The
++field exists because one `ground` string held a response somebody read, a reading of a client bundle and a published
++case with the same syntax, so an artefact read more certain than its evidence - the defect this estate keeps
++re-committing, in its own files as well as in a lane's.
++
+ A third refusal comes from the estate's own discipline and costs nothing: an edge that records a measurement must name a
+ file that exists. `measured: unmeasured` is the honest default and is what the generator writes when the profile says
+ nothing.
+@@ -62,6 +70,30 @@
+ TAG = r"`%s:`"
+ FINDING_FIELDS = ("statement", "response", "map_row", "primitive")
+ 
++# Strongest first. A step whose ground is a mix is recorded at the weakest kind it names: a plan should understate its
++# evidence and never overstate it. `unstated` is not a kind - it is the absence of an answer, and it counts as nothing.
++GROUND_KINDS = ("response", "record", "published case", "static reading")
++GROUND_RANK = {k: i for i, k in enumerate(GROUND_KINDS)}
++GROUND_UNSTATED = "unstated"
++
++
++def resolve_ground_kind(step):
++    """The weakest ground kind a step names, or `unstated`. A word outside the vocabulary is a refusal."""
++    raw = step.get("ground_kind")
++    if raw in (None, "", []):
++        return GROUND_UNSTATED, []
++    vals = raw if isinstance(raw, (list, tuple)) else [raw]
++    vals = [str(v).strip().lower() for v in vals if str(v).strip()]
++    if not vals:
++        return GROUND_UNSTATED, []
++    bad = [v for v in vals if v not in GROUND_RANK]
++    if bad:
++        raise Refusal("PLAN: step %r names ground_kind %s - the vocabulary is closed (%s), and a ground that is a mix "
++                      "is recorded at the weakest kind it names" % (
++                          step.get("title") or step.get("id") or "?", ", ".join(repr(b) for b in bad),
++                          ", ".join(GROUND_KINDS)))
++    return max(vals, key=lambda v: GROUND_RANK[v]), vals
++
+ 
+ class Refusal(Exception):
+     """A structural rule fired. Carries the named reason the CLI prints."""
+@@ -108,6 +140,7 @@
+         raise Refusal("%s: step %r has no kill - a step with no condition that stops it is a request with an owner's name on it" % (where, name))
+     if len(outs) < 2:
+         raise Refusal("%s: step %r names %d outcome(s) - a step names at least two results before it runs, or its result cannot be told from noise" % (where, name, len(outs)))
++    resolve_ground_kind(step)  # R3: a kind outside the vocabulary refuses here, before anything is written
+     return outs
+ 
+ 
+@@ -316,12 +349,21 @@
+     out.append("")
+     out.append("## 3. The ordered steps\n")
+     out.append("One block per step. `kill:` is the condition that stops the step, written before it runs; `outcomes:` are the")
+-    out.append("results it can produce, named before it runs. A step without both is refused by the generator and by `--check`.\n")
++    out.append("results it can produce, named before it runs. A step without both is refused by the generator and by `--check`.")
++    out.append("`ground_kind:` says what kind of evidence the ground is, in a closed vocabulary - response, record,")
++    out.append("published case, static reading - and a step whose ground is a mix is recorded at the weakest kind it names.")
++    out.append("A step that does not say is printed `unstated` and counted as nothing by `--check`, which prints per plan how")
++    out.append("many of its steps rest on a static reading.\n")
+     for s in steps:
+         outs = check_step(s, "PLAN")
+         out.append("- [ ] **Step %s - %s.** `lane:` %s | `out:` %s" % (s.get("n", "?"), s.get("title", "?"),
+                                                                      s.get("lane", "-"), s.get("out", "-")))
++        kind, kinds = resolve_ground_kind(s)
+         out.append("  `draws:` %s | `started:` %s | `ground:` %s" % (s.get("draws", "-"), s.get("started", "-"), s.get("ground", "-")))
++        if len(kinds) > 1:
++            out.append("  `ground_kind:` %s (weakest of: %s)" % (kind, ", ".join(kinds)))
++        else:
++            out.append("  `ground_kind:` %s" % kind)
+         out.append("  `class:` %s | `model:` %s | `where:` %s" % (s.get("class", "-"), s.get("model", "-"), s.get("where", "-")))
+         out.append("  `kill:` %s" % s["kill"].strip())
+         out.append("  `outcomes:` " + "; ".join(outs))
+@@ -491,6 +533,46 @@
+     return problems
+ 
+ 
++def evidence_counts(path):
++    """(steps, {kind: count}) for one PLAN.md, read off the emitted `ground_kind:` lines."""
++    total, counts = 0, {}
++    for blk in blocks(read(path)):
++        total += 1
++        m = re.search(r"`ground_kind:`\s*(.*)$", "\n".join(blk), re.M)
++        val = (m.group(1) if m else "").strip().lower()
++        kind = GROUND_UNSTATED
++        for k in GROUND_KINDS:
++            if val.startswith(k):
++                kind = k
++                break
++        counts[kind] = counts.get(kind, 0) + 1
++    return total, counts
++
++
++def evidence_report(root):
++    """One line per plan, then a total: how much of the estate's planning rests on something somebody has seen."""
++    lines, tot, agg, plans = [], 0, {}, 0
++    for path in sorted(glob_md(os.path.join(root, "programmes"))):
++        if os.path.basename(path) != "PLAN.md":
++            continue
++        total, counts = evidence_counts(path)
++        if not total:
++            continue
++        plans += 1
++        tot += total
++        for k, v in counts.items():
++            agg[k] = agg.get(k, 0) + v
++        lines.append("evidence %s: %d of %d step(s) rest on a static reading; %d carry no ground_kind "
++                     "(response %d, record %d, published case %d, static reading %d)" % (
++                         os.path.relpath(path, root), counts.get("static reading", 0), total,
++                         counts.get(GROUND_UNSTATED, 0), counts.get("response", 0), counts.get("record", 0),
++                         counts.get("published case", 0), counts.get("static reading", 0)))
++    if plans > 1:
++        lines.append("evidence total: %d of %d step(s) rest on a static reading; %d carry no ground_kind" % (
++            agg.get("static reading", 0), tot, agg.get(GROUND_UNSTATED, 0)))
++    return lines
++
++
+ def check_finding_file(path, rel):
+     problems = []
+     text = read(path)
+@@ -623,6 +705,25 @@
+             ok = False; print("PROVE FAILED: a finding with no response passed --check")
+         else:
+             print("prove R2 (check): refused -", probs[0])
++        # R3: a kind outside the vocabulary refuses on the write side
++        p = dict(base); p["steps"] = [{"n": 1, "title": "bad kind", "kill": "k", "outcomes": ["a", "b"],
++                                       "ground": "g", "ground_kind": "measured-ish"}]
++        try:
++            emit_plan(p, tmp); ok = False; print("PROVE FAILED: an unknown ground_kind was emitted")
++        except Refusal as exc:
++            print("prove R3 (bad kind): refused -", exc)
++        # R3: a mixed ground is recorded at the weakest kind it names
++        kind, kinds = resolve_ground_kind({"title": "mixed", "ground_kind": ["response", "static reading"]})
++        if kind != "static reading":
++            ok = False; print("PROVE FAILED: a mixed ground resolved to %r instead of the weakest kind" % kind)
++        else:
++            print("prove R3 (mix): recorded at the weakest kind - %s of %s" % (kind, ", ".join(kinds)))
++        # R3: a step that does not say counts as nothing
++        kind, _ = resolve_ground_kind({"title": "silent"})
++        if kind != GROUND_UNSTATED:
++            ok = False; print("PROVE FAILED: a step with no ground_kind resolved to %r" % kind)
++        else:
++            print("prove R3 (unstated): a step that does not say what its ground is counts as nothing")
+         # the clean case passes both
+         with open(os.path.join(d, "PLAN.md"), "w", encoding="utf-8") as fh:
+             fh.write("- [ ] **Step 1 - a step.** `lane:` x\n  `kill:` k\n  `outcomes:` a; b\n")
+@@ -665,6 +766,8 @@
+                   "is paid must not keep being excused" % (rel, ALLOW))
+         for p in probs:
+             print(p)
++        for line in evidence_report(root):
++            print(line)
+         print("target-methodology: %d open problem(s), %d named debt line(s) under programmes/ "
+               "(R1 kill+outcomes, R2 finding->response)" % (len(probs), len(debt)))
+         return 1 if (probs or stale) else 0

@@ -1,0 +1,9 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T050041Z
+# exit 0 in 1.19s
+
+## stdout
+cve: 60 advisories written to _shared/CVE-LEDGER.md sha256:7e7ab0ee5d084c1c
+cve-ledger-sha256=7e7ab0ee5d084c1c4d34983416e2157c03d2ca7a38ebb3b06b06a0af99410264
+
+## stderr
+

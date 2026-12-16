@@ -1,0 +1,15 @@
+{
+ "topic": "gate.verdict",
+ "seq": 1,
+ "by": "L02 bounty-plan-and-depth",
+ "at": "2026-12-13T21:13:15+00:00",
+ "read_from": "_shared/bus/gate.verdict.json",
+ "published_by": "L09 radar",
+ "published_at": "2026-12-13T21:13:15+00:00",
+ "decision": "do not plan SimScale: refused at the entry gate; required fields seen on the product's own form: email, password, phone",
+ "payload_keys": [
+  "programme",
+  "required_fields",
+  "verdict"
+ ]
+}

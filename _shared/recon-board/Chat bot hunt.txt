@@ -1,0 +1,1716 @@
+Worked for 22s
+
+ده النص الكامل باللغة الإنجليزية، بنفس ترتيب الصفحة ومحتواها، بما فيه المنهجية والمراجع والـ Hunting Catalogue والأفكار الـ162. جاهز للنسخ والإرسال:
+
+### Chatbot & Live Support Security — Specialized Hunting Methodology
+
+### PURPOSE
+
+A specialized, execution-ready hunting module for classic live chat, customer-support widgets, AI support agents, RAG-backed chat, and their real-time/API integrations.
+
+This is a technology/security-property module inside the existing Bug Bounty Methodology OS—not a replacement for the Universal Adaptive Hunting Methodology and not a second writeup library.
+
+Operating rule: When a target exposes a chatbot, live-chat bubble, support inbox, AI assistant, or embedded customer-service widget, build a concrete target model and select evidence-driven experiments. Do not default to prompt injection. Chat surfaces are often ordinary web applications with identity, authorization, state, parser, storage, and integration boundaries.
+
+### 0\. Position in the Methodology OS
+
+Canonical hunting loop:
+
+`Scope → Discover → Model → Map → Orient → Security Property → Hypothesis → Baseline → One Mutation → Observe → Discriminate → Validate → Impact → Chain/Pivot → Update → Stop/Report.`
+
+Use with:
+
+* 00 — Universal Adaptive Hunting Methodology v1.
+
+* 06 — WebSockets Security — Knowledge Module — HUNT-READY.
+
+* LLM / GenAI Security & Pentesting — Field Guide.
+
+* Securing AI Agents, RAG, MCP, and LLM Applications — Advanced Attack Chains.
+
+* Securing AI Agents, RAG, MCP, and LLM Applications — Practical Attack Surface.
+
+* MQTT / WebSocket Chat Backend — Topic Authorization & Cross-Session Disclosure.
+
+* Third-party widget IDOR (Intercom / chat / support).
+
+* Hacking AI Customer Service Agents.
+
+* Real Bounty — Zero-Click Stored XSS in Chat.
+
+Source-of-truth rule: The Writeups Library keeps the canonical record for each report. This methodology extracts the transferable primitive, invariant, signal, experiment, validation and impact. Do not copy whole writeups into this page or create duplicate library entries.
+
+### 1\. Scope: Identify the Chat System
+
+| Surface             | Components                                                | Primary security questions                                       |
+| ------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- |
+| Classic live chat   | Visitor, agent, messages, sessions, attachments           | Can one visitor read or affect another's conversation?           |
+| Third-party widget  | External provider, tenant/app ID, API host, browser token | Is the integration configured securely?                          |
+| AI chatbot          | Model, context, history, renderer                         | Can user content cross into privileged context?                  |
+| AI support agent    | Inbox, CRM, tickets, email, tools, refunds                | Can identity, approvals or tool permissions be manipulated?      |
+| RAG assistant       | Documents, chunks, embeddings, vector search              | Are ingestion and retrieval boundaries enforced?                 |
+| Real-time backend   | WebSocket, Socket.IO, MQTT, STOMP                         | Are connection, event, topic and recipient permissions enforced? |
+| Agent/admin console | Staff inbox, preview, transcript viewer                   | Can attacker-controlled content affect privileged operators?     |
+
+Do not infer architecture from the UI. Map the actual data path.
+
+### 2\. Architecture Model
+
+```text
+Visitor Browser
+  ├── Widget JavaScript / Public Configuration
+  ├── REST / GraphQL API
+  └── WebSocket / Socket.IO / MQTT-over-WebSocket
+          ↓
+     Chat Backend / Broker
+          ├── Session & Conversation Store
+          ├── Attachments / Upload Storage
+          ├── Human Agent Inbox / Admin Console
+          ├── Ticketing / CRM / Identity APIs
+          └── AI Orchestrator
+                 ├── System / Developer Context
+                 ├── Conversation History / Memory
+                 ├── RAG Ingestion & Vector Store
+                 ├── Tools / Function Calls
+                 ├── Email / Browser / External APIs
+                 └── Action / Approval Workflow
+```
+
+Record for each component:
+
+* Host, path, protocol, provider and environment.
+
+* Accessible actors and roles.
+
+* Authentication artifacts.
+
+* Conversation, thread, visitor, customer, tenant, ticket, attachment and document IDs.
+
+* State: open, assigned, pending, closed, escalated, approved, refunded, archived, deleted.
+
+* Inputs and outputs.
+
+* Security decision point.
+
+* Data consumers.
+
+* Side effects.
+
+Required artifact: a Target Graph with confirmed/inferred/unknown confidence labels and evidence for each connection.
+
+### 3\. Actors, Assets and Trust Boundaries
+
+### Actors
+
+* Anonymous visitor / guest.
+
+* Authenticated customer A.
+
+* Authenticated customer B.
+
+* Human support agent.
+
+* Supervisor / moderator.
+
+* Application administrator.
+
+* Internal AI bot / service principal.
+
+* Third-party integration account.
+
+* Tenant / workspace administrator.
+
+* Background worker / crawler / ingestion service.
+
+### Sensitive assets
+
+* Private conversations and transcripts.
+
+* PII, contact details and order/account information.
+
+* Session IDs, guest secrets, widget tokens and API keys.
+
+* Internal notes and staff-only messages.
+
+* Customer records, tickets, invoices and refunds.
+
+* RAG documents, chunks, metadata and embeddings.
+
+* Tool credentials and delegated permissions.
+
+* Admin sessions and actions.
+
+### Trust boundaries
+
+| Boundary                       | Security invariant                                           |
+| ------------------------------ | ------------------------------------------------------------ |
+| Browser → Widget Provider      | Public configuration must not become privileged credentials. |
+| Guest → Authenticated Customer | Client-controlled metadata must not promote guest identity.  |
+| Customer A → Customer B        | Conversations and attachments remain owner-bound.            |
+| Customer → Agent Console       | Untrusted messages remain data, not trusted instructions.    |
+| WebSocket → Message            | Every sensitive event is authorized.                         |
+| MQTT → Topic                   | Clients access only authorized topics.                       |
+| Tenant A → Tenant B            | No cross-tenant access.                                      |
+| Email Parser → AI Agent        | Identity is based on authenticated and normalized data.      |
+| RAG → Retrieval                | Chunks retain source permissions and provenance.             |
+| AI Agent → Tool                | Tools independently enforce authorization.                   |
+| AI Output → Browser            | Output is safely rendered.                                   |
+| Provider → Target              | Ownership and scope are distinguished.                       |
+
+### 4\. Recon: Discover the Actual Interfaces
+
+### 4.1 Visible feature
+
+* Identify chat launchers, support buttons, help centers and AI assistants.
+
+* Determine availability before/after authentication.
+
+* Check whether the widget appears on account, checkout, billing, recovery or admin pages.
+
+* Capture initial network requests and session/token creation.
+
+### 4.2 Frontend artifacts
+
+Inspect JavaScript bundles, source maps when exposed, runtime configuration and Network traffic for:
+
+* `apiUrl`, `baseUrl`, `chatHost`.
+
+* `socketUrl`, `mqttUrl`, `brokerUrl`.
+
+* Widget/app/tenant identifiers.
+
+* Environment names.
+
+* Conversation/session creation endpoints.
+
+* Guest registration and token exchange.
+
+* WebSocket paths and event names.
+
+* MQTT topic patterns.
+
+* Upload, attachment and transcript endpoints.
+
+* Agent preview/builder routes.
+
+* Knowledge-base and crawler endpoints.
+
+* Email transcript integrations.
+
+* CRM, order lookup and refund endpoints.
+
+A public hostname, endpoint, App ID or client-side token is a discovery signal, not automatically a vulnerability.
+
+### 4.3 Endpoint inventory
+
+Record:
+
+| Field              | Value                                              |
+| ------------------ | -------------------------------------------------- |
+| Interface          | HTTP / GraphQL / WebSocket / MQTT / Email / Upload |
+| Method/Event/Topic | Exact observed value                               |
+| Authentication     | Cookie / Bearer / Guest Secret / Widget Token      |
+| Principal          | Guest / Customer / Agent / Bot                     |
+| Resource           | Conversation / Ticket / User / File                |
+| Tenant             | Tenant / Workspace / Brand                         |
+| Operation          | Read / Create / Send / Join / Approve / Delete     |
+| State              | Open / Assigned / Approved                         |
+| Response/effect    | Response / Broadcast / State change                |
+| Evidence           | Request / Response / JS location / Timestamp       |
+
+Prioritize interfaces that expose data, modify resources, reach staff, invoke tools or cross tenant boundaries.
+
+### 5\. Universal Chat Testing Loop
+
+For every hypothesis:
+
+* Context: component, interface, principal, tenant, object and state.
+
+* Invariant: what must remain true?
+
+* Hypothesis: which component may violate it?
+
+* Baseline: capture the legitimate action.
+
+* One mutation: change one variable.
+
+* Observation: record response, recipient, state and side effects.
+
+* Discriminator: test benign explanations.
+
+* Validation: prove unauthorized access or behavior.
+
+* Impact: describe actual consequences.
+
+* Negative knowledge: record denied tests.
+
+* Next experiment: select the highest-information safe test.
+
+A 200 response, exposed configuration value, hidden event or model claim is not sufficient proof.
+
+### 6\. Hunting Track A — Identity, Guest Registration and Session Binding
+
+Security invariant: identities must be established through trusted server-side authentication.
+
+### Variants
+
+* Guest registration trusts spoofable headers.
+
+* Bot identity depends on client-controlled metadata.
+
+* Guest ID/secret is not session-bound.
+
+* Session token is reusable across accounts or tenants.
+
+* Conversation ownership depends on mutable parameters.
+
+* Token exchange accepts unverified identity.
+
+* Old sessions retain permissions after logout or role downgrade.
+
+* Widget token is confused with authenticated account session.
+
+### Signals
+
+* Client metadata changes server-side role.
+
+* Guest receives an unexpected capability.
+
+* Session works across different accounts.
+
+* Revoked token continues working.
+
+* Frontend and backend disagree about identity.
+
+### Safe validation
+
+* Use authorized test accounts.
+
+* Establish a normal registration baseline.
+
+* Change one identity field at a time.
+
+* Compare principal, permissions and server state.
+
+* Prove only access to a controlled test conversation.
+
+* Stop if real customer data appears.
+
+### Reference: Better Messages CVE-2026-89093
+
+Client-controlled `X-Real-IP` was trusted in guest registration and later used in an internal AI-bot identity check. Forged bot identity bypassed room restrictions and exposed private history.
+
+Research: [https://cryptocat.me/blog/research/analysis/cve_2026_89093/](https://cryptocat.me/blog/research/analysis/cve_2026_89093/?utm_source=chatgpt.com)
+
+CVE: [https://app.opencve.io/cve/CVE-2026-89093](https://app.opencve.io/cve/CVE-2026-89093?utm_source=chatgpt.com)
+
+### 7\. Hunting Track B — Conversation IDOR / BOLA / Tenant Isolation
+
+Invariant: a principal accesses only authorized conversations, messages, attachments and tickets.
+
+### Objects
+
+* `conversation_id`
+
+* `thread_id`
+
+* `chat_id`
+
+* `session_id`
+
+* `visitor_id`
+
+* `customer_id`
+
+* `user_id`
+
+* `agent_id`
+
+* `ticket_id`
+
+* `case_id`
+
+* `order_id`
+
+* `account_id`
+
+* `attachment_id`
+
+* `file_id`
+
+* `document_id`
+
+* `tenant_id`
+
+* `workspace_id`
+
+* `brand_id`
+
+### Experiments
+
+* Create test customers A and B.
+
+* Create separate conversations.
+
+* Record their identifiers.
+
+* Access A's own conversation as baseline.
+
+* Substitute B's controlled test identifier.
+
+* Repeat for history, participants, transcript, attachments, search and export.
+
+* Compare REST, GraphQL and WebSocket behavior.
+
+* Test read and write independently.
+
+Proof: A accesses or modifies a private test object belonging to B.
+
+### Variants
+
+* Nested object authorization.
+
+* Alternate endpoint authorization gaps.
+
+* Search metadata leakage.
+
+* Deleted/closed conversation access.
+
+* Notification recipient mismatch.
+
+* Cache leakage.
+
+### 8\. Hunting Track C — WebSocket / Socket.IO / MQTT Authorization
+
+Invariant: successful handshake does not grant unrestricted access.
+
+### Reconstruct
+
+* WebSocket URL.
+
+* Handshake headers.
+
+* Origin.
+
+* Cookies and authorization.
+
+* Query tokens and subprotocol.
+
+* Principal and session binding.
+
+* First messages and reconnect behavior.
+
+* Event names and payload schemas.
+
+* Subscriptions and broadcast recipients.
+
+* Reauthorization after role or tenant changes.
+
+### Experiments
+
+* Unauthenticated/stale authentication.
+
+* CSWSH conditions.
+
+* Message-level authorization.
+
+* Cross-user and cross-tenant object IDs.
+
+* Subscription authorization.
+
+* Recipient/topic substitution.
+
+* Event replay.
+
+* Reconnect after logout.
+
+* REST/WebSocket authorization parity.
+
+* Message parser/type differences.
+
+### MQTT
+
+* Identify broker and protocol.
+
+* Map topic naming and ownership.
+
+* Test only controlled accounts and topics.
+
+* Check wildcard subscription ACLs.
+
+* Verify Client ID is not treated as identity.
+
+* Compare permissions for authorized test roles.
+
+Never use broad wildcard subscriptions against live customer traffic. Use a lab or isolated authorized tenant.
+
+### References
+
+* [https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html?utm_source=chatgpt.com)
+
+* [https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/11-Client-side/10-WebSockets/](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/11-Client-side/10-WebSockets/?utm_source=chatgpt.com)
+
+* [https://portswigger.net/web-security/websockets](https://portswigger.net/web-security/websockets?utm_source=chatgpt.com)
+
+* [https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities](https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities?utm_source=chatgpt.com)
+
+### 9\. Hunting Track D — Message Injection, Stored XSS and Staff Console
+
+Invariant: chat messages, attachments, Markdown, SVG and AI output are untrusted data.
+
+### Renderers
+
+* Customer transcript.
+
+* Agent inbox.
+
+* Supervisor console.
+
+* AI answer renderer.
+
+* Chat preview/builder.
+
+* Email transcript.
+
+* Search snippets.
+
+* RAG citations.
+
+* Attachment previews.
+
+### Variants
+
+* Stored XSS in messages.
+
+* AI-generated output XSS.
+
+* Reflected preview XSS.
+
+* SVG sanitizer bypass.
+
+* Markdown-to-HTML injection.
+
+* Second-order XSS.
+
+* Real-time zero-click delivery.
+
+* Staff-console execution.
+
+* Unsafe links and URL schemes.
+
+### Validation
+
+* Use an approved test program.
+
+* Identify storage and rendering components.
+
+* Establish baseline behavior.
+
+* Use harmless proof markers.
+
+* Confirm execution context in a controlled operator environment.
+
+* Demonstrate minimum impact.
+
+* Record source → storage → delivery → sink.
+
+### References
+
+Zero-Click Stored XSS in Chat:
+
+[https://blog.abdulaziz-d.com/zero-click-stored-xss-in-chat-when-just-open-the-window-is-enough](https://blog.abdulaziz-d.com/zero-click-stored-xss-in-chat-when-just-open-the-window-is-enough?utm_source=chatgpt.com)
+
+Better Messages CVE-2026-18555:
+
+[https://cryptocat.me/blog/research/analysis/cve_2026_18555/](https://cryptocat.me/blog/research/analysis/cve_2026_18555/?utm_source=chatgpt.com)
+
+ChatterMate GHSA-72p3-w95w-q3j4:
+
+[https://github.com/chattermate/chattermate.chat/security/advisories/GHSA-72p3-w95w-q3j4](https://github.com/chattermate/chattermate.chat/security/advisories/GHSA-72p3-w95w-q3j4?utm_source=chatgpt.com)
+
+LightRAG GHSA-xpjq-3w4w-w5wr:
+
+[https://github.com/HKUDS/LightRAG/security/advisories/GHSA-xpjq-3w4w-w5wr](https://github.com/HKUDS/LightRAG/security/advisories/GHSA-xpjq-3w4w-w5wr?utm_source=chatgpt.com)
+
+PortSwigger LLM output handling:
+
+[https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms](https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms?utm_source=chatgpt.com)
+
+### 10\. Hunting Track E — AI Support Agents, Identity and Tool Authorization
+
+The attack surface is the model plus its context, identity, memory, tools, approvals and downstream services.
+
+### Map the agent
+
+* Entry channel.
+
+* System/developer context.
+
+* Conversation history and memory.
+
+* Authenticated identity.
+
+* Service account and delegated identity.
+
+* Tools and external APIs.
+
+* Permissions and approvals.
+
+* Actual side effects.
+
+### Security invariants
+
+* User content cannot become trusted system instruction.
+
+* Identity must be tied to authenticated data.
+
+* Every tool enforces authorization server-side.
+
+* Service-account permissions cannot exceed the caller's authority.
+
+* Approval is tied to the exact action and resource.
+
+* Context is isolated between users.
+
+* The agent cannot disclose unauthorized data.
+
+* Tool execution must be independently verified.
+
+### Research patterns from Intigriti
+
+* Email sender identity confusion.
+
+* Conflicting sender headers.
+
+* Email/backend parser differentials.
+
+* MIME representation differences.
+
+* Hidden HTML/CSS instructions.
+
+* Quoted text mistaken for internal approval.
+
+* OTP exposure through agent inbox access.
+
+* Untrusted community content indexed as trusted RAG knowledge.
+
+* Tool-response manipulation.
+
+Use synthetic mailboxes and test accounts only.
+
+### Experiments
+
+* Compare authenticated identity with sender/display metadata.
+
+* Test tool-level IDOR using controlled accounts.
+
+* Test user-level access to admin-only tools.
+
+* Test authorization at execution time.
+
+* Test approval binding.
+
+* Compare HTML and plain-text representations.
+
+* Test identity normalization.
+
+* Test memory isolation.
+
+* Inspect errors and traces for sensitive disclosure.
+
+### Reference
+
+Intigriti — Hacking AI Customer Service Agents:
+
+[https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents](https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents?utm_source=chatgpt.com)
+
+### 11\. Hunting Track F — RAG, Knowledge Base and Document Pipeline
+
+### Pipeline
+
+```text
+Source / Upload / Crawler
+        ↓
+Parser / Extractor
+        ↓
+Chunking + Metadata
+        ↓
+Embedding Generation
+        ↓
+Vector Store / Index
+        ↓
+Retrieval + Filtering
+        ↓
+Prompt / Context Assembly
+        ↓
+LLM Response
+        ↓
+Renderer / Tool / Downstream Action
+```
+
+### Security invariants
+
+* Every chunk retains source, owner, tenant and classification.
+
+* Authorization is enforced at retrieval time.
+
+* Tenant A cannot retrieve tenant B's chunks.
+
+* Deleted documents are removed from embeddings and caches.
+
+* Untrusted content is not promoted to trusted policy.
+
+* Retrieved text cannot override system policy.
+
+* Output is safely rendered.
+
+* Citations identify the real source.
+
+### Practical tests
+
+* Ingestion authorization.
+
+* Retrieval authorization.
+
+* Metadata filter enforcement.
+
+* Stale permission handling.
+
+* Source trust and provenance.
+
+* Chunk boundary isolation.
+
+* Cache isolation.
+
+* Output handling.
+
+* Crawler URL boundaries.
+
+* Deletion propagation.
+
+### Research patterns
+
+* Community comment → crawler → trusted-looking RAG content.
+
+* User-controlled path → attacker content indexed as first-party.
+
+* Document upload → unsafe HTML → chat XSS.
+
+* Tenant metadata loss → cross-tenant retrieval.
+
+* Revoked permissions → stale vector/cache.
+
+* Retrieved instructions → unauthorized tool call.
+
+Reference:
+
+[https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html?utm_source=chatgpt.com)
+
+OWASP LLM Top 10:
+
+[https://genai.owasp.org/llm-top-10/](https://genai.owasp.org/llm-top-10/?utm_source=chatgpt.com)
+
+### 12\. Hunting Track G — Third-party Widget and Integration Boundaries
+
+Questions:
+
+* Who owns the JavaScript, chat API, broker and storage?
+
+* Who issues the token?
+
+* What authority does the token carry?
+
+* Does the target pass customer identity or tenant data?
+
+* Does the provider trust unsigned metadata?
+
+* Are CORS, callbacks and webhook signatures configured correctly?
+
+* Can one tenant affect another?
+
+* Does target-owned integration logic expose data or actions?
+
+### Scope decision
+
+* Provider-owned vulnerability generally belongs to the provider.
+
+* Target-owned misconfiguration or broken authorization mapping may be reportable.
+
+* Do not report the same provider vulnerability to every customer embedding it.
+
+* Check program scope and triage rules.
+
+[https://kb.intigriti.com/en/articles/10335710-intigriti-triage-standards](https://kb.intigriti.com/en/articles/10335710-intigriti-triage-standards?utm_source=chatgpt.com)
+
+### 13\. Hunting Track H — Attachments, Uploads, Exports and Transcripts
+
+Map:
+
+* Upload initiation/completion.
+
+* File ownership.
+
+* Attachment-to-conversation binding.
+
+* Preview/download endpoints.
+
+* MIME validation.
+
+* Scanning and transformation.
+
+* Transcript export/email.
+
+* Retention and deletion.
+
+Test:
+
+* Cross-account attachment access.
+
+* Client-controlled file/conversation IDs.
+
+* Active content in previews.
+
+* MIME and file-signature mismatches.
+
+* Unauthorized attachment binding.
+
+* Transcript export authorization.
+
+* Deletion of original and derived files.
+
+Use benign files owned by the tester.
+
+### 14\. Hunting Track I — Business Logic, Approvals and Replay
+
+Sensitive actions:
+
+* Refunds.
+
+* Order cancellation.
+
+* Address changes.
+
+* Account recovery.
+
+* Identity verification.
+
+* Subscription changes.
+
+* Ticket assignment and closure.
+
+* Discounts.
+
+* Manual approvals.
+
+Model:
+
+`Principal → Requested action → Target object → Preconditions → Approval → State transition → Side effect`
+
+Test:
+
+* Required-step bypass.
+
+* Actions after conversation closure.
+
+* Approval bound to exact resource and amount.
+
+* Approval replay.
+
+* Role-change invalidation.
+
+* Service identity privilege escalation.
+
+* Duplicate/concurrent requests.
+
+* Idempotency.
+
+A chatbot saying an action succeeded is not proof. Verify backend state.
+
+### 15\. Hypothesis Catalogue — High-Signal Patterns
+
+| Priority    | Hypothesis                   | Signal                             | Required proof                 |
+| ----------- | ---------------------------- | ---------------------------------- | ------------------------------ |
+| High        | Guest/bot identity confusion | Metadata changes principal         | Unauthorized capability        |
+| High        | Conversation BOLA            | A accesses B's conversation        | Unauthorized data/action       |
+| High        | MQTT topic ACL failure       | Cross-topic access                 | Controlled message delivery    |
+| High        | Message-level BFLA           | Restricted event accepted          | Privileged state change        |
+| High        | AI tool over-authorization   | Tool exceeds caller scope          | Verified backend action        |
+| High        | RAG tenant isolation         | Cross-tenant retrieval             | Synthetic marker exposed       |
+| High        | Staff-console XSS            | Untrusted content reaches renderer | Controlled execution           |
+| Medium–High | Email parser differential    | Identity disagreement              | Unauthorized action/data       |
+| Medium–High | Forged approval              | Text treated as approval           | Workflow accepts test approval |
+| Medium–High | Preview XSS                  | URL data reaches unsafe sink       | Controlled execution           |
+| Medium–High | RAG source poisoning         | Untrusted source becomes trusted   | Misleading retrieval           |
+| Medium      | Stale session                | Old connection remains active      | Sensitive test event succeeds  |
+| Medium      | Attachment IDOR              | Foreign attachment accessible      | Synthetic file retrieved       |
+| Medium      | Transcript leakage           | Cached transcript crosses identity | Canary exposed                 |
+
+Start with the highest-value exposed boundary, not every row blindly.
+
+### 16\. Practical Execution Sequence
+
+### Phase 1 — Scope
+
+* Confirm target and provider scope.
+
+* Identify chat architecture.
+
+* Create authorized test accounts.
+
+* Identify forbidden actions.
+
+### Phase 2 — Discovery
+
+* Capture widget initialization.
+
+* Map APIs and protocols.
+
+* Inspect JavaScript.
+
+* Map actors and identities.
+
+* Draw trust boundaries.
+
+### Phase 3 — Baselines
+
+* Create A and B conversations.
+
+* Capture normal send/read/join/close behavior.
+
+* Capture WebSocket handshake.
+
+* Record MQTT behavior if applicable.
+
+* Record agent/tool behavior.
+
+### Phase 4 — Authorization First
+
+* Conversation ownership.
+
+* Message ownership.
+
+* Attachment and transcript access.
+
+* Tenant isolation.
+
+* Event authorization.
+
+* Subscription authorization.
+
+* Guest/bot identity.
+
+* REST/GraphQL/WebSocket parity.
+
+### Phase 5 — Rendering
+
+* Customer transcript.
+
+* Agent console.
+
+* AI answer.
+
+* Preview/builder.
+
+* Email transcript.
+
+* RAG citations.
+
+* Attachment preview.
+
+### Phase 6 — AI/RAG
+
+* Memory separation.
+
+* Tool authorization.
+
+* Approval authenticity.
+
+* Email identity.
+
+* RAG provenance and retrieval ACL.
+
+* Output handling.
+
+### Phase 7 — Validation
+
+* Minimum reproduction.
+
+* Verify actual backend effects.
+
+* Preserve negative controls.
+
+* Redact evidence.
+
+* Check provider ownership.
+
+* Report the violated invariant.
+
+### 17\. Tooling and Evidence Collection
+
+* Browser DevTools: widget scripts, storage, network and runtime.
+
+* Burp Proxy: HTTP and WebSocket traffic.
+
+* Burp Repeater: controlled request mutations.
+
+* Source review: JavaScript and source maps.
+
+* MQTT client/local broker: authorized lab testing.
+
+* Two controlled accounts: ownership testing.
+
+* Test mailbox: synthetic email experiments.
+
+* RAG canary document: synthetic retrieval validation.
+
+Automation should identify candidate differences, not declare vulnerabilities automatically.
+
+### 18\. Evidence and Report Standard
+
+Every report must answer:
+
+* What exact component is affected?
+
+* Which actor was used?
+
+* Which resource/tenant/state was involved?
+
+* What invariant should have held?
+
+* What was the baseline?
+
+* What changed?
+
+* Which component made the wrong decision?
+
+* What unauthorized behavior occurred?
+
+* How was it independently verified?
+
+* What is the smallest reproducible PoC?
+
+* What benign explanations were excluded?
+
+* Who owns the vulnerable component?
+
+* What is actual versus theoretical impact?
+
+### Report skeleton
+
+* Title.
+
+* Asset/component.
+
+* Summary.
+
+* Preconditions.
+
+* Steps to reproduce.
+
+* Expected result.
+
+* Actual result.
+
+* Evidence.
+
+* Impact.
+
+* Root cause.
+
+* Scope note.
+
+* Remediation direction.
+
+### Impact ladder
+
+* Implementation/configuration information exposed.
+
+* Own conversation unexpectedly modified.
+
+* Another controlled user's conversation/attachment exposed.
+
+* Cross-tenant private data or staff-only context exposed.
+
+* Privileged operator/browser affected.
+
+* AI agent performs unauthorized action.
+
+* Sensitive business action crosses an authorization boundary.
+
+Do not inflate impact.
+
+### 19\. False Positives and Stop Conditions
+
+Not vulnerabilities by themselves:
+
+* Public widget JavaScript.
+
+* Public API hostname.
+
+* Public App ID.
+
+* WebSocket 101 response.
+
+* Hidden event name.
+
+* Different response after identifier mutation.
+
+* Guessable ID with correct authorization.
+
+* Prompt injection changing model text without impact.
+
+* Model claiming tool execution.
+
+* Odd RAG citation without access-boundary violation.
+
+* Sanitizer discrepancy without executable sink.
+
+* Third-party bug outside target scope.
+
+Stop when:
+
+* Real customer data or OTPs appear.
+
+* Real users may receive messages.
+
+* Real refunds or account changes may occur.
+
+* Testing requires broad enumeration or destructive activity.
+
+* Scope cannot be established.
+
+Preserve minimum redacted evidence.
+
+### 20\. Reusable Research Record
+
+| Field              | Required content                        |
+| ------------------ | --------------------------------------- |
+| Primitive          | Underlying security failure             |
+| Variant            | Architecture-specific appearance        |
+| Signal             | Observation justifying test             |
+| Safe validation    | Minimum authorized experiment           |
+| Impact             | Concrete consequence                    |
+| Source             | Writeup/advisory/lab                    |
+| Study Tab          | Existing methodology reference          |
+| Target context     | Component, actor, object, tenant, state |
+| Result             | Confirmed/disproven/inconclusive        |
+| Negative knowledge | What was correctly denied               |
+
+### 21\. Source Quality and Curated Reading List
+
+### A. Real-world bounty/researcher writeups
+
+* Intigriti — Hacking AI Customer Service Agents [https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents](https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents?utm_source=chatgpt.com)
+
+* Mahbubur Rahman Soraf — How I Hacked a Live Chatbot and Earned My First 4-Digit Bounty [https://medium.com/@lazysharaf/how-i-hacked-a-live-chatbot-and-earned-my-first-4-digit-bounty-5c43c8891741](https://medium.com/@lazysharaf/how-i-hacked-a-live-chatbot-and-earned-my-first-4-digit-bounty-5c43c8891741?utm_source=chatgpt.com)
+
+* Abdulaziz Saad — Zero-Click Stored XSS in Chat [https://blog.abdulaziz-d.com/zero-click-stored-xss-in-chat-when-just-open-the-window-is-enough](https://blog.abdulaziz-d.com/zero-click-stored-xss-in-chat-when-just-open-the-window-is-enough?utm_source=chatgpt.com)
+
+### B. Technical research/CVEs
+
+* CryptoCat — CVE-2026-89093 [https://cryptocat.me/blog/research/analysis/cve_2026_89093/](https://cryptocat.me/blog/research/analysis/cve_2026_89093/?utm_source=chatgpt.com)
+
+* CryptoCat — CVE-2026-18555 [https://cryptocat.me/blog/research/analysis/cve_2026_18555/](https://cryptocat.me/blog/research/analysis/cve_2026_18555/?utm_source=chatgpt.com)
+
+### C. Vendor/GitHub advisories
+
+* ChatterMate — GHSA-72p3-w95w-q3j4 [https://github.com/chattermate/chattermate.chat/security/advisories/GHSA-72p3-w95w-q3j4](https://github.com/chattermate/chattermate.chat/security/advisories/GHSA-72p3-w95w-q3j4?utm_source=chatgpt.com)
+
+* LightRAG — GHSA-xpjq-3w4w-w5wr [https://github.com/HKUDS/LightRAG/security/advisories/GHSA-xpjq-3w4w-w5wr](https://github.com/HKUDS/LightRAG/security/advisories/GHSA-xpjq-3w4w-w5wr?utm_source=chatgpt.com)
+
+### D. Standards and labs
+
+* OWASP WebSocket Security Cheat Sheet [https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html?utm_source=chatgpt.com)
+
+* OWASP WSTG — WebSockets [https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/11-Client-side/10-WebSockets/](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/11-Client-side/10-WebSockets/?utm_source=chatgpt.com)
+
+* OWASP RAG Security Cheat Sheet [https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html?utm_source=chatgpt.com)
+
+* OWASP Top 10 for LLM Applications 2025 [https://genai.owasp.org/llm-top-10/](https://genai.owasp.org/llm-top-10/?utm_source=chatgpt.com)
+
+* PortSwigger WebSocket Academy [https://portswigger.net/web-security/websockets](https://portswigger.net/web-security/websockets?utm_source=chatgpt.com)
+
+* PortSwigger WebSocket Message Manipulation Lab [https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities](https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities?utm_source=chatgpt.com)
+
+* PortSwigger Insecure LLM Output Handling Lab [https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms](https://portswigger.net/web-security/llm-attacks/lab-exploiting-insecure-output-handling-in-llms?utm_source=chatgpt.com)
+
+* Intigriti Triage Standards [https://kb.intigriti.com/en/articles/10335710-intigriti-triage-standards](https://kb.intigriti.com/en/articles/10335710-intigriti-triage-standards?utm_source=chatgpt.com)
+
+### 22\. Existing Notion Coverage
+
+Already present:
+
+* WebSocket Security HUNT-READY module.
+
+* LLM / GenAI Security & Pentesting Field Guide.
+
+* AI Customer Service Agents source record.
+
+* Zero-Click Stored XSS in Chat source record.
+
+* MQTT / WebSocket Chat Backend tip.
+
+* Third-party widget IDOR tip.
+
+* AI/RAG/MCP practical and advanced source records.
+
+This page adds a unified chat-surface model and one consistent invariant-driven testing workflow.
+
+No existing Tips & Tricks records were edited, no existing Writeups Library records were rewritten, and no duplicate source records were created.
+
+### 23\. Agent-Ready Methodology Representation
+
+```yaml
+surface:
+  type: live_chat | chatbot | ai_support_agent | rag_chat | embedded_widget
+  component:
+  interface:
+  provider:
+  in_scope: unknown
+
+context:
+  principal:
+  role:
+  tenant:
+  object:
+  state:
+  session_or_connection:
+
+security_property:
+  invariant:
+  decision_point:
+  expected_behavior:
+
+hypothesis:
+  primitive:
+  variant:
+  signal:
+  competing_explanations:
+
+experiment:
+  baseline:
+  single_mutation:
+  safe_test_data:
+  expected_observation:
+  stop_condition:
+
+validation:
+  observed_behavior:
+  boundary_crossed:
+  unauthorized_capability_or_data:
+  independent_effect:
+  negative_control:
+
+impact:
+  demonstrated:
+  theoretical_only:
+  evidence:
+
+provenance:
+  source:
+  source_type: bounty_writeup | researcher_writeup | advisory | standard | lab
+  confidence:
+  study_tab:
+
+result:
+  status: confirmed | disproven | inconclusive | not_tested
+  next_experiment:
+```
+
+The agent must not convert a signal into a finding automatically. It should rank hypotheses, identify the next safe discriminating experiment, and require independently observable evidence before claiming impact.
+
+### 24\. Final Operating Principle
+
+When you find a chat widget, do not ask only: "Can I prompt-inject it?"
+
+Ask:
+
+* Who does the system believe is speaking?
+
+* Which conversation/object does that identity own?
+
+* Which tenant and state does the session belong to?
+
+* Which component authorizes the message, topic or tool call?
+
+* What does the agent read that the human does not?
+
+* What data is retrieved, from which source and under whose permissions?
+
+* Where is untrusted content rendered?
+
+* Which downstream action can this component perform?
+
+* What is the smallest safe experiment that proves or disproves the invariant?
+
+The goal is not to find a clever payload. The goal is to prove a real trust-boundary failure in the chat system and demonstrate its actual consequence.
+
+### CHATBOT-ONLY HUNTING CATALOGUE — COMPLETE IDEA MAP
+
+Scope: This catalogue specifically concerns the chatbot product and conversation experience: chat UI, bot API, session, history, memory, prompts, retrieval, tools, output and connected channels.
+
+A category is a hypothesis family, not a confirmed vulnerability.
+
+### A. Chatbot Identity, Account Binding and Session Control
+
+Security property: every conversation and operation is bound to the correct authenticated principal, guest identity and tenant.
+
+* Guest identity spoofing.
+
+* Guest-to-user confusion.
+
+* Session fixation/reuse.
+
+* Session collision.
+
+* Weak session binding.
+
+* Token lifetime failure.
+
+* Token regeneration failure.
+
+* Cross-environment token acceptance.
+
+* Role confusion.
+
+* Identity propagation mismatch.
+
+Proof target: a controlled low-privilege identity obtains another identity's conversation or a capability reserved for another role.
+
+### B. Conversation, Message and Object Authorization
+
+Security property: every conversation object and every operation is authorized server-side for the current user and tenant.
+
+* Conversation IDOR/BOLA.
+
+* Message-level IDOR.
+
+* History endpoint leakage.
+
+* Conversation search leakage.
+
+* Shared conversation authorization flaw.
+
+* Share-link revocation failure.
+
+* Export/download authorization failure.
+
+* Regenerate/continue authorization flaw.
+
+* Feedback/report endpoint BOLA.
+
+* Conversation state bypass.
+
+* Cross-workspace/cross-tenant disclosure.
+
+* Nested object mismatch.
+
+* GraphQL resolver inconsistency.
+
+* REST/WebSocket parity gap.
+
+Proof target: use two controlled accounts and synthetic conversations with unique markers. Demonstrate the smallest unauthorized read or state change.
+
+### C. Chatbot API, Frontend and Configuration Exposure
+
+Security property: public client configuration exposes only intended public identifiers and cannot act as privileged authority.
+
+* Sensitive API key in JavaScript.
+
+* Over-privileged public widget token.
+
+* Hidden internal endpoints.
+
+* Debug/development endpoint exposure.
+
+* System/developer prompt disclosure.
+
+* Model/provider configuration exposure.
+
+* Overly verbose errors.
+
+* Mass assignment.
+
+* Improper CORS/origin trust.
+
+* Rate-limit identity bypass.
+
+* Model selection/parameter tampering.
+
+* Feature-flag/entitlement bypass.
+
+Proof target: demonstrate unauthorized server-side capability, data access or measurable financial impact.
+
+### D. Direct Prompt Injection and Instruction Hierarchy
+
+AI chatbot only.
+
+Security property: user content cannot override trusted instructions or cause protected disclosure or unauthorized actions.
+
+* Direct prompt injection.
+
+* System-prompt extraction.
+
+* Instruction hierarchy confusion.
+
+* Role-play/jailbreak bypass.
+
+* Refusal inconsistency.
+
+* Context-window displacement.
+
+* Multi-turn state manipulation.
+
+* Conversation branching leakage.
+
+* Prompt template injection.
+
+* Structured-output manipulation.
+
+* Model fallback inconsistency.
+
+* Cross-model handoff injection.
+
+Impact rule: a model producing disallowed text is not automatically a bounty. Prove protected disclosure or unauthorized downstream capability.
+
+### E. Indirect Prompt Injection and Untrusted Content Ingestion
+
+Security property: documents, URLs, search results and tool outputs remain untrusted data.
+
+* URL/webpage prompt injection.
+
+* Document prompt injection.
+
+* Hidden-content injection.
+
+* Image/OCR prompt injection.
+
+* Audio/transcript injection.
+
+* Tool-output injection.
+
+* Email/message ingestion injection.
+
+* Content trust/provenance confusion.
+
+* Cross-user retrieval influence.
+
+* Delayed-trigger injection.
+
+Proof target: use controlled content and harmless canary actions to show a protected decision was influenced.
+
+### F. Conversation Memory, Personalization and Context Isolation
+
+Security property: memory is accurate, scoped, attributable, deletable and isolated.
+
+* Cross-user memory leakage.
+
+* Cross-conversation context bleed.
+
+* Memory poisoning.
+
+* Persistent instruction injection.
+
+* Memory write authorization flaw.
+
+* Memory read authorization flaw.
+
+* Deletion/forget failure.
+
+* Memory retention mismatch.
+
+* Summary poisoning.
+
+* Memory attribution failure.
+
+Proof target: controlled accounts and synthetic facts; verify whether a fact crosses boundaries or persists after deletion.
+
+### G. RAG, Knowledge Base and Retrieval
+
+Security property: every retrieved chunk retains source permissions, tenant, classification and provenance.
+
+* RAG document poisoning.
+
+* Cross-tenant vector retrieval.
+
+* Document ACL not inherited.
+
+* Metadata filter bypass.
+
+* Chunk boundary leakage.
+
+* Stale-index disclosure.
+
+* Retrieval cache leakage.
+
+* Source/provenance forgery.
+
+* Embedding/index manipulation.
+
+* Knowledge-base connector overreach.
+
+* Private data in citations/snippets.
+
+* RAG output XSS/HTML injection.
+
+* Embedding privacy exposure.
+
+* Deletion propagation failure.
+
+OWASP's RAG guidance separates poisoning, embedding manipulation, access-control inheritance, provenance, chunk isolation, index integrity, retrieval injection, output validation, tool safety, caching and ingestion supply-chain risks.
+
+### H. Tool Calling, Functions, Plugins and External Actions
+
+AI chatbot/agent only.
+
+Security property: every tool independently enforces authorization for the current user, resource and action.
+
+* Unauthorized tool discovery/use.
+
+* Tool parameter tampering.
+
+* Confused deputy.
+
+* Tool-level IDOR.
+
+* Read-to-write privilege escalation.
+
+* Approval bypass.
+
+* Approval replay.
+
+* Tool chaining abuse.
+
+* Tool output injection.
+
+* Overbroad connector permissions.
+
+* Cross-user connector context.
+
+* MCP server/tool trust failure.
+
+* External action without confirmation.
+
+* Action/result mismatch.
+
+Proof target: sandbox/test accounts and reversible actions. Verify downstream system state, not model text.
+
+### I. Output Rendering and Browser-Side Execution
+
+Security property: model output and retrieved content are untrusted and safely encoded.
+
+* Stored XSS in conversation history.
+
+* Reflected XSS in chatbot parameters.
+
+* DOM XSS in streaming UI.
+
+* Markdown-to-HTML injection.
+
+* Syntax-highlighting/code renderer injection.
+
+* Citation/source-preview XSS.
+
+* File preview XSS.
+
+* Cross-user stored payload delivery.
+
+* Unsafe link handling.
+
+* HTML sanitizer differential.
+
+Strong proof identifies source, storage/delivery path, sink, affected origin and victim context.
+
+### J. File Upload, Attachments, URL Import and Multimodal Processing
+
+Security property: files and URLs are isolated, validated and permission-bound.
+
+* Attachment IDOR.
+
+* Upload-to-conversation binding flaw.
+
+* Private file preview leakage.
+
+* Unsafe parser processing.
+
+* SSRF through URL ingestion.
+
+* Redirect/URL validation bypass.
+
+* Path/filename handling flaw.
+
+* MIME/content-type mismatch.
+
+* Multimodal parser discrepancy.
+
+* File retention/deletion failure.
+
+### K. Business Logic, Billing, Quotas and Model Entitlements
+
+Security property: plan limits and business actions are enforced server-side.
+
+* Free-to-paid feature bypass.
+
+* Quota enforcement bypass.
+
+* Token/credit accounting flaw.
+
+* Conversation ownership/billing mismatch.
+
+* Model routing entitlement flaw.
+
+* Trial/referral abuse.
+
+* Refund/action workflow bypass.
+
+* Concurrent request/race condition.
+
+* Idempotency failure.
+
+* Denial of wallet.
+
+* Resource exhaustion.
+
+* Rate-limit bypass.
+
+### L. Privacy, Data Exposure, Logs and Operational Traces
+
+Security property: chat content, credentials and personal data are available only to authorized users.
+
+* Sensitive data in model context.
+
+* Sensitive data in responses.
+
+* Cross-session response contamination.
+
+* Sensitive data in logs/traces.
+
+* Debug trace exposure.
+
+* Analytics/telemetry leakage.
+
+* Browser storage exposure.
+
+* Cache-control failure.
+
+* Conversation retention mismatch.
+
+* Shared-link indexing/discovery.
+
+### M. Transport, Streaming, Real-Time and Protocol Handling
+
+Security property: streaming channels preserve the same identity and authorization boundaries as HTTP.
+
+* WebSocket origin validation failure/CSWSH.
+
+* WebSocket message authorization gap.
+
+* Streaming endpoint authorization gap.
+
+* Reconnect/session revocation failure.
+
+* Event replay/duplicate execution.
+
+* Out-of-order stream state corruption.
+
+* Conversation ID mix-up.
+
+* Protocol downgrade/fallback.
+
+### N. Multi-Agent, Orchestration and Model Supply Chain
+
+Only when multiple models, agents or providers are used.
+
+* Agent-to-agent trust confusion.
+
+* Privilege escalation across agents.
+
+* Task/context handoff leakage.
+
+* Orchestrator routing tampering.
+
+* Fallback agent policy gap.
+
+* Provider credential/config exposure.
+
+* Plugin/connector supply-chain risk.
+
+* Unsafe tool schema/config update.
+
+* Model/version drift.
+
+### O. Availability, Abuse and Anti-Automation
+
+Lower priority unless the program accepts availability/cost findings.
+
+* Unauthenticated resource consumption.
+
+* Context growth abuse.
+
+* Recursive agent loop.
+
+* Queue/session exhaustion.
+
+* Captcha/anti-bot bypass.
+
+* Cross-tenant resource contention.
+
+* Abuse-report/moderation bypass.
+
+### P. Chatbot-Specific Test Workflow
+
+* Identify chatbot type: scripted, retrieval-only, LLM chat, tool-using agent, multimodal or hybrid.
+
+* Map interfaces: widget JS, REST/GraphQL, SSE, WebSocket, upload, share/export, model, retrieval and tool gateway.
+
+* Create two controlled identities and synthetic data.
+
+* Establish baseline behavior.
+
+* Prioritize authorization before jailbreaks.
+
+* If AI exists, map direct input, retrieved documents, memory, tool outputs and final consumers.
+
+* Test one variable at a time.
+
+* Prove actual consequence.
+
+* Record negative results.
+
+* Stop at minimum proof.
+
+### Q. Highest-Value Starting Shortlist
+
+* Conversation/history/share/export BOLA.
+
+* Cross-user and cross-tenant memory/context leakage.
+
+* Guest/session identity confusion and token revocation.
+
+* Attachment and URL-import authorization/SSRF.
+
+* Chatbot output rendering: stored XSS, streaming Markdown and citations.
+
+* RAG retrieval ACL, stale chunks and cache.
+
+* Tool authorization/confused deputy/approval binding.
+
+* Public widget token or frontend configuration with privileged capability.
+
+* Model entitlement, quota and billing enforcement.
+
+* Indirect prompt injection only where it reaches protected data or privileged tools.
+
+### R. Evidence Quality Labels
+
+* Confirmed vulnerability: reproducible unauthorized disclosure, execution or state change across a real security boundary.
+
+* Strong lead: plausible path and specific failing control, but impact requires validation.
+
+* Informational: exposed implementation detail without demonstrated consequence.
+
+* Not a finding by itself: jailbreak response, public App ID, visible endpoint, model hallucination, HTTP 200 or tool execution claimed only in generated text.
+
+The catalogue deliberately combines classic web vulnerabilities and AI-specific vulnerabilities. The chatbot is an application surface first; the model is only one component in its trust chain.
+
+END OF PAGE

@@ -1,0 +1,228 @@
+Skip to main content  >
+Hai
+Security page
+Program guidelines
+Scope
+Hacktivity
+Thanks
+Updates
+Collaborators
+Program highlights
+Platform Standards
+Fully compliant with Platform Standards. 
+Signal Requirement
+1.0 or higher past-year Signal required, with use of trial reports for hackers below it.
+Managed by HackerOne
+Collaboration Enabled
+Includes Retesting
+2 hours
+Average time to first response
+1 month, 4 weeks
+Average time to bounty
+1 month, 4 weeks
+Average time from submission to bounty
+Rewards summary
+Last updated on July 29, 2026. View changes 
+Each severity lists the 90-day average bounty and the percentage of total resolved reports, if applicable.
+Low
+
+Avg. bounty $150
+61.98% submissions
+
+Medium
+
+Avg. bounty $750
+20.66% submissions
+
+High
+
+Avg. bounty $3,788
+15.70% submissions
+
+Critical
+
+Avg. bounty n/a
+1.65% submissions
+
+$150
+$500 – $1,000
+$2,500 – $5,000
+$10,000 – $15,000
+These amounts are indicative and we may reward lower amounts for vulnerabilities that require significant user interaction or that have no significant impact, as we determine at our discretion. We also might pay higher amounts for creative or severe vulnerabilities as we determine at our discretion. Additionally, you only get paid for the first 2 bugs you find if you discover a pattern of vulnerability.
+Scope exclusions
+Core Ineligible Findings are out of scope. 
+Learn more 
+Category
+Exclusion details
+Same-client Dashboard Users / Dashboard Team Permission Management
+Issues related to same-client dashboard permissions that result in privilege escalation are considered out of scope.
+Overview
+Last updated on August 18, 2026. View changes 
+Plaid looks forward to working with the security community to find security vulnerabilities in order to keep our business and customers safe.
+Program Scope
+Any domain/property of Plaid not listed in the Scope, including data repos such as GitHub, PasteBin, etc. may be accepted at Plaid's discretion but is not guaranteed.
+SLA
+Plaid will make a best effort to meet the following SLAs for hackers participating in our program:
+Time to first response (from report submit) - 48 hours
+Time to triage (from report submit) - 5 business days
+Time to bounty (from triage) - 10 business days
+We’ll try to keep you informed about our progress throughout the process.
+Non-Disclosure and Confidentiality Policy
+We require that you refrain from disclosing any vulnerabilities to the public or third party. Any disclosure will result in a disqualification from the bug bounty program.
+Program Rules
+Please provide detailed reports with reproducible steps. If the report is not detailed enough to reproduce the issue, the issue will not be eligible for a reward.
+Submit one vulnerability per report, unless you need to chain vulnerabilities to provide impact.
+When duplicates occur, we only award the first report that was received (provided that it can be fully reproduced).
+Multiple qualifying vulnerabilities caused by one underlying issue will be awarded one bounty.
+Social engineering (e.g. phishing, vishing, smishing) is prohibited.
+Do not engage in activity that will result in privacy violations, destruction of data, and interruption or degradation of our service. Only interact with accounts you own or with explicit permission of the account holder.
+Automated scanning (through commercial or open-source scanners like Burp Active Scan or Zap Active Scan) against Plaid properties is not permitted.
+Violation of any of the program rules, including guidelines around bounty submission formats, are grounds for removal from the bug bounty program.
+Please use your username@WeAreHackerOne.com email when testing.
+Rewards
+Plaid provides rewards to vulnerability reporters at its discretion. Reward amounts may vary depending upon the severity of the vulnerability reported and quality of the report.
+Severity	Bounty*	Example Issues
+Critical	$10,000 - $15,000	Remote Code Execution on servers, SQL Injection
+High	$2,500 - $5,000	Significant Authentication or Authorization Bypass / Logic Flaw, Cross-site Scripting, SSRF
+Medium	$500 - $1,000	Unrestricted File System Access, Directory Traversal
+Low	$150	Information Leakage, Incorrect API access controls, Sub-domain takeover
+* These amounts are indicative and we may reward lower amounts for vulnerabilities that require significant user interaction or that have no significant impact, as we determine at our discretion. We also might pay higher amounts for creative or severe vulnerabilities as we determine at our discretion. Additionally, you only get paid for the first 2 bugs you find if you discover a pattern of vulnerability.
+Out of scope vulnerabilities
+When reporting vulnerabilities, please consider (1) attack scenario / exploitability, and (2) security impact of the bug. The following issues are considered out of scope:
+Managing Dashboard Users / Dashboard Team Management
+Clickjacking on pages with no sensitive actions
+Unauthenticated/logout/login CSRF
+Attacks requiring MITM
+Previously known vulnerable libraries without a working Proof of Concept
+Comma Separated Values (CSV) injection without demonstrating a vulnerability
+Missing best practices in SSL/TLS configuration
+Any activity that could lead to the disruption of our service (DoS)
+Content spoofing and text injection issues without showing an attack vector/without being able to modify HTML/CSS
+User account enumeration
+Vulnerabilities that require attackers to obtain another user's authenticated session, tokens, or physical access to their devices
+Reports that a webhook URL was accepted or that Plaid sent a request to a customer-configured webhook, including internal or cloud-metadata addresses, unless you show that Plaid retrieved data from internal infrastructure
+Issues that depend on unpatched or outdated browsers or mobile platforms
+Version disclosure, detailed error messages, and any other findings whose only security impact is ‘attacker reconnaissance’
+SPF and email antispam 'hygiene' issues
+Application 'hygiene' issues like cookie subdomain settings or security flags or missing security headers
+Vulnerabilities as reported by automated tools without additional analysis as to how they're an issue.
+Reports from automated scanners that have not been validated
+Rate limit bypasses on sign-in and forgot/reset password endpoints will be considered at discretion of the Plaid security team
+Homoglyph phishing attacks / domain registration
+Dependency scan issues
+Best practices concerns
+Getting Setup
+You can view our API’s postman docs here:
+https://github.com/plaid/plaid-openapi
+https://github.com/plaid/plaid-postman
+To start with a full Plaid demo environment, you can view our Pattern project on Github:
+https://github.com/plaid/pattern
+Once your Dashboard account is setup, you will have access to Plaid’s sandbox environment. You can then create sample users and data.
+https://plaid.com/docs/sandbox/institutions/
+https://plaid.com/docs/sandbox/test-credentials/
+Staying Up to Date
+To see what’s new at Plaid, you can check out the Changelog section of the Plaid blog.
+Thank you for helping keep Plaid and our users safe!
+Top hackers
+See all hackers 
+1
+dawidczagan
+Reputation: 456
+2
+drsniper
+Reputation: 362
+3
+aiacobelli
+Reputation: 157
+4
+d0xing
+Reputation: 148
+5
+jmxy
+Reputation: 138
+6
+todayisnew
+Reputation: 116
+7
+mclaren650sspider
+Reputation: 114
+8
+zeeagil
+Reputation: 98
+9
+redhunter01
+Reputation: 73
+10
+alifathi
+Reputation: 64
+11
+ian
+Reputation: 64
+12
+m16
+Reputation: 57
+Plaid
+https://plaid.com
+@Plaid
+The Modern API for Banking Data
+Bounty launched in Mar 2018
+Response efficiency: 83%
+Faster triage for your report
+
+Submit your report with the Report Assistant to provide all the information our team needs to
+start working on it right away.
+
+Submit report
+Submit without Report Assistant
+Rewards
+
+Severity
+
+Rewards
+
+Low
+
+Avg. bounty $150
+61.98% submissions
+
+$150
+Medium
+
+Avg. bounty $750
+20.66% submissions
+
+$500 – $1,000
+High
+
+Avg. bounty $3,788
+15.70% submissions
+
+$2,500 – $5,000
+Critical
+
+Avg. bounty n/a
+1.65% submissions
+
+$10,000 – $15,000
+Stats
+Total bounties paid	>$120,000
+Average bounty range	$250 - $500
+Top bounty range	$2,500 - $10,000
+Bounties paid | 90 days	$20,000 - $25,000
+Reports received | 90 days	144
+Last report resolved	a month ago
+Reports resolved	122
+Hackers thanked	118
+Assets In Scope	12
+© HackerOne
+Opportunities
+Security
+Leaderboard
+Blog
+Status
+Docs
+Support
+Disclosure Guidelines
+Press
+Privacy
+Terms

@@ -1,0 +1,60 @@
+{
+ "schema": "zt-pacing/1",
+ "what": "How fast any lane may send a request at any host, in one file. Read before a run, not after.",
+ "rule": "main's decision of 2026-12-12 08:06 EET: the default is 2 seconds between requests to any host, and a per-programme entry exists only where that programme's own page publishes a rate of its own.",
+ "default": {
+  "seconds_between_requests": 2.0,
+  "source": "the estate's own pacing, ours and not theirs - no programme has published a slower ceiling",
+  "applies_to": "every host of every programme without an entry in `programmes` below"
+ },
+ "programmes": [
+  {
+   "slug": "capital",
+   "published_max_requests_per_second": 10,
+   "published_rule_id": "RATE-PAGE-01",
+   "effective_seconds_between_requests": 2.0,
+   "why": "the page publishes 10 requests/second, which is a permission rather than a requirement; the 2 s default is slower than it, so the default is what runs and the published ceiling is never approached",
+   "the_page_s_words": "the page publishes \"max. 10 requests /sec\" under Automated tooling. That is a permission, not an instruction: the estate's 2 s default is slower and governs, so the gate reports 2.0 s."
+  },
+  {
+   "slug": "doctolib",
+   "published_max_requests_per_second": 10,
+   "published_rule_id": "RATE-PAGE-01",
+   "effective_seconds_between_requests": 2.0,
+   "why": "the page publishes 10 requests/second, which is a permission rather than a requirement; the 2 s default is slower than it, so the default is what runs and the published ceiling is never approached",
+   "the_page_s_words": "the page publishes a gentle ceiling: \"Max 10 requests per second\". The estate's 2 s default is slower and governs, so the gate reports 2.0 s."
+  },
+  {
+   "slug": "okx",
+   "published_max_requests_per_second": 5,
+   "published_rule_id": "RATE-PAGE-01",
+   "effective_seconds_between_requests": 2.0,
+   "why": "the page publishes 5 requests/second, which is a permission rather than a requirement; the 2 s default is slower than it, so the default is what runs and the published ceiling is never approached",
+   "the_page_s_words": "the page publishes the ceiling: \"Please limit your requests to 5 requests per second.\" That is a permission, not an instruction: the estate's 2 s default is slower and governs, so the gate reports 2.0 s and the 5 rps allowance is recorded, "
+  }
+ ],
+ "read_and_publishes_no_ceiling": [
+  "ably",
+  "airwallex",
+  "aiven",
+  "ankr",
+  "automattic",
+  "bitwarden",
+  "classdojo",
+  "cloudinary",
+  "eternal",
+  "firo",
+  "gitlab",
+  "reddit",
+  "shopify",
+  "tiktok",
+  "vercel"
+ ],
+ "counts": {
+  "programmes_with_a_techniques_block": 18,
+  "publish_their_own_rate": 3,
+  "read_and_publish_no_ceiling": 15,
+  "programmes_in_the_estate": 48
+ },
+ "how_this_file_is_kept": "generated from programmes/*/scope.json by the lane that owns it; a programme's published rate is copied from its own `techniques.rate` block and never from another programme's page. A programme with no `techniques` block is absent from this file and is paced by the default."
+}

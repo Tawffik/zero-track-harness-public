@@ -1,0 +1,473 @@
+# The closure gate.
+#
+# DEFERRED IN THE CLOUD, 2026-12-07 - this workflow no longer runs on push or on a pull request.
+#
+# From 16:38Z on 2026-12-07 every run failed with no runner assigned, zero steps executed and no log to read:
+# the account's Actions runners stopped being available to this private repository. That red was not a gate
+# result. It said the job never started, and a red nobody can tell apart from a gate failure is worse than no
+# run at all. The owner's decision is the no-cost path: the accepted gate is the local loop,
+# `python3 scripts/gate-loop.py --repo .`, and this workflow stays here with its history for the day a runner
+# exists (a paid plan, or the repository going public). To restore it, put these triggers back:
+#
+#   on:
+#     push:
+#       branches: [main]
+#     pull_request:
+#     workflow_dispatch:
+#
+# The gate and the compiler live in this repo, in scripts/, because that is where
+# the Action runs. One copy, in the repo that uses it: a workflow that fetches its
+# own tool from another repo breaks the moment the other repo moves, and a workflow
+# that cannot find its script reports success on nothing.
+#
+# The first step proves the scripts are here and import before any result is
+# trusted, and writes their hashes to the job summary, so a green run says which
+# code produced it.
+name: harness
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Runs queue instead of racing. Pushes share one group; a pull request gets its own, so it never
+# displaces a push. cancel-in-progress is false: a run that is regenerating is never killed halfway.
+# (GitHub keeps one pending run per group, so of three pushes in a burst the middle one is cancelled
+# before it starts; the last one regenerates against the final tree, which is the one that matters.)
+concurrency:
+  group: ${{ github.event_name == 'push' && 'estate-regen' || format('estate-regen-pr-{0}', github.run_id) }}
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the gate is here before trusting any result
+        id: gate_01
+        continue-on-error: true
+        run: |
+          set -eu
+          for f in scripts/zt_harness.py scripts/zt_gate.py scripts/zt_prove.py scripts/zt_validate.py scripts/zt_trace.py scripts/zt_evidence.py scripts/zt_dupe.py \
+                   scripts/index_lint.py scripts/secret_scan.py scripts/secret_scan_allow.txt scripts/secret_scan_history_allow.txt scripts/gen_start_here.py \
+                   scripts/scope_timeline.py scripts/dupe_gate.py scripts/zt_bind.py scripts/conflict_scan.py \
+                   scripts/knowledge_join.py scripts/knowledge-join-gate.py scripts/gate-loop.py \
+                   scripts/lane-register-join.py scripts/push.py scripts/knowledge-lint.py scripts/knowledge-wiring.py; do
+            if [ ! -s "$f" ]; then
+              echo "::error::$f is missing or empty. Nothing was gated, so this run must not be green."
+              exit 1
+            fi
+          done
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import zt_harness, zt_gate, zt_dupe" \
+            || { echo "::error::the gate does not import; refusing to report a result from code that cannot run"; exit 1; }
+          test -f programmes/_INDEX.md \
+            || { echo "::error::programmes/_INDEX.md is missing; the gate would read no index and every row would look unindexed"; exit 1; }
+          {
+            echo "### harness"
+            echo ""
+            echo '```'
+            sha256sum scripts/zt_*.py
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # A shifted claim row used to parse into a different claim, and a blank anomaly row
+      # used to disappear. Both are red now, and this is the test that keeps them red.
+      - name: Refuse a claim or anomaly row the compiler cannot read
+        id: gate_02
+        continue-on-error: true
+        run: python3 scripts/zt_harness.py selftest
+
+      - name: Refuse a credential in a tracked file or in the history
+        id: gate_03
+        continue-on-error: true
+        run: python3 scripts/secret_scan.py --repo . --history
+
+      # A rebase that stopped on _knowledge/README.md was resolved in the working copy, never
+      # continued, and the next `git add -A` committed the unresolved markers into main. Nothing
+      # failed, because a `<<<<<<<` line is ordinary text to every other script here. This runs
+      # before anything reads the tree: a marker anywhere in a tracked file is a defect in the
+      # document itself, not in whatever reads it later. The second half of the check (a rebase,
+      # merge or cherry-pick in flight) is a no-op on a fresh CI checkout and is there for the
+      # run before the push.
+      - name: Refuse a conflict marker anywhere in the tree
+        id: gate_04
+        continue-on-error: true
+        run: python3 scripts/conflict_scan.py --repo .
+
+      # A KNOWLEDGE status claim that disagrees with the LIFECYCLE row it cites sends a lane to a dead end that is
+      # not dead; row 3 went on reading "measured dead" after row 60 had measured the opposite. The wrapper covers
+      # every programme holding both tables and names the ones that hold a KNOWLEDGE.md and no LIFECYCLE.md.
+      - name: Join KNOWLEDGE's status claims onto the rows they cite
+        id: gate_05
+        continue-on-error: true
+        run: python3 scripts/knowledge-join-gate.py --repo .
+
+      # A lane file that calls an item blocked or open after the register closed it sends the next lane to a dead end;
+      # five of those in one day. It works on codes, not on prose, and a code it cannot resolve is debt, not a failure.
+      - name: Refuse a lane file that claims live an item the register closes
+        id: gate_06
+        continue-on-error: true
+        run: python3 scripts/lane-register-join.py --repo .
+
+      - name: Refuse an index row that is not a state
+        id: gate_07
+        continue-on-error: true
+        run: python3 scripts/index_lint.py --repo .
+
+      # The anchor gate reads every Shape cell under _knowledge/ and refuses a fragment that is not verbatim in its capture.
+      # It existed and nothing invoked it, so the heavy half of the library was gated by habit alone.
+      - name: Refuse an anchor that does not resolve
+        id: gate_08
+        continue-on-error: true
+        run: python3 scripts/knowledge-lint.py --repo . --gate
+
+      # The wiring gate: every entry point names the index, every target pipeline cites the class it needs, the index and the
+      # directory agree, every id resolves, every count in README is a recount. A dropped pointer is a red step, not a silence.
+      - name: Refuse a knowledge tree that is not wired
+        id: gate_09
+        continue-on-error: true
+        run: python3 scripts/knowledge-wiring.py --repo .
+
+      - name: Every gate refuses a seeded defect
+        id: gate_10
+        continue-on-error: true
+        run: |
+          # A gate nobody has seen refuse anything is a gate whose green means nothing. The measure is
+          # seeded defects refused over seeded defects planted; gates with no case yet are printed as
+          # uncovered rather than counted as passing.
+          #
+          # This step measures, it does not colour the job. When it exited with the tally, every step
+          # after it was skipped and a run reported 11 steps and a red tick (run 48171853976, 2026-12-09),
+          # which hid steps 12-24 entirely. The last step in this file reads selftest_exit and fails the
+          # job there, after every other step has run and reported.
+          set -u
+          set +e
+          python3 scripts/zt_selftest.py --repo . | tee /tmp/selftest.log
+          rc=${PIPESTATUS[0]}
+          {
+            echo "### gate self-test"
+            echo ""
+            echo '```'
+            cat /tmp/selftest.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "selftest_exit=$rc" >> "$GITHUB_ENV"
+          exit 0
+      - name: The recording proxy forwards a request body
+        id: gate_11
+        continue-on-error: true
+        run: python3 scripts/zt_trace_selftest.py
+      - name: Rules index in step with the headings
+        id: gate_12
+        continue-on-error: true
+        run: python3 scripts/rules_index.py --repo . --check
+
+      # ORDER MATTERS, and it cost the whole estate a red build on 2026-12-06.
+      #
+      # Regeneration runs BEFORE the stale-index check, because the check reads the file the
+      # regeneration writes. With the check first, any push that added a markdown file went red,
+      # and the step that would have fixed it was skipped because the check had already failed.
+      # A check that can skip its own remedy is not a check, it is a deadlock.
+      # The review beside a draft is a document he reads, never a gate, so this step reports
+      # rather than refuses: a candidate with no REVIEW.md is listed and the build stays green.
+      - name: List the candidates with no review beside them
+        id: gate_13
+        continue-on-error: true
+        run: python3 scripts/zt_review.py --repo . --report
+
+      # The measure, refreshed every run and committed with the regenerated outputs, so the
+      # day's delta carries the three numbers whether they are good or bad.
+      - name: Measure chains resolved, conversion and accepted over submitted
+        id: gate_14
+        continue-on-error: true
+        run: python3 scripts/zt_measure.py --repo . --write
+
+      # Rule 61. An attempt has to name the SYSTEM-MAP row it attacks and the KNOWLEDGE
+      # primitive it uses. A refusal is not a red build: it is a signal about the map, so it
+      # lands in _shared/BINDING-LOG.md grouped by reason and by the citation that was cited
+      # and could not be found, with the nearest existing row as the next action. This runs
+      # before the regeneration so the same commit carries the log.
+      - name: Bind every attempt to a map row and a primitive
+        id: gate_15
+        continue-on-error: true
+        # --write refreshes BINDING-LOG; --strict is what lets the step refuse an unbound attempt.
+        # Without it this step could not say no, which is the second gate in one day that could not.
+        run: python3 scripts/zt_bind.py --repo . --write --strict --prove
+
+      - name: Regenerate the estate
+        id: gate_16
+        continue-on-error: true
+        run: |
+          # GitHub runs every run: block as `bash -e`, so a non-zero command aborts the step
+          # before the next line can look at its exit code. That is exactly what made this
+          # step red instead of deferring: `python3 scripts/zt_gate.py --write` returned 1 for
+          # a blocked candidate, -e killed the step, and the commit never ran. Any command
+          # whose exit code is inspected needs `set +e` around it. This is the whole bug.
+          set -u
+          set +e
+          python3 scripts/gen_start_here.py --repo . --write
+          gen_rc=$?
+          if [ "$gen_rc" -ne 0 ]; then
+            echo "::error::the document index generator failed (exit $gen_rc)"
+            exit "$gen_rc"
+          fi
+          # The gate both writes the outputs and fails the run when a candidate is blocked.
+          # A blocked candidate must not stop the estate's outputs from being committed, so a
+          # verdict of 1 is recorded here and enforced in the last step, after the commit. A
+          # crash (anything above 1) is still fatal immediately: that is broken code, not a
+          # verdict, and committing outputs from a gate that crashed is worse than not
+          # committing at all.
+          python3 scripts/zt_gate.py --repo . --write > /tmp/gate.log 2>&1
+          rc=$?
+          cat /tmp/gate.log
+          {
+            echo "### gate"
+            echo ""
+            echo '```'
+            cat /tmp/gate.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" -gt 1 ]; then
+            echo "::error::the gate crashed (exit $rc). Nothing below this line is trusted."
+            exit "$rc"
+          fi
+          if [ "$rc" -eq 1 ]; then
+            echo "::warning::the gate is holding at least one candidate. The outputs still commit, and the run goes red in the final step."
+          fi
+          set -e
+
+      # Now that the index has been regenerated, this is a tripwire rather than a trap: it can
+      # only fail if the regeneration step above did not actually write the file.
+      - name: Refuse a stale document index
+        id: gate_17
+        continue-on-error: true
+        run: python3 scripts/gen_start_here.py --repo . --check
+
+      # WHY THIS STEP RESETS TO ORIGIN INSTEAD OF REBASING (2026-12-06, six runs read in full).
+      #
+      # Every run regenerates the same derived files (LEDGER.json, LANE-BRIEF.md, EXHAUSTION.md for
+      # every programme, plus START-HERE.md). When two pushes landed seconds apart, run B's local
+      # regeneration commit was replayed onto run A's, which had already changed the same lines, and
+      # `git pull --rebase` stopped with a content conflict in every generated file: "could not
+      # rebase onto origin/main". A regeneration commit is not work worth replaying. It is a pure
+      # function of the tree, so when origin has moved the right move is to throw the local commit
+      # away, take origin's tip, and regenerate against it. Nothing is lost: the outputs describe
+      # whatever the tree is at the moment they are written.
+      #
+      # The `estate-regen` concurrency group at the top of this file makes runs queue instead of
+      # racing, which removes most of the contention. The reset below covers what is left (a
+      # commit from outside this workflow, for example the scheduled fetch job).
+      - name: Commit the regenerated outputs
+        id: gate_18
+        continue-on-error: true
+        # `always()` so a red gate earlier in the job still lets the outputs commit; the trigger
+        # test is the only other condition. A step cannot read its own outcome, so the previous
+        # `steps.gate_18.outcome == 'success'` was always the empty string and this step could
+        # never run on any trigger. Removed 2026-12-13 by the workflow audit (lane B).
+        if: always() && github.event_name == 'push'
+        run: |
+          set -u
+          git config user.name  "zt-harness"
+          git config user.email "harness@users.noreply.github.com"
+          branch="${GITHUB_REF_NAME:-main}"
+          for attempt in 1 2 3 4; do
+            git fetch origin "$branch"
+            git reset --hard "origin/$branch"
+            set +e
+            python3 scripts/gen_start_here.py --repo . --write
+            gen_rc=$?
+            python3 scripts/zt_gate.py --repo . --write > /tmp/gate-commit.log 2>&1
+            rc=$?
+            set -e
+            if [ "$gen_rc" -ne 0 ]; then
+              echo "::error::the document index generator failed (exit $gen_rc)"
+              exit "$gen_rc"
+            fi
+            if [ "$rc" -gt 1 ]; then
+              cat /tmp/gate-commit.log
+              echo "::error::the gate crashed (exit $rc) while regenerating; nothing is committed"
+              exit "$rc"
+            fi
+            git add -A programmes _shared/START-HERE.md
+            if git diff --cached --quiet; then
+              echo "outputs unchanged against origin/$branch"
+              exit 0
+            fi
+            git commit -m "harness: regenerate ledger, brief and exhaustion verdict"
+            if git push origin "HEAD:$branch"; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; origin moved, discarding this commit and regenerating"
+            sleep $((attempt * 3))
+          done
+          echo "::error::push still rejected after 4 attempts; the gate passed but the outputs are not committed"
+          exit 1
+
+      # THE DUPLICATE GATE RUNS LAST, ON PURPOSE.
+      #
+      # It fails closed: a candidate that is DUPLICATE or UNKNOWN-CLOSED cannot become a report.
+      # That is a verdict about one candidate, and it used to run before the commit step, which
+      # meant one blocked row stopped the ledger, the lane brief and the flow pairs from ever
+      # being written. The estate's outputs then went stale while the build went red, and a red
+      # build that is unrelated to your work becomes background noise within a day.
+      #
+      # So: outputs are written and committed first, then this step re-reads the tree and fails
+      # the run if a candidate is blocked. The guard keeps its veto over the report. It does not
+      # get a veto over the estate's ability to describe itself.
+
+      # A FILING IS A CLAIM THAT A BUG IS REAL, and until this step existed nothing
+      # checked it. `ahead.py` reads the row's words; the proof gate existed but no
+      # step ran it, so on 2026-12-07 the estate held five candidate folders and zero
+      # PROOF.json files, and four `ready` rows with nothing behind them.
+      #
+      # It runs after the commit step for the same reason the duplicate gate does:
+      # the estate's outputs still get written, and a missing proof fails the run
+      # instead of freezing the record.
+      - name: Refuse a filing with no proof
+        id: gate_19
+        continue-on-error: true
+        run: python3 scripts/zt_evidence.py --repo .
+
+      - name: Enforce the duplicate gate
+        id: gate_20
+        continue-on-error: true
+        run: python3 scripts/zt_gate.py --repo .
+
+      - name: Refuse a filing the programme already excludes
+        id: gate_21
+        continue-on-error: true
+        run: python3 scripts/ahead.py --fail-on-stale
+
+      # A filing is the one thing that moves both measures, so a filing is where the fields get
+      # demanded: a row added to the filing record for a programme with no row in
+      # _shared/SCOPE-TIMELINE.md goes red here, not a month later in a report about why the
+      # number cannot be computed. The step reads only; the ledger stays hand-written.
+      - name: Refuse a filing with no scope timeline row
+        id: gate_22
+        continue-on-error: true
+        run: python3 scripts/scope_timeline.py --check
+
+      # Rule 2 of the README as a gate instead of a sentence: no work starts on a candidate before a
+      # documented duplicate check. The unit is the folder, because that is where a check lives and
+      # where a report lives. A route with no public record is not exempt - it carries
+      # DUPECHECK-NA.md with the reason, which is an answer; an absent file is not.
+      - name: Refuse a report with no duplicate check
+        id: gate_23
+        continue-on-error: true
+        run: python3 scripts/dupe_gate.py --check --allow-own-record-gap
+
+      # THE CLAIMS. A claim row in CLAIMS.md carries the command that checks it and no verdict.
+      # record runs each check and appends what it returned to _shared/CHECKS.jsonl; render computes
+      # each state at read time from that log. Staleness is the default: a check that stops running
+      # makes its own row stale with nobody writing anything, which is the failure GATE-STATE.md was.
+      - name: Record every claim's check
+        id: gate_24
+        continue-on-error: true
+        run: |
+          set -u
+          set +e
+          python3 scripts/claim_check.py record --repo .
+          rc=$?
+          echo "claim record exit $rc"
+          exit 0
+
+      - name: Render the claims from the log
+        id: gate_25
+        continue-on-error: true
+        run: |
+          set -u
+          set +e
+          python3 scripts/claim_check.py render --repo . > /tmp/claims.md
+          rc=$?
+          cat /tmp/claims.md
+          {
+            echo "### claims"
+            echo ""
+            cat /tmp/claims.md
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "render_exit=$rc" >> "$GITHUB_ENV"
+          exit 0
+
+      - name: Red when a gate failed its seeded defect
+        if: always()
+        run: |
+          if [ "${selftest_exit:-1}" != "0" ]; then
+            echo "::error::the gate self-test did not refuse every planted defect; the tally is in the job summary and every step above has now run"
+            exit 1
+          fi
+          echo "every planted defect was refused"
+
+      # THE SHAPE GATE. Run 48171853976 reported 11 steps and a red tick, and run 48184468372
+      # reported 18 and a red tick: one refusing gate took every step after it with it, so the
+      # run never said anything about the steps it skipped. A gate set that can hide two thirds
+      # of itself is not a measurement. Every gate step above carries `continue-on-error: true`
+      # and an id, so each one runs and records its own outcome, and this last step turns the job
+      # red if any of them did not pass. The reds stay red; they stop hiding the rest.
+      - name: Red when any step above did not pass
+        if: always()
+        run: |
+          set -u
+          failed=""
+          ran=0
+          while IFS='|' read -r id name outcome; do
+            [ -z "$id" ] && continue
+            ran=$((ran + 1))
+            # A designed skip is not a step that never ran. gate_18 only commits on a push, so on a
+            # dispatch it says so in words: a reader must never have to tell the two apart again.
+            shown="$outcome"
+            [ "$outcome" = "skipped" ] && shown="not applicable on this trigger"
+            printf '%-10s %-32s %s\n' "$id" "$shown" "$name"
+            case "$outcome" in
+              success|skipped) ;;
+              *) failed="$failed $id($outcome)" ;;
+            esac
+          done <<'OUT'
+          gate_01|Prove the gate is here before trusting any result|${{ steps.gate_01.outcome }}
+          gate_02|Refuse a claim or anomaly row the compiler cannot read|${{ steps.gate_02.outcome }}
+          gate_03|Refuse a credential in a tracked file|${{ steps.gate_03.outcome }}
+          gate_04|Refuse a conflict marker anywhere in the tree|${{ steps.gate_04.outcome }}
+          gate_05|Join KNOWLEDGE's status claims onto the rows they cite|${{ steps.gate_05.outcome }}
+          gate_06|Refuse a lane file that claims live an item the register closes|${{ steps.gate_06.outcome }}
+          gate_07|Refuse an index row that is not a state|${{ steps.gate_07.outcome }}
+          gate_08|Refuse an anchor that does not resolve|${{ steps.gate_08.outcome }}
+          gate_09|Refuse a knowledge tree that is not wired|${{ steps.gate_09.outcome }}
+          gate_10|Every gate refuses a seeded defect|${{ steps.gate_10.outcome }}
+          gate_11|The recording proxy forwards a request body|${{ steps.gate_11.outcome }}
+          gate_12|Rules index in step with the headings|${{ steps.gate_12.outcome }}
+          gate_13|List the candidates with no review beside them|${{ steps.gate_13.outcome }}
+          gate_14|Measure chains resolved, conversion and accepted over submitted|${{ steps.gate_14.outcome }}
+          gate_15|Bind every attempt to a map row and a primitive|${{ steps.gate_15.outcome }}
+          gate_16|Regenerate the estate|${{ steps.gate_16.outcome }}
+          gate_17|Refuse a stale document index|${{ steps.gate_17.outcome }}
+          gate_18|Commit the regenerated outputs|${{ steps.gate_18.outcome }}
+          gate_19|Refuse a filing with no proof|${{ steps.gate_19.outcome }}
+          gate_20|Enforce the duplicate gate|${{ steps.gate_20.outcome }}
+          gate_21|Refuse a filing the programme already excludes|${{ steps.gate_21.outcome }}
+          gate_22|Refuse a filing with no scope timeline row|${{ steps.gate_22.outcome }}
+          gate_23|Refuse a report with no duplicate check|${{ steps.gate_23.outcome }}
+          gate_24|Record every claim's check|${{ steps.gate_24.outcome }}
+          gate_25|Render the claims from the log|${{ steps.gate_25.outcome }}
+          OUT
+          echo ""
+          echo "gate steps that ran and reported: $ran"
+          echo "selftest_exit=${selftest_exit:-unset}"
+          echo "render_exit=${render_exit:-unset}"
+          if [ "${render_exit:-1}" != "0" ]; then
+            failed="$failed claims(render_exit=${render_exit:-unset})"
+          fi
+          if [ -n "$failed" ]; then
+            echo "::error::gate steps that did not pass:$failed"
+            exit 1
+          fi
+          echo "every gate step above ran and passed"
+

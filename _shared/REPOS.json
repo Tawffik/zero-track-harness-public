@@ -1,0 +1,133 @@
+{
+ "what": "Every repository a lane pushes to, with the local checkout this box can see. A repo with no checkout here is UNKNOWN, never clean: rule 6, GitHub is never behind this chat. Each row also names the route its work takes: push (our token can write there, and the probe that showed it), routing (a lane sends its files to someone who commits them), or redirect (not ours to push to, so the work lands in the repo named). A row with none of the three is a defect scripts/repo-sync.py --check names.",
+ "generated_by": "hand-written 2026-12-12, and the list of repos is the ones tonight's commits and reports name",
+ "repos": [
+  {
+   "full_name": "Tawffik/bounty-targets",
+   "local_path": "/home/sandbox/estate/bounty-targets",
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/BugBountyCI",
+   "local_path": "/home/sandbox/estate/BugBountyCI",
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 08:38 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/zero-track-harness",
+   "local_path": "/home/sandbox/estate/zero-track-harness",
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/hunt-method-layer",
+   "local_path": "/home/sandbox/estate/hunt-method-layer",
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/room",
+   "local_path": null,
+   "branch": "host",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/project-brain",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/security-research-agent",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/Agentic-Bug-Hunter",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/ARTEX-original-version",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "public",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/hunter-runner",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "Tawffik/ds-lifecycle-2026",
+   "local_path": null,
+   "branch": "main",
+   "route": "push",
+   "route_probe": "push --dry-run HEAD:refs/heads/zt-route-probe from a box holding the token helper: rc 0, 2026-12-12 06:26 EET",
+   "visibility": "private",
+   "visibility_read_at": "2026-12-12 09:09 EET, tools github list-repos --limit 100"
+  },
+  {
+   "full_name": "awarexone/Agentic-Bug-Hunter",
+   "local_path": null,
+   "branch": "main",
+   "route": "redirect",
+   "route_target": "Tawffik/Agentic-Bug-Hunter",
+   "route_probe": "push refused: remote: Permission to awarexone/Agentic-Bug-Hunter.git denied to Tawffik (403), 2026-12-12 06:22 EET",
+   "visibility": "unknown: not in the 89 repos this account can list"
+  }
+ ],
+ "endpoints": [
+  {
+   "name": "room health",
+   "url": "https://room-heks.onrender.com/healthz",
+   "expect": 200,
+   "expect_body": "ok"
+  },
+  {
+   "name": "room roster",
+   "url": "https://room-heks.onrender.com/api/roster",
+   "expect": 401
+  },
+  {
+   "name": "room state (the one that hung)",
+   "url": "https://room-heks.onrender.com/api/state?room=decision",
+   "expect": 401
+  }
+ ],
+ "endpoints_note": "The room requires a credential on the roster and the state route, so 401 is the expected answer without one: a 200 there would mean the route stopped asking, and a hang or a 5xx is the outage measured at 03:11-03:13. The check fails on anything that is not the expected answer."
+}

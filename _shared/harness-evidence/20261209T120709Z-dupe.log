@@ -1,0 +1,15 @@
+$ /usr/bin/python3 scripts/dupe_gate.py --check --allow-own-record-gap
+# exit 0 in 0.04s
+
+## stdout
+::warning::programmes/wordpress-plugins/findings/spectra-blocks-search-posts-by-block: DUPECHECK.md answers the disclosed column and not our own record
+::warning::programmes/mattermost/reports/finding-5-patch-bypasses-admin-only-edit: DUPECHECK.md answers the disclosed column and not our own record
+::warning::programmes/mattermost/reports/finding-6-broadcast-removal-unchecked: DUPECHECK.md answers the disclosed column and not our own record
+dupe-gate: 12 candidate folder(s) with a report; 3 DUPECHECK.md file(s) answer the disclosed column and not our own record (listed above), so those do not yet answer both columns
+dupe-gate: 3 row(s) carry no report path to check (listed below)
+  uncheckable: S-013: file cell says 'file unknown', so there is no report to check
+  uncheckable: S-014: file cell says 'file unknown', so there is no report to check
+  uncheckable: S-015: file cell says 'file unknown', so there is no report to check
+
+## stderr
+

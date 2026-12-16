@@ -1,0 +1,18 @@
+$ /usr/bin/python3 scripts/zt_triage.py --repo . --run-id 20261209T022812Z
+# exit 0 in 0.04s
+
+## stdout
+stage: intake: programmes/*/subdomains.txt + endpoints.txt
+stage: join: 104 of 2422 fetched hosts matched scope.md
+stage: join: mattermost contributed 0 of 888 fetched hosts (platform 1, out of scope 1, not named in scope.md 886)
+stage: join: vercel contributed 0 of 179 fetched hosts (platform 0, out of scope 0, not named in scope.md 179)
+stage: dedupe: 104 of 104 matches were already in the queue, 0 new
+stage: queue: 0 gated rows written to submissions/_QUEUE-TRIAGE.md
+stage: claims: 0 lane claim(s) copied into submissions/_QUEUE.md as ready
+stage: cve: _shared/CVE-LEDGER.md read, 60 advisories
+stage: seal: _shared/loop-evidence/20261209T022812Z.json sha256:d66a32abc5446a05
+stage: log: one row appended to _shared/LOOP-LOG.md
+loop 20261209T022812Z: 2422 fetched, 104 matched, 104 already queued, 0 written, sealed _shared/loop-evidence/20261209T022812Z.json
+
+## stderr
+

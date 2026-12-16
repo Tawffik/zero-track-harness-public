@@ -1,0 +1,8 @@
+$ /usr/bin/python3 scripts/zt_cve.py --repo . --run-id 20261209T204141Z
+# exit 2 in 0.06s
+
+## stdout
+::error::the credential route /tmp/askpass.sh gave no token: the helper /tmp/askpass.sh printed no password= line; refusing to fall back to the anonymous budget
+
+## stderr
+

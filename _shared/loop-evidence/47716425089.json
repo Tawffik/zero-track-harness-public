@@ -1,0 +1,36 @@
+{
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "550c81f892c195131b40faf530046a689ee9d16de8e441c3a6d0278446861777",
+  "finished": "2026-12-06T23:28:49Z",
+  "hosts_read": 14,
+  "mode": "live",
+  "prev_sha256": "8b4f58dd44b455d3d76259d24b09f62796c4034ea63464f4496ad6ea47c5e130",
+  "queue_sha256": "c0fea49b8a3d9460622ab1398aa74ddf05f210facdfdb3ede9c39f2b9e1c4422",
+  "rows": [
+    "| TRI-002 | aiven | aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-003 | aiven | aivencloud.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-004 | aiven | api.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-005 | aiven | aquarium.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-006 | aiven | bugcrowd.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-007 | aiven | console.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-008 | aiven | help.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-009 | aiven | regatta.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-010 | aiven | uptime.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-011 | aiven | video.aiven.io | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 8 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-012 | gitlab | gitlab.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 10 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-013 | mattermost | bugcrowd.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 6 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-014 | superdrug | ccs.superdrug.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 22 clauses, none matched: the fetch reads no content) |  |",
+    "| TRI-015 | superdrug | superdrug.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane (register holds 22 clauses, none matched: the fetch reads no content) |  |"
+  ],
+  "rows_written": 14,
+  "run_id": "47716425089",
+  "seal_sha256": "3c74519f97defdf2d789ec9e5ee4cd3f9ef791a7c5f7c4e0c40573f43cf7b298",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 14 candidate hosts against scope.md",
+    "queue: 14 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-06T23:28:49Z"
+}

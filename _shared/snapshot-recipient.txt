@@ -1,0 +1,3 @@
+# The age recipient (public half) for the weekly snapshot. It can only encrypt, so committing it is safe.
+# The identity (private half) is in the owner's vault and with him. Generated 2026-12-06.
+age1j0z925j03k7vd8dmth6ecuth4n2swfdsvt8f7sc6hfjxsx6wnq2sus70dy

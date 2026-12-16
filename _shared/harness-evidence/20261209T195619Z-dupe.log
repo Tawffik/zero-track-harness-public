@@ -1,0 +1,13 @@
+$ /usr/bin/python3 scripts/dupe_gate.py --check --allow-own-record-gap
+# exit 2 in 0.04s
+
+## stdout
+::warning::programmes/wordpress-plugins/findings/spectra-blocks-search-posts-by-block: DUPECHECK.md answers the disclosed column and not our own record
+::warning::programmes/mattermost/reports/finding-5-patch-bypasses-admin-only-edit: DUPECHECK.md answers the disclosed column and not our own record
+::warning::programmes/mattermost/reports/finding-6-broadcast-removal-unchecked: DUPECHECK.md answers the disclosed column and not our own record
+dupe-gate: 12 candidate folder(s) with a report; 3 DUPECHECK.md file(s) answer the disclosed column and not our own record (listed above), so those do not yet answer both columns
+  uncheckable: S-015: file cell points at submissions/S-015-ABSENT.md, which is a declared absence, not a report: no report, no evidence and no write-up for ASWATSON-M9P25ZSJ exists in this estate, and nothing held here can be turned into one.
+dupe-gate: 1 row(s) carry no report path to check - S-015 - so this check is not complete
+
+## stderr
+

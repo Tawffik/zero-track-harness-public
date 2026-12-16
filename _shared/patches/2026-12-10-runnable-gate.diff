@@ -1,0 +1,87 @@
+--- a/scripts/target-methodology.py
++++ b/scripts/target-methodology.py
+@@ -334,6 +334,18 @@
+     out.append("`scripts/target-methodology.py` from the profile, and a step it cannot emit with its `kill:` and its")
+     out.append("`outcomes:` is a step this generator refuses rather than writes.\n")
+     out.append("**Work type:** %s (%s)\n" % (prof.get("type", "UNMEASURED"), prof.get("type_source", "no source named")))
++    kinds = [resolve_ground_kind(s)[0] for s in steps]
++    unstated = kinds.count(GROUND_UNSTATED)
++    static = kinds.count("static reading")
++    if unstated:
++        out.append("**Runnable:** no - %d of %d step(s) carry no `ground_kind`; a plan is not runnable while a step rests "
++                   "on nothing.\n" % (unstated, len(steps)))
++    elif static:
++        out.append("**Runnable:** yes, with %d of %d step(s) on a static reading - nothing on those has been seen by "
++                   "anybody.\n" % (static, len(steps)))
++    else:
++        out.append("**Runnable:** yes - %d of %d step(s) name a ground kind, and none of them is a static reading.\n"
++                   % (len(steps), len(steps)))
+     out.append("## 1. The one control, and what it decides\n")
+     out.append(prof.get("control") or "**UNMEASURED** - the profile names no control, so the steps below are unordered.")
+     out.append("")
+@@ -521,7 +533,9 @@
+ 
+ def check_plan_file(path, rel):
+     problems = []
+-    for blk in blocks(read(path)):
++    text = read(path)
++    claims_runnable = re.search(r"\*\*Runnable:\*\*\s*yes", text) is not None
++    for blk in blocks(text):
+         head = blk[0]
+         m = STEP_RE.match(head)
+         body = "\n".join(blk)
+@@ -530,6 +544,12 @@
+             problems.append("%s: step %s carries no `kill:` line - R1" % (rel, num))
+         if not re.search(r"`outcomes:`\s*\S", body):
+             problems.append("%s: step %s carries no `outcomes:` line - R1" % (rel, num))
++        if claims_runnable:
++            if not re.search(r"`ground_kind:`\s*\S", body):
++                problems.append("%s: step %s carries no `ground_kind:` line while the header claims Runnable: yes - R3"
++                                % (rel, num))
++            elif re.search(r"`ground_kind:`\s*unstated", body):
++                problems.append("%s: step %s is unstated while the header claims Runnable: yes - R3" % (rel, num))
+     return problems
+ 
+ 
+@@ -562,9 +582,16 @@
+         tot += total
+         for k, v in counts.items():
+             agg[k] = agg.get(k, 0) + v
+-        lines.append("evidence %s: %d of %d step(s) rest on a static reading; %d carry no ground_kind "
++        hdr = read(path)
++        if re.search(r"\*\*Runnable:\*\*\s*yes", hdr):
++            state = "yes"
++        elif re.search(r"\*\*Runnable:\*\*\s*no", hdr):
++            state = "no"
++        else:
++            state = "unknown"
++        lines.append("evidence %s: runnable %s; %d of %d step(s) rest on a static reading; %d carry no ground_kind "
+                      "(response %d, record %d, published case %d, static reading %d)" % (
+-                         os.path.relpath(path, root), counts.get("static reading", 0), total,
++                         os.path.relpath(path, root), state, counts.get("static reading", 0), total,
+                          counts.get(GROUND_UNSTATED, 0), counts.get("response", 0), counts.get("record", 0),
+                          counts.get("published case", 0), counts.get("static reading", 0)))
+     if plans > 1:
+@@ -724,6 +751,22 @@
+             ok = False; print("PROVE FAILED: a step with no ground_kind resolved to %r" % kind)
+         else:
+             print("prove R3 (unstated): a step that does not say what its ground is counts as nothing")
++        # R3 gate side: a header that claims runnable over a step with no ground_kind
++        with open(os.path.join(d, "PLAN.md"), "w", encoding="utf-8") as fh:
++            fh.write("**Runnable:** yes - every step names a kind\n\n- [ ] **Step 1 - a step.** `lane:` x\n  `kill:` k\n  `outcomes:` a; b\n")
++        probs = check_plan_file(os.path.join(d, "PLAN.md"), "programmes/x/PLAN.md")
++        if not probs:
++            ok = False; print("PROVE FAILED: a plan claiming Runnable: yes over an unstated step passed --check")
++        else:
++            print("prove R3 (runnable gate): refused -", probs[0])
++        # and the same plan with the kind named passes
++        with open(os.path.join(d, "PLAN.md"), "w", encoding="utf-8") as fh:
++            fh.write("**Runnable:** yes - every step names a kind\n\n- [ ] **Step 1 - a step.** `lane:` x\n  `kill:` k\n  `ground_kind:` record\n  `outcomes:` a; b\n")
++        probs = check_plan_file(os.path.join(d, "PLAN.md"), "programmes/x/PLAN.md")
++        if probs:
++            ok = False; print("PROVE FAILED: a plan claiming Runnable: yes with a named kind was refused -", probs)
++        else:
++            print("prove R3 (runnable gate): a step that names its kind passes under Runnable: yes")
+         # the clean case passes both
+         with open(os.path.join(d, "PLAN.md"), "w", encoding="utf-8") as fh:
+             fh.write("- [ ] **Step 1 - a step.** `lane:` x\n  `kill:` k\n  `outcomes:` a; b\n")

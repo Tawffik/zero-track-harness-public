@@ -1,0 +1,161 @@
+[2026-11-24 03:26:41.84] Compiling `.`... Done! (9.699903199s)
+Analyzing contract: /workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/FuzzTester.sol:FuzzTester
+[2026-11-24 03:26:54.10] Running slither on `.`... Done! (19.268394612s)
+Loaded 0 transaction sequences from fizz_data/corpus_echidna/reproducers
+Loaded 4 transaction sequences from fizz_data/corpus_echidna/coverage
+[2026-11-24 03:27:13.51] [Worker 0] Starting FuzzerAgent 0
+[2026-11-24 03:27:13.52] [Worker 1] Starting FuzzerAgent 1
+[2026-11-24 03:27:13.96] [Worker 1] Test property_no_unauthorized_mint falsified!
+  Call sequence:
+FuzzTester.safeMint(99399141017953317997025372701898133351883896620788187122522987264130882836506) from: 0x0000000000000000000000000000000000020000 Time delay: 322326 seconds Block delay: 4989
+FuzzTester.safeInitialize() from: 0x0000000000000000000000000000000000030000 Time delay: 67960 seconds Block delay: 4977
+FuzzTester.mintClamped(219643631405250382622) from: 0x0000000000000000000000000000000000010000 Time delay: 322309 seconds Block delay: 5952
+
+[2026-11-24 03:27:13.96] [Worker 0] Test property_no_unauthorized_mint falsified!
+  Call sequence:
+FuzzTester.safeMint(63438849163766375272124998704664582418179986737222345983562691882766030928826) Time delay: 440097 seconds Block delay: 42595
+FuzzTester.mintClamped(78467737908354890246517432150757049515847503959700132659738787258874183269241) Time delay: 18 seconds Block delay: 32147
+
+[2026-11-24 03:27:13.96]  Saved reproducer to fizz_data/corpus_echidna/reproducers-unshrunk/5490254710996927371.txt
+[2026-11-24 03:27:13.96] [Worker 1] Test property_vault_ledger_conservation falsified!
+  Call sequence:
+FuzzTester.safeMint(99399141017953317997025372701898133351883896620788187122522987264130882836506) from: 0x0000000000000000000000000000000000020000 Time delay: 322326 seconds Block delay: 4989
+FuzzTester.safeInitialize() from: 0x0000000000000000000000000000000000030000 Time delay: 67960 seconds Block delay: 4977
+FuzzTester.mintClamped(219643631405250382622) from: 0x0000000000000000000000000000000000010000 Time delay: 322309 seconds Block delay: 5952
+
+[2026-11-24 03:27:13.97]  Saved reproducer to fizz_data/corpus_echidna/reproducers-unshrunk/1758519543350188296.txt
+[2026-11-24 03:27:13.97] [Worker 1] Test property_no_unauthorized_owner_change falsified!
+  Call sequence:
+FuzzTester.safeMint(99399141017953317997025372701898133351883896620788187122522987264130882836506) from: 0x0000000000000000000000000000000000020000 Time delay: 322326 seconds Block delay: 4989
+FuzzTester.safeInitialize() from: 0x0000000000000000000000000000000000030000 Time delay: 67960 seconds Block delay: 4977
+FuzzTester.mintClamped(219643631405250382622) from: 0x0000000000000000000000000000000000010000 Time delay: 322309 seconds Block delay: 5952
+FuzzTester.safeMint(12960113809864740694468113956798906011161013275221772683257120637917726402002) from: 0x0000000000000000000000000000000000030000 Time delay: 322330 seconds Block delay: 7
+FuzzTester.initializeByActor() from: 0x0000000000000000000000000000000000020000 Time delay: 478623 seconds Block delay: 4963
+
+[2026-11-24 03:27:13.98]  Saved reproducer to fizz_data/corpus_echidna/reproducers-unshrunk/6823826877978272202.txt
+[2026-11-24 03:27:14.57] [Worker 1] New coverage: 5493 instr, 4 contracts, 1 seqs in corpus (depositClamped)
+[2026-11-24 03:27:14.60] [Worker 0] New coverage: 5493 instr, 4 contracts, 2 seqs in corpus (setCurrentActor)
+[2026-11-24 03:27:14.61] [Worker 1] Sequence replayed from corpus file 3126992339442909494.txt (1/2)
+[2026-11-24 03:27:14.61] [Worker 0] Sequence replayed from corpus file 4158241274282488254.txt (1/2)
+[2026-11-24 03:27:14.92] [Worker 1] New coverage: 5581 instr, 4 contracts, 3 seqs in corpus (safeSetOwner)
+[2026-11-24 03:27:14.93] [Worker 1] Sequence replayed from corpus file 5319238261622740975.txt (2/2)
+[2026-11-24 03:27:14.95] [Worker 0] New coverage: 5584 instr, 4 contracts, 4 seqs in corpus (mintClamped)
+[2026-11-24 03:27:14.96] [Worker 0] Sequence replayed from corpus file 3392812885930397525.txt (2/2)
+[2026-11-24 03:27:16.54] [status] tests: 3/6, fuzzing: 400/50000, values: [], cov: 5584, corpus: 4, shrinking: W0:686/5000(1) W1:611/5000(1), gas/s: 2433034747
+[2026-11-24 03:27:19.55] [status] tests: 3/6, fuzzing: 900/50000, values: [], cov: 5584, corpus: 4, shrinking: W1:2274/5000(1), gas/s: 3166051410
+[2026-11-24 03:27:22.58] [status] tests: 3/6, fuzzing: 1800/50000, values: [], cov: 5584, corpus: 4, shrinking: W1:3679/5000(1), gas/s: 5756882484
+[2026-11-24 03:27:25.60] [status] tests: 3/6, fuzzing: 2800/50000, values: [], cov: 5584, corpus: 4, gas/s: 6132615205
+[2026-11-24 03:27:28.62] [status] tests: 3/6, fuzzing: 4700/50000, values: [], cov: 5584, corpus: 4, gas/s: 11673415817
+[2026-11-24 03:27:31.63] [status] tests: 3/6, fuzzing: 6200/50000, values: [], cov: 5584, corpus: 4, gas/s: 9498192911
+[2026-11-24 03:27:34.63] [status] tests: 3/6, fuzzing: 8000/50000, values: [], cov: 5584, corpus: 4, gas/s: 11173227437
+[2026-11-24 03:27:37.64] [status] tests: 3/6, fuzzing: 9600/50000, values: [], cov: 5584, corpus: 4, gas/s: 10131223416
+[2026-11-24 03:27:40.66] [status] tests: 3/6, fuzzing: 11400/50000, values: [], cov: 5584, corpus: 4, gas/s: 11206498372
+[2026-11-24 03:27:43.67] [status] tests: 3/6, fuzzing: 12700/50000, values: [], cov: 5584, corpus: 4, gas/s: 8032208494
+[2026-11-24 03:27:46.68] [status] tests: 3/6, fuzzing: 14400/50000, values: [], cov: 5584, corpus: 4, gas/s: 10523324847
+[2026-11-24 03:27:49.69] [status] tests: 3/6, fuzzing: 16200/50000, values: [], cov: 5584, corpus: 4, gas/s: 11131653921
+[2026-11-24 03:27:52.70] [status] tests: 3/6, fuzzing: 17900/50000, values: [], cov: 5584, corpus: 4, gas/s: 10473667285
+[2026-11-24 03:27:55.70] [status] tests: 3/6, fuzzing: 19600/50000, values: [], cov: 5584, corpus: 4, gas/s: 10689543605
+[2026-11-24 03:27:58.73] [status] tests: 3/6, fuzzing: 21400/50000, values: [], cov: 5584, corpus: 4, gas/s: 11098340040
+[2026-11-24 03:28:01.74] [status] tests: 3/6, fuzzing: 23100/50000, values: [], cov: 5584, corpus: 4, gas/s: 10623258748
+[2026-11-24 03:28:04.76] [status] tests: 3/6, fuzzing: 24700/50000, values: [], cov: 5584, corpus: 4, gas/s: 10239084275
+[2026-11-24 03:28:07.79] [status] tests: 3/6, fuzzing: 26300/50000, values: [], cov: 5584, corpus: 4, gas/s: 10098033543
+[2026-11-24 03:28:10.80] [status] tests: 3/6, fuzzing: 28100/50000, values: [], cov: 5584, corpus: 4, gas/s: 11139846745
+[2026-11-24 03:28:13.82] [status] tests: 3/6, fuzzing: 29700/50000, values: [], cov: 5584, corpus: 4, gas/s: 9823749058
+[2026-11-24 03:28:16.82] [status] tests: 3/6, fuzzing: 31500/50000, values: [], cov: 5584, corpus: 4, gas/s: 11331095600
+[2026-11-24 03:28:19.83] [status] tests: 3/6, fuzzing: 33200/50000, values: [], cov: 5584, corpus: 4, gas/s: 10681466679
+[2026-11-24 03:28:22.85] [status] tests: 3/6, fuzzing: 34900/50000, values: [], cov: 5584, corpus: 4, gas/s: 10647989537
+[2026-11-24 03:28:25.87] [status] tests: 3/6, fuzzing: 36600/50000, values: [], cov: 5584, corpus: 4, gas/s: 10523408957
+[2026-11-24 03:28:28.88] [status] tests: 3/6, fuzzing: 38300/50000, values: [], cov: 5584, corpus: 4, gas/s: 10407118137
+[2026-11-24 03:28:31.91] [status] tests: 3/6, fuzzing: 40100/50000, values: [], cov: 5584, corpus: 4, gas/s: 11372642957
+[2026-11-24 03:28:34.93] [status] tests: 3/6, fuzzing: 41600/50000, values: [], cov: 5584, corpus: 4, gas/s: 9182131191
+[2026-11-24 03:28:37.93] [status] tests: 3/6, fuzzing: 43400/50000, values: [], cov: 5584, corpus: 4, gas/s: 11489159773
+[2026-11-24 03:28:40.94] [status] tests: 3/6, fuzzing: 45100/50000, values: [], cov: 5584, corpus: 4, gas/s: 10340341589
+[2026-11-24 03:28:43.96] [status] tests: 3/6, fuzzing: 46700/50000, values: [], cov: 5584, corpus: 4, gas/s: 10206019404
+[2026-11-24 03:28:46.63] [Worker 0] Test limit reached. Stopping.
+[2026-11-24 03:28:46.97] [status] tests: 3/6, fuzzing: 48400/50000, values: [], cov: 5584, corpus: 4, gas/s: 10664773999
+[2026-11-24 03:28:49.95] [Worker 1] Test limit reached. Stopping.
+[2026-11-24 03:28:49.95] [status] tests: 3/6, fuzzing: 50000/50000, values: [], cov: 5584, corpus: 4, gas/s: 10023221171
+property_safe_vault_no_unauthorized_mint: passing
+property_safe_vault_owner_immutable: passing
+property_no_unauthorized_mint: failed!💥  
+  Reason: ErrorRevert
+  Call sequence:
+    FuzzTester.mintClamped(0)
+
+Traces: 
+emit AssertFail(«non-owner minted unbacked balance») (/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/utils/PropertiesAsserts.sol:18)
+
+property_no_unauthorized_owner_change: failed!💥  
+  Reason: ErrorRevert
+  Call sequence:
+    FuzzTester.initializeByActor()
+
+Traces: 
+emit AssertFail(«non-owner changed ownership (setOwner/initialize)») (/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/utils/PropertiesAsserts.sol:18)
+
+property_vault_eth_solvency: passing
+property_vault_ledger_conservation: failed!💥  
+  Reason: ErrorRevert
+  Call sequence:
+    FuzzTester.mintClamped(1)
+
+Traces: 
+call Vault::balanceOf(address)(Actor[Alice]) (/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/Properties.sol:31)
+ └╴← (1)
+call Vault::balanceOf(address)(Actor[Alice]) (/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/Properties.sol:33)
+ └╴← (1)
+emit AssertEqFail(«Invalid: 1!=0, reason: ledger mismatch for actor») (/workspaces/Agentic-Bug-Hunter/tests/benchmark/web3_access_control/test/fizz/utils/PropertiesAsserts.sol:36)
+
+
+Unique instructions: 5584
+Unique codehashes: 4
+Corpus size: 4
+Seed: 2279352785123176613
+Total calls: 50000
+
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 19 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 109 was never reached
+WARNING: assertion at file: test/fizz/utils/PropertiesAsserts.sol starting at line: 37 was never reached
+[2026-11-24 03:28:49.98] Saving test reproducers... Done! (0.002782679s)
+[2026-11-24 03:28:49.99] Saving corpus... Done! (0.000441333s)
+[2026-11-24 03:28:49.99] Saving foundry reproducers... Done! (0.000930811s)
+[2026-11-24 03:28:49.99] Saving coverage... Done! (1.317845152s)

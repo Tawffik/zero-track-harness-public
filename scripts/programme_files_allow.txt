@@ -1,0 +1,42 @@
+# Programmes that owe SCOPE.md, EXCLUSIONS.md or LIFECYCLE.md, and are counted as debt rather than as red.
+#
+# Seeded 2026-12-09 from the tree as it stood when the rule was written, after the external-programmes lane
+# found programmes/perlego/ carrying none of the three. One line per programme: the slug, then the files it
+# owes. programme-files.py reds a line whose file has since been written, so the list cannot become a place
+# where a programme hides.
+
+ably SCOPE.md LIFECYCLE.md
+aiven LIFECYCLE.md
+ankr SCOPE.md LIFECYCLE.md
+aswatson SCOPE.md EXCLUSIONS.md LIFECYCLE.md
+automattic SCOPE.md LIFECYCLE.md
+bitwarden SCOPE.md EXCLUSIONS.md LIFECYCLE.md
+capital SCOPE.md LIFECYCLE.md
+cloudinary SCOPE.md LIFECYCLE.md
+doctolib SCOPE.md LIFECYCLE.md
+gitlab SCOPE.md LIFECYCLE.md
+google-vrp SCOPE.md LIFECYCLE.md
+hookdeck EXCLUSIONS.md
+hubstaff SCOPE.md EXCLUSIONS.md
+iciparisxl SCOPE.md EXCLUSIONS.md
+intigriti SCOPE.md EXCLUSIONS.md LIFECYCLE.md
+make-com SCOPE.md
+marionnaud SCOPE.md EXCLUSIONS.md
+mattermost SCOPE.md LIFECYCLE.md
+mcp-use SCOPE.md LIFECYCLE.md
+okx SCOPE.md LIFECYCLE.md
+perlego SCOPE.md EXCLUSIONS.md LIFECYCLE.md
+rowi SCOPE.md LIFECYCLE.md
+shopify SCOPE.md LIFECYCLE.md
+ssv SCOPE.md LIFECYCLE.md
+temu SCOPE.md LIFECYCLE.md
+theperfumeshop SCOPE.md EXCLUSIONS.md
+tiktok SCOPE.md LIFECYCLE.md
+vercel LIFECYCLE.md
+vinted SCOPE.md EXCLUSIONS.md LIFECYCLE.md
+volkis SCOPE.md LIFECYCLE.md
+wordpress-plugins SCOPE.md LIFECYCLE.md
+# mcp removed 2026-12-09: it was never a programme (its scope page says so in its first line) and the directory
+# moved to programmes/_mcp/ with its negatives log. A line here for a folder that is not a programme is the same
+# defect as a programme with no record: the list stops describing the tree.
+litellm LIFECYCLE.md

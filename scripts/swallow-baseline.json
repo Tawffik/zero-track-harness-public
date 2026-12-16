@@ -1,0 +1,13 @@
+{
+  "what": "guarded swallows known to belong to another lane's file, with the owner and the date it is reviewed. A row whose swallow is gone is a FAILURE in swallow.py, so this list can only shrink. Seven rows came out on 2026-12-10 when Tawffik/BugBountyCI 90decea made each core phase record its failure and added the Phase Failure Gate; the two that remain are the two steps whose owner asked to keep them.",
+  "rows": [
+    {
+      "file": "BugBountyCI/zero-track-hunter.yml",
+      "text": "continue-on-error: true",
+      "count": 2,
+      "owner": "the BugBountyCI lane",
+      "review": "2026-12-16",
+      "why": "two steps in a 5000-line workflow whose owner asked to keep them; main routed those separately on 2026-12-09"
+    }
+  ]
+}

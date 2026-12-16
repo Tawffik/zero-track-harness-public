@@ -1,0 +1,2 @@
+# modules with no HARNESS-STATUS row yet - the debt the gate prints. 2026-12-16.
+

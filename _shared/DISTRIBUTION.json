@@ -1,0 +1,1405 @@
+{
+ "schema": "zt-distribution/1",
+ "generated_at": "2026-12-12T17:15:58+02:00",
+ "landing": {
+  "data": "_shared/DISTRIBUTION.json",
+  "view": "_shared/DISTRIBUTION.md",
+  "reader": "scripts/lanes.py and scripts/agent-table.py read this file; the room page renders the .md"
+ },
+ "sources": {
+  "todos": "tools todos list --json, 57 open item(s), read 2026-12-12T17:15:58+02:00",
+  "lanes": "Tawffik/bounty-targets _shared/AGENT-TASKS.md AT-01..AT-20 and _knowledge/LANES.md, read 2026-12-11T23:14 EET",
+  "stages": "_knowledge/METHOD.md, seven stages S0..S6, read 2026-12-11T23:14 EET",
+  "agents": "tools tasks list --with-cost --json, 15 live agent(s), read 2026-12-12T17:15:58+02:00",
+  "rooms": "Tawffik/room rooms/*.md and lanes/*.md, read 2026-12-11T23:15 EET"
+ },
+ "lanes": [
+  {
+   "lane": "L01",
+   "name": "hunt-zoho",
+   "room": "bounty",
+   "purpose": "one target worked deep, numbers per stage",
+   "estate_row": "AT-20",
+   "agents": [
+    {
+     "agent_id": "agent-01M9KES8DW34WRHF8FR42NMM61",
+     "name": "first real hunt run on Zoho across all rooms",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 0
+  },
+  {
+   "lane": "L02",
+   "name": "bounty-plan-and-depth",
+   "room": "bounty",
+   "purpose": "one reconciled plan and depth on a named target",
+   "estate_row": "AT-13",
+   "agents": [
+    {
+     "agent_id": "agent-01M9KDZDWJZJ3ENJJ08A4ZHK55",
+     "name": "bug bounty final plan",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 3
+  },
+  {
+   "lane": "L03",
+   "name": "scope-s0",
+   "room": "bounty",
+   "purpose": "S0 authorisation: scope read, quoted, dated, per programme",
+   "estate_row": "AT-16",
+   "agents": [],
+   "live": false,
+   "items": 4
+  },
+  {
+   "lane": "L04",
+   "name": "dup-s1",
+   "room": "bounty",
+   "purpose": "S1 duplicate floor: dated search per asset and class",
+   "estate_row": "AT-02",
+   "agents": [],
+   "live": false,
+   "items": 0
+  },
+  {
+   "lane": "L05",
+   "name": "system-map-s4",
+   "room": "bounty",
+   "purpose": "S4 identity and permission map: who reaches what, as whom",
+   "estate_row": "AT-11",
+   "agents": [],
+   "live": false,
+   "items": 1
+  },
+  {
+   "lane": "L06",
+   "name": "chain-s6",
+   "room": "bounty",
+   "purpose": "S6 the chain: one replayable file, the only stage a report is written from",
+   "estate_row": "AT-10",
+   "agents": [],
+   "live": false,
+   "items": 1
+  },
+  {
+   "lane": "L07",
+   "name": "filing-chase",
+   "room": "bounty",
+   "purpose": "filed reports chased to a verdict, one row per submission",
+   "estate_row": "AT-08",
+   "agents": [
+    {
+     "agent_id": "agent-01M9FEH0JG4BEWDG63HKACCNHE",
+     "name": "perlego reply watcher",
+     "model_mode": "fast",
+     "wakes": 0,
+     "subs": 1,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9BPP2E7Q3YZVFNT6S9PZ7DS",
+     "name": "commitments upkeep",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 1,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 7
+  },
+  {
+   "lane": "L08",
+   "name": "economics",
+   "room": "bounty",
+   "purpose": "what a finding pays and what it costs to produce",
+   "estate_row": "AT-08",
+   "agents": [
+    {
+     "agent_id": "agent-01M9C882AMWRTDD46KPDH6SQRQ",
+     "name": "his words: chat to files",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 1
+  },
+  {
+   "lane": "L09",
+   "name": "radar",
+   "room": "bounty",
+   "purpose": "the ranked board of what to hunt next, kept current",
+   "estate_row": "AT-14",
+   "agents": [],
+   "live": false,
+   "items": 1
+  },
+  {
+   "lane": "L10",
+   "name": "harness-gate",
+   "room": "projects",
+   "purpose": "the gate list green, every gate proven by a seeded case",
+   "estate_row": "AT-03",
+   "agents": [],
+   "live": false,
+   "items": 3
+  },
+  {
+   "lane": "L11",
+   "name": "estate-record",
+   "room": "projects",
+   "purpose": "STATE, memory files and the entry point true after a reset",
+   "estate_row": "AT-18",
+   "agents": [
+    {
+     "agent_id": "agent-01M9H45E7NY3V9Q9NTH38BYVWF",
+     "name": "STATE push",
+     "model_mode": "fast",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9KEK2ZNQ5DX89MXD0GM7HWX",
+     "name": "index all 82 repos on the host",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9BPP2E7Q3YZVFNT6S9PZ7DS",
+     "name": "commitments upkeep",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 1,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 5
+  },
+  {
+   "lane": "L12",
+   "name": "room-models",
+   "room": "models",
+   "purpose": "every lane on the strongest model that answers, each proven live",
+   "estate_row": "none",
+   "agents": [
+    {
+     "agent_id": "agent-01M9K1NDRQCJ94E06X029AN8SA",
+     "name": "one screen, all rooms live",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9K2F5P96QABCH219VQ41NPJ",
+     "name": "agents room: every agent live",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9KC69HMXX2WEVBPM49TSSAV",
+     "name": "free uncensored model routes",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9KEF9HBMD192TMCR97E230N",
+     "name": "free model hosting research",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9KD8558W15AVPJCHR1XPNWG",
+     "name": "register free AI providers with his email",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9JYQFVNFBT1J9VKS8709J87",
+     "name": "scribe joins the room",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 3
+  },
+  {
+   "lane": "L13",
+   "name": "content-pipeline",
+   "room": "study",
+   "purpose": "a daily slot that generates, produces and uploads",
+   "estate_row": "none",
+   "agents": [
+    {
+     "agent_id": "agent-01M9K170H28SZMSCMS8C56X323",
+     "name": "render the arabic piece for real",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    },
+    {
+     "agent_id": "agent-01M9KCWP1KSPJ8TBRBXQACEWB1",
+     "name": "instagram reel: assess and file",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 3
+  },
+  {
+   "lane": "L14",
+   "name": "web2-income",
+   "room": "projects",
+   "purpose": "the second income path and the artefacts employers read",
+   "estate_row": "none",
+   "agents": [],
+   "live": false,
+   "items": 4
+  },
+  {
+   "lane": "L15",
+   "name": "study",
+   "room": "study",
+   "purpose": "material he can actually study and defend",
+   "estate_row": "none",
+   "agents": [
+    {
+     "agent_id": "agent-01M9K3ST5MK62HQRCFVPDR16FP",
+     "name": "data science submission: finish and verify",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 3
+  },
+  {
+   "lane": "L16",
+   "name": "owner-words-backlog",
+   "room": "other",
+   "purpose": "every item he raised, closed with a file or a refusal",
+   "estate_row": "AT-01",
+   "agents": [
+    {
+     "agent_id": "agent-01M9J66QKY3WC5P8J1MR1MXMC0",
+     "name": "His 22 items, next batch",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 2
+  },
+  {
+   "lane": "L17",
+   "name": "estate-integrity",
+   "room": "projects",
+   "purpose": "the seven stages connected: one scope, hunt green, verify countable",
+   "estate_row": "AT-02",
+   "agents": [
+    {
+     "agent_id": "agent-01M9KBCDG1B1J432YQRG11QPPM",
+     "name": "estate integrity: seven stages connected",
+     "model_mode": "smart",
+     "wakes": 0,
+     "subs": 0,
+     "in_scheduler": false
+    }
+   ],
+   "live": false,
+   "items": 1
+  }
+ ],
+ "items": [
+  {
+   "todo_id": "todo-01M8739C9MY7BB713DV94H95TZ",
+   "title": "Resolve Redmi 9C storage problem safely",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M8A7GDD721PXBGYK4GCX93FG",
+   "title": "مشاريع سيكورتي وتطوير التطبيق وبلوج للتقديم للشغل مع مويس",
+   "owner": "world",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M8AG44K24Y0CNSG92HYP1WP0",
+   "title": "Zero Track Harness: مشروع البج باونتي الكبير (security-research-agent + ABH + project-brain)",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L10",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "diff the gate list against the three project READMEs and name every gate the docs do not carry"
+  },
+  {
+   "todo_id": "todo-01M8MPH5XV5194PBXWA94NHQWD",
+   "title": "مسار بج باونتي ويب٢ جديد: منصات مفتوحة لمصر",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L14",
+   "room": "projects",
+   "stage": "S0",
+   "next_step": "read signup and payout eligibility for Egypt on each candidate platform, one scope.md per platform"
+  },
+  {
+   "todo_id": "todo-01M8PY3115YK091BNNVXQNZVSQ",
+   "title": "ذاكرة الشات: أقراها لو الشات اتصفّر",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L11",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "check the recovery pointer resolves (Tawffik/agent-reference, chat-memory-seed) and record the path in the entry file"
+  },
+  {
+   "todo_id": "todo-01M8Q78HXDY78376ZPNXA3NNKB",
+   "title": "مراجعة موقع بولا اللايف وتعديلاته",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L14",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "write the Pola review as one dated file, the Arabic-not-English fix first"
+  },
+  {
+   "todo_id": "todo-01M8Q856GNMXXSK1EW5CA6R7NR",
+   "title": "حالة البروتفليو الفعلية: فين وإيه اللي ظاهر",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L14",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "open the live portfolio URL, screenshot it, list what is missing against what he wants shown"
+  },
+  {
+   "todo_id": "todo-01M8QGTCTYJ16GYY5ME1H64EAH",
+   "title": "CyberOS app owned, yesterday work preserved, ready for review",
+   "owner": "user",
+   "status": "open",
+   "lane": "L14",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "name the owning lane in the repo and confirm yesterday's work is in the history, then ask him once about merge and deploy"
+  },
+  {
+   "todo_id": "todo-01M8SQXZQJGASS44BV2NE2YAYJ",
+   "title": "New scope radar running for early bounty targets",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L09",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "put the radar cadence in the repo and prove one run wrote only new items"
+  },
+  {
+   "todo_id": "todo-01M8WF15AK53AMWJNKCNQ43JE6",
+   "title": "Laplace exam prep: clear explainer video and easy study pack",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L15",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "rebuild the Laplace material from lectures 1, 6 and 7 and cut one short explainer"
+  },
+  {
+   "todo_id": "todo-01M8X5SWGTSFM9J7DWCV5J2E1E",
+   "title": "Brainstorm Force: credit, CVE and reward answer on the Spectra Blocks fix",
+   "owner": "world",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "read ticket 1618020 for the three answers, then one nudge in his voice if still silent"
+  },
+  {
+   "todo_id": "todo-01M8ZBQHF224CAMY3SX0C9WFCZ",
+   "title": "فيديو أغنية فرحة: سكريبت وصوت وفيديو جاهز للنشر",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L13",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "produce the song video end to end and hold it for his publish"
+  },
+  {
+   "todo_id": "todo-01M91GE49XTE27QA9Y6X6XSTVB",
+   "title": "شهر البج باونتي: تارجت واحد في المرة، وعمق مش عدد محاولات",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L02",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "choose the one target for the month and write the per-stage numbers before any work"
+  },
+  {
+   "todo_id": "todo-01M949Y7PSPM3SR8117TTGWGKQ",
+   "title": "الديون: ١٦ حاجة طلبها ومسجلش إنها اتعملت",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L11",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "work the list money-first, one item a day, each closed by its own file"
+  },
+  {
+   "todo_id": "todo-01M94F02ACGY4K65870GDS43SD",
+   "title": "مسار استلام فلوس: Bugcrowd والإيميونيفي",
+   "owner": "user",
+   "status": "open",
+   "lane": "L08",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "read what Bugcrowd already has configured and what Immunefi pays to Egypt, then one question to him"
+  },
+  {
+   "todo_id": "todo-01M94SPP7739WWQVP1X3VRVBHG",
+   "title": "Claude for Open Source: activation link or silence",
+   "owner": "world",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "check weekly for the activation mail and report only if it arrives"
+  },
+  {
+   "todo_id": "todo-01M94T5SW2RQN7GZQAXGDSJBX3",
+   "title": "خطة تعلم عملية مبنية على يوتيوب بتاعه ومحتوى ثغراتنا",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L15",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "read what he actually watches, then one lesson per finding we already hold"
+  },
+  {
+   "todo_id": "todo-01M973SBM928SHZTBWPZEADQFE",
+   "title": "Superdrug F9 (مش جاهز) + مسار سيفرز",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M97SYNQ3A68DZHA3A2CE71PS",
+   "title": "inDrive: two accounts on two SMS-capable numbers, then the paid authz work",
+   "owner": "user",
+   "status": "open",
+   "lane": "L03",
+   "room": "bounty",
+   "stage": "S0",
+   "next_step": "ask him once for two SMS-capable numbers, and read the paid authz scope while it waits"
+  },
+  {
+   "todo_id": "todo-01M982BS8Q4YQ41MVKEJY9F32D",
+   "title": "Bug bounty lifecycle: ملف واحد لكل كلاس وحالته",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L06",
+   "room": "bounty",
+   "stage": "S6",
+   "next_step": "rewrite LIFECYCLE.md so every row carries status, evidence, what closes it and the owning lane"
+  },
+  {
+   "todo_id": "todo-01M982C1V354STSN98PK67S8WM",
+   "title": "ملاحظة خاصة للبرنامج عن فورمز VAT relief",
+   "owner": "user",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "one question to him: send the private note on the VAT relief forms or not"
+  },
+  {
+   "todo_id": "todo-01M986FYNQ89EY8XBBRKP11VKR",
+   "title": "خريطة النظام: الهويات والتوكنات والمعرفات والسلاسل",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L05",
+   "room": "bounty",
+   "stage": "S4",
+   "next_step": "one row per object type with its owner field and the endpoint that returns it, for the open target"
+  },
+  {
+   "todo_id": "todo-01M98A2SHJB3HPZ3RVJB3AEAD5",
+   "title": "fixture على Superdrug: أوردر وفاوتشر وجيفت كارد",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9A92D6DHD3KX5ZAE8HM4W7X",
+   "title": "Hookdeck: التوقيع على شروط الحساب (DPA) ولا نسيب التارجت",
+   "owner": "user",
+   "status": "open",
+   "lane": "L03",
+   "room": "bounty",
+   "stage": "S0",
+   "next_step": "settle it with him in one line: sign the DPA or drop the target, and write the decision in the ledger"
+  },
+  {
+   "todo_id": "todo-01M9BTCP1JC8B4XAPRX734DKB4",
+   "title": "تحويل الريبوهات لبابليك وتشغيل الـCI (وقرار datacamp)",
+   "owner": "user",
+   "status": "open",
+   "lane": "L10",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "list current visibility per repo, flip the ones he named, run CI, revert when the week ends"
+  },
+  {
+   "todo_id": "todo-01M9C5HX7X1BHBH6C2CB1CKNZ0",
+   "title": "الذاكرة: الڤولت يتعمر ويقرا منه لين بارد",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L11",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "record what the vault holds and which lane reads it, and stop claiming memory is being filled"
+  },
+  {
+   "todo_id": "todo-01M9C5SVW2H8Y6RQFTN7NXJTY8",
+   "title": "هبستاف: أورجانيزيشن 798078 - يتشال ولا يفضل",
+   "owner": "user",
+   "status": "open",
+   "lane": "L03",
+   "room": "bounty",
+   "stage": "S0",
+   "next_step": "one question: delete organisation 798078 or keep it, with the trial lapse date beside it"
+  },
+  {
+   "todo_id": "todo-01M9C74P6YQ2E9WR0QM2K3S8CE",
+   "title": "الـ8 تقديمات اللي مستنية رد: حالة كل واحد وخطة مطالبة",
+   "owner": "user",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "one row per submission: programme, what was filed, the follow-up rule, a nudge drafted in his voice"
+  },
+  {
+   "todo_id": "todo-01M9CC0EY9Q1YZ4QMB4TR9BSDT",
+   "title": "Hubstaff Team trial on org 798078 lapses 23 Dec without a card",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L03",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "schedule the close-or-delete decision 48 hours before 23 Dec; no card is ever added"
+  },
+  {
+   "todo_id": "todo-01M9E12BWW8PF05JFH5WTV64BT",
+   "title": "الـ٨٠ ملف والـ١٩ ريبو: متحدثين ومربوطين صح؟",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L11",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "one row per file: current, stale, broken link or contradiction, with the line that shows it"
+  },
+  {
+   "todo_id": "todo-01M9E8TDZVV1QMVZ0A8D5Z02MV",
+   "title": "Content pipeline: a daily slot that generates, produces and uploads without him",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L13",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "one scheduled job that generates, renders and uploads daily with caption and description"
+  },
+  {
+   "todo_id": "todo-01M9E9P24HAR42N29AYYSERWTS",
+   "title": "الـ٢٢ اللي مش متعملين أو متعارضين من كلامه: يتنفذوا واحد واحد لحد ما يقفلوا",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L16",
+   "room": "other",
+   "stage": "n/a",
+   "next_step": "take the next item off the list, close it with its file, then the next"
+  },
+  {
+   "todo_id": "todo-01M9FAKBPYR59HK9VH8TAG3H84",
+   "title": "قناة الميكانيزم: الفيديو public والمقارنة بقنوات شغالة والجاب",
+   "owner": "user",
+   "status": "open",
+   "lane": "L13",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "publish the video with a real listing and benchmark ten channels that get views, gaps ordered by cost"
+  },
+  {
+   "todo_id": "todo-01M9FJS0PWDFM3EZ3RYV9E2FDP",
+   "title": "Perlego: مسار المحتوى — إزاي الكتاب بيتسلّم ومين بيأذن",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L02",
+   "room": "bounty",
+   "stage": "S4",
+   "next_step": "trace the reader path: signed URL, entitlement check, sample against full read, own account only"
+  },
+  {
+   "todo_id": "todo-01M9G1KTY27DX2C1MTQF2ZZJJV",
+   "title": "BugBountyCI: تدقيق كامل للريبو والداتا فلو",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L10",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "read the repo and the flow read-only and rank what actually blocks a real run"
+  },
+  {
+   "todo_id": "todo-01M9H314HXZ60KA1YADWAEPW2F",
+   "title": "الحالة الحالية (STATE)",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L11",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "write STATE each run: the four lines, the next step, and who it is on"
+  },
+  {
+   "todo_id": "todo-01M9HEZBFQT0ASYKVSZDCJ9HMH",
+   "title": "Zoho: the four pending bounties chased until answered",
+   "owner": "world",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "get a current status from the programme for L-17 to L-20 and record it per row"
+  },
+  {
+   "todo_id": "todo-01M9HP5BZ214HK00WRPDABGVR3",
+   "title": "تنفيذ خطة الأسبوع (١٤ بند)",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L16",
+   "room": "other",
+   "stage": "n/a",
+   "next_step": "execute the plan in order, one row per item, each closed by its file"
+  },
+  {
+   "todo_id": "todo-01M9HR6YP4CTCKHG5FW1EWHJMM",
+   "title": "Perlego: التقريرين يبقوا منسوبينلك على HackerOne",
+   "owner": "user",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "resolve the claim links and support ticket 696805 until both reports sit under his name"
+  },
+  {
+   "todo_id": "todo-01M9HXB6DW36YHE2DCEPRWYSJG",
+   "title": "Correct the overstated claim on Perlego 4290429",
+   "owner": "user",
+   "status": "open",
+   "lane": "L07",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "draft the correction on the thread and put it in front of him before anything is posted"
+  },
+  {
+   "todo_id": "todo-01M9K2B4PM6AMSZSMCGCZCBJJ0",
+   "title": "كل لين على أقوى موديل متاح بدل الفري الصغير",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L12",
+   "room": "models",
+   "stage": "n/a",
+   "next_step": "one table lane / room / model / provider with one live answer from each, fallback named"
+  },
+  {
+   "todo_id": "todo-01M9K2F1ZNTCPVGY0B7N2HQVPT",
+   "title": "غرفة الايجنتس: كل أيجنت عنده لين حي بأقوى موديل",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L12",
+   "room": "models",
+   "stage": "n/a",
+   "next_step": "give every agent he named a lane, a room, a model and a job it answers on its own"
+  },
+  {
+   "todo_id": "todo-01M9K5ZWFBDZ5DR23EEHH02VVB",
+   "title": "مناقشة مشروع الداتا ساينس الأسبوع الجاي",
+   "owner": "user",
+   "status": "open",
+   "lane": "L15",
+   "room": "study",
+   "stage": "n/a",
+   "next_step": "confirm he has read the defence sheet and get the day of the presentation"
+  },
+  {
+   "todo_id": "todo-01M9KBCADKET9BKFBKSZBHP1S1",
+   "title": "السيستم كله متوصل: سكوب واحد، هانت شغال، فيريفاي قابل للعد، ميموري بلا تكرار",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L17",
+   "room": "projects",
+   "stage": "n/a",
+   "next_step": "one scope source, hunt tests green, verification countable, memory without duplicates, recorded per item"
+  },
+  {
+   "todo_id": "todo-01M9KC666W8TSFBPMRDQ2VCB9K",
+   "title": "موديلات مفتوحة/uncensored على مزود مجاني",
+   "owner": "agent",
+   "status": "open",
+   "lane": "L12",
+   "room": "models",
+   "stage": "n/a",
+   "next_step": "find free routes that serve an open-weight model today and verify each with a real completion"
+  },
+  {
+   "todo_id": "todo-01M9KDZ701SCKMP9RF3TXEWMAP",
+   "title": "خطة بج باونتي النهائية: رؤية واحدة ومخاطر مقررة وأول ٧ أيام",
+   "owner": "user",
+   "status": "open",
+   "lane": "L02",
+   "room": "bounty",
+   "stage": "n/a",
+   "next_step": "reconcile every plan into one file, every risk given a decision, first seven days written"
+  },
+  {
+   "todo_id": "todo-01M9M17EZKFJ9WVS4E5YK82MWT",
+   "title": "ARTEX running on a server with our best model, tools and MCP, against one in-scope target",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9M1M3RWJA0P6MWD6NQ6JWGP",
+   "title": "Vinted seller account so the draft and order tests can run",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9M2YAJ1HTDQ0W4WXPD3EP83",
+   "title": "Asset change detection per active target: inventory, scheduled diff, new-asset alert",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MAKRQ63MJXMKZDW8QTJWZ9",
+   "title": "آخر صفين علينا: دليل الأرقام الوهمية + لين ياخد شغل وهو نايم",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MC0RW6ZNFQX17DYNHAD2MJ",
+   "title": "السيستم يتعلم لوحده: كل تشغيل بيغيّر أوزان المرة الجاية",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MCN7AFJRWYYGM0X6RE642Q",
+   "title": "لاب قوي + مصفوفة تغطية: كل عيب معروف × كل مرحلة",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MDEF2663TVBGT9904XS1M9",
+   "title": "هويات على التارجتات: من غيرها أكبر كلاس مش بيتجرب",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9ME0F7TSW40J66NR1TPYDH0",
+   "title": "Hookdeck: الشغل يرجع بعد البلاك أوت ١٥ ديسمبر ١٥:٠٠ UTC",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MNVJ531AF3N6VGZC9SFDRV",
+   "title": "اليوم: Cloudinary وAiven باللايف سيكل، صف صف",
+   "owner": "agent",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MSK3B08PKSRTAAS59Z57JV",
+   "title": "Payout rail live on at least one platform",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  },
+  {
+   "todo_id": "todo-01M9MTPNCJS2N6GQ6BB2GX2RK1",
+   "title": "Standoff 365: payout reachable from Egypt, then MaxPatrol SIEM tenant isolation",
+   "owner": "user",
+   "status": "open",
+   "lane": "UNMAPPED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": ""
+  }
+ ],
+ "unassigned": [
+  {
+   "todo_id": "todo-01M8739C9MY7BB713DV94H95TZ",
+   "title": "Resolve Redmi 9C storage problem safely",
+   "owner": "user",
+   "lane": "UNASSIGNED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": "no lane: needs the phone in his hand and a diagnostic he re-runs",
+   "proof": "-",
+   "gate": "owner-device",
+   "agent": null,
+   "agent_live": false
+  },
+  {
+   "todo_id": "todo-01M8A7GDD721PXBGYK4GCX93FG",
+   "title": "مشاريع سيكورتي وتطوير التطبيق وبلوج للتقديم للشغل مع مويس",
+   "owner": "world",
+   "lane": "UNASSIGNED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": "no lane: waits on a person outside the estate (Muse) and restates items #4 and #8",
+   "proof": "-",
+   "gate": "owner-decision",
+   "agent": null,
+   "agent_live": false
+  },
+  {
+   "todo_id": "todo-01M973SBM928SHZTBWPZEADQFE",
+   "title": "Superdrug F9 (مش جاهز) + مسار سيفرز",
+   "owner": "agent",
+   "lane": "UNASSIGNED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": "no lane: Superdrug is closed by main's ruling of 2026-12-11 and its lanes (AT-12, AT-17) are retired",
+   "proof": "-",
+   "gate": "owner-decision",
+   "agent": null,
+   "agent_live": false
+  },
+  {
+   "todo_id": "todo-01M98761Q4Z83FBMSYGDYS971A",
+   "title": "ملاحظة على تقرير F10 المفتوح: التاريخ مش مربوط",
+   "owner": "user",
+   "lane": "UNASSIGNED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": "no lane: F10 sits on the closed Superdrug target; there is no lane left to correct it from",
+   "proof": "-",
+   "gate": "owner-decision",
+   "agent": null,
+   "agent_live": false
+  },
+  {
+   "todo_id": "todo-01M98A2SHJB3HPZ3RVJB3AEAD5",
+   "title": "fixture على Superdrug: أوردر وفاوتشر وجيفت كارد",
+   "owner": "user",
+   "lane": "UNASSIGNED",
+   "room": null,
+   "stage": "n/a",
+   "next_step": "no lane: the fixture needs spend on a closed target and the lane that held the accounts is retired",
+   "proof": "-",
+   "gate": "owner-decision",
+   "agent": null,
+   "agent_live": false
+  }
+ ],
+ "counts": {
+  "items_total": 57,
+  "assigned": 42,
+  "unassigned": 15,
+  "lanes_total": 17,
+  "lanes_live": 0,
+  "lanes_no_live_agent": 17,
+  "lanes_over_three": [
+   {
+    "lane": "L07",
+    "name": "filing-chase",
+    "items": 7
+   },
+   {
+    "lane": "L11",
+    "name": "estate-record",
+    "items": 5
+   },
+   {
+    "lane": "L03",
+    "name": "scope-s0",
+    "items": 4
+   },
+   {
+    "lane": "L14",
+    "name": "web2-income",
+    "items": 4
+   }
+  ],
+  "lanes_empty": [
+   {
+    "lane": "L01",
+    "name": "hunt-zoho"
+   },
+   {
+    "lane": "L04",
+    "name": "dup-s1"
+   }
+  ],
+  "by_stage": {
+   "n/a": 50,
+   "S0": 4,
+   "S4": 2,
+   "S6": 1
+  },
+  "items_on_a_hunt_stage": 7,
+  "items_on_lanes_with_no_live_agent": 42,
+  "lanes_with_items_and_no_live_agent": [
+   {
+    "lane": "L02",
+    "name": "bounty-plan-and-depth",
+    "items": 3
+   },
+   {
+    "lane": "L03",
+    "name": "scope-s0",
+    "items": 4
+   },
+   {
+    "lane": "L05",
+    "name": "system-map-s4",
+    "items": 1
+   },
+   {
+    "lane": "L06",
+    "name": "chain-s6",
+    "items": 1
+   },
+   {
+    "lane": "L07",
+    "name": "filing-chase",
+    "items": 7
+   },
+   {
+    "lane": "L08",
+    "name": "economics",
+    "items": 1
+   },
+   {
+    "lane": "L09",
+    "name": "radar",
+    "items": 1
+   },
+   {
+    "lane": "L10",
+    "name": "harness-gate",
+    "items": 3
+   },
+   {
+    "lane": "L11",
+    "name": "estate-record",
+    "items": 5
+   },
+   {
+    "lane": "L12",
+    "name": "room-models",
+    "items": 3
+   },
+   {
+    "lane": "L13",
+    "name": "content-pipeline",
+    "items": 3
+   },
+   {
+    "lane": "L14",
+    "name": "web2-income",
+    "items": 4
+   },
+   {
+    "lane": "L15",
+    "name": "study",
+    "items": 3
+   },
+   {
+    "lane": "L16",
+    "name": "owner-words-backlog",
+    "items": 2
+   },
+   {
+    "lane": "L17",
+    "name": "estate-integrity",
+    "items": 1
+   }
+  ],
+  "agents_total": 15,
+  "agents_with_wake": 12,
+  "agents_without_wake": 3,
+  "agents_stood_down": [
+   "standoff target pick",
+   "Instinct-to-Instinct",
+   "Agent mail notification manager"
+  ],
+  "agents_lost": [],
+  "wakes_fell_by": 0,
+  "linked_rows_seen": 1,
+  "linked_rows_parsed": 1,
+  "lanes_bound_to_an_absent_agent": [
+   "L01",
+   "L02",
+   "L07",
+   "L08",
+   "L11",
+   "L12",
+   "L13",
+   "L15",
+   "L16",
+   "L17"
+  ]
+ },
+ "findings": [
+  "42 of 57 items sit on a lane; 15 have none.",
+  "7 items sit on a hunt stage (S0 to S6) and 50 are record, money or content work.",
+  "L07 filing-chase carries 7 items, the most of any lane.",
+  "15 lanes carry 42 items with no live agent on them; 17 lanes have no live agent at all.",
+  "10 lanes name an agent the scheduler does not hold (L01, L02, L07, L08, L11, L12, L13, L15, L16, L17); the agent table here holds 12 with a wake, so this is a binding gap, not an idle estate.",
+  "2 lanes carry nothing: L01, L04."
+ ],
+ "agents": [
+  {
+   "agent_id": "agent-01M9M0FE0YFKXVPA4HQ7CDQBCD",
+   "name": "كل مشكلة تتقفل",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "",
+   "cost_today_pct": 0.9948127,
+   "open_todos": 1,
+   "linked_rows_seen": 1,
+   "linked_rows_parsed": 1
+  },
+  {
+   "agent_id": "agent-01M9MCB4D7JPGQYMK53REPSDR8",
+   "name": "measure and improve while hunting",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 3,
+   "expires_at": "",
+   "cost_today_pct": 0.200905,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MMRTSFVVVJD1A5B2Y54YGV",
+   "name": "hubstaff api",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "2026-12-13T08:09:05Z",
+   "cost_today_pct": 0.1203531,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MSN2J45QT803EMHKT9TCDT",
+   "name": "shopify first row",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "2026-12-13T09:34:25Z",
+   "cost_today_pct": 0.1097293,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MPG5ERSEW7MMK9EZBE5ABV",
+   "name": "class knowledge",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "",
+   "cost_today_pct": 0.1061868,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MMRSWWZEDX4RE81G71FC4W",
+   "name": "perlego plan",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "2026-12-13T08:09:04Z",
+   "cost_today_pct": 0.0938086,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MN3BRNJNJ9A5VVE34F5S3T",
+   "name": "cloudinary aiven plan",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "2026-12-13T08:14:50Z",
+   "cost_today_pct": 0.07943120000000001,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MPGE049SV5F8YXPDC63EZ5",
+   "name": "24h plan",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 2,
+   "expires_at": "",
+   "cost_today_pct": 0.0737842,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MPGME6GFXSMCDQQZ1S1YZV",
+   "name": "knowledge quality filter",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "",
+   "cost_today_pct": 0.0561641,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MPG6QKW76NXPXKC42MD9AD",
+   "name": "entry files",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 2,
+   "expires_at": "",
+   "cost_today_pct": 0.053552199999999994,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MT8ZY8NJXTN5RFY4C482AV",
+   "name": "standoff target pick",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 0,
+   "expires_at": "2026-12-13T09:45:18Z",
+   "cost_today_pct": 0.0504761,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M9MSE1GH67A5HNJJ89QT936A",
+   "name": "payout rail",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "2026-12-13T09:30:34Z",
+   "cost_today_pct": 0.0101348,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M869HD9DE5PSRG01R2WB14SJ",
+   "name": "Instinct-to-Instinct",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 0,
+   "expires_at": "",
+   "cost_today_pct": 0,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M869HD23HZ0C65SSFWXK74QP",
+   "name": "Agent mail notification manager",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 0,
+   "expires_at": "",
+   "cost_today_pct": 0,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  },
+  {
+   "agent_id": "agent-01M869HCGFD8CDN8ZFG0TVRXVV",
+   "name": "Proactive value creation",
+   "live": true,
+   "model_mode": "smart",
+   "wakes": 1,
+   "expires_at": "",
+   "cost_today_pct": 0,
+   "open_todos": 0,
+   "linked_rows_seen": 0,
+   "linked_rows_parsed": 0
+  }
+ ],
+ "unmapped": [
+  {
+   "todo_id": "todo-01M8739C9MY7BB713DV94H95TZ",
+   "title": "Resolve Redmi 9C storage problem safely",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M8A7GDD721PXBGYK4GCX93FG",
+   "title": "مشاريع سيكورتي وتطوير التطبيق وبلوج للتقديم للشغل مع مويس",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M973SBM928SHZTBWPZEADQFE",
+   "title": "Superdrug F9 (مش جاهز) + مسار سيفرز",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M98A2SHJB3HPZ3RVJB3AEAD5",
+   "title": "fixture على Superdrug: أوردر وفاوتشر وجيفت كارد",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9M17EZKFJ9WVS4E5YK82MWT",
+   "title": "ARTEX running on a server with our best model, tools and MCP, against one in-scope target",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9M1M3RWJA0P6MWD6NQ6JWGP",
+   "title": "Vinted seller account so the draft and order tests can run",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9M2YAJ1HTDQ0W4WXPD3EP83",
+   "title": "Asset change detection per active target: inventory, scheduled diff, new-asset alert",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MAKRQ63MJXMKZDW8QTJWZ9",
+   "title": "آخر صفين علينا: دليل الأرقام الوهمية + لين ياخد شغل وهو نايم",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MC0RW6ZNFQX17DYNHAD2MJ",
+   "title": "السيستم يتعلم لوحده: كل تشغيل بيغيّر أوزان المرة الجاية",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MCN7AFJRWYYGM0X6RE642Q",
+   "title": "لاب قوي + مصفوفة تغطية: كل عيب معروف × كل مرحلة",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MDEF2663TVBGT9904XS1M9",
+   "title": "هويات على التارجتات: من غيرها أكبر كلاس مش بيتجرب",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9ME0F7TSW40J66NR1TPYDH0",
+   "title": "Hookdeck: الشغل يرجع بعد البلاك أوت ١٥ ديسمبر ١٥:٠٠ UTC",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MNVJ531AF3N6VGZC9SFDRV",
+   "title": "اليوم: Cloudinary وAiven باللايف سيكل، صف صف",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MSK3B08PKSRTAAS59Z57JV",
+   "title": "Payout rail live on at least one platform",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  },
+  {
+   "todo_id": "todo-01M9MTPNCJS2N6GQ6BB2GX2RK1",
+   "title": "Standoff 365: payout reachable from Egypt, then MaxPatrol SIEM tenant isolation",
+   "why": "opened after the 23:17 mapping and not assigned to a lane by this generator"
+  }
+ ]
+}

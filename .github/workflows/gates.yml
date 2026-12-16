@@ -1,0 +1,105 @@
+# The gate loop: every gate, in dependency order, with a state file that survives a reset.
+#
+# This workflow is dispatch-only and it has never run. It was scheduled every six hours and stayed at zero
+# runs, because the repository cannot get a runner: no paid plan and not public. A workflow that is enabled
+# and never runs is a claim in the repository that the gates run themselves, which is false, so the schedule
+# came off on 2026-12-07 by the owner's decision. CI in the cloud is deferred until there is a runner; the
+# accepted gate is `python3 scripts/gate-loop.py --repo .` run locally, and `_shared/GATE-STATE.md` is its
+# record. The file and its steps stay here, unchanged, so dispatching it once a runner exists needs no work.
+# History is not deleted: the workflow's zero runs are the evidence for the decision.
+name: gates
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gates
+  cancel-in-progress: false
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the loop's own parts are here
+        run: |
+          set -eu
+          for f in scripts/gate-loop.py scripts/knowledge-lint.py scripts/rules_index.py \
+                   scripts/index_lint.py scripts/skill-load.py scripts/gen_start_here.py scripts/ahead.py scripts/zt_gate.py; do
+            test -s "$f" || { echo "::error::$f is missing or empty; a loop that cannot find its gates must not be green"; exit 1; }
+          done
+
+      - name: Regenerate the document index before the gates read it
+        # One document without a usable purpose line makes the generator exit 1 before it writes
+        # anything, which killed this job before the gate loop and left the index silently stale.
+        # The step no longer stops the run: the start-here gate then reports the staleness as a red.
+        continue-on-error: true
+        run: |
+          # START-HERE goes stale the moment any lane commits a document, which is every few minutes.
+          # Regenerating here keeps the loop honest without turning it into noise: the start-here gate
+          # then asks "does the generator produce a file that matches the tree", which is a real
+          # question, rather than "has anyone committed since the last run", which is not.
+          python3 scripts/gen_start_here.py --repo . --write
+
+      - name: Run the gates in dependency order
+        run: |
+          set -u
+          set +e
+          python3 scripts/gate-loop.py --repo . | tee /tmp/gates.log
+          rc=${PIPESTATUS[0]}
+          {
+            echo "### gate loop"
+            echo ""
+            echo '```'
+            cat /tmp/gates.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "gate_loop_exit=$rc" >> "$GITHUB_ENV"
+
+      - name: Commit the state, so the record survives the run
+        run: |
+          set -eu
+          git config user.name "gate-loop"
+          git config user.email "gate-loop@bounty-targets.local"
+          # The two state files are in .gitignore on purpose and scripts/state-file-guard.py refuses a
+          # commit that carries them, so staging them fails on every run. Stage only the file that is
+          # tracked.
+          git add _shared/START-HERE.md
+          if git diff --cached --quiet; then
+            echo "state unchanged"
+          else
+            git commit -m "gates: state after the unattended run - $(date -u +%Y-%m-%dT%H:%MZ)"
+            # A push that dies after the commit is the case the state file cannot record for itself:
+            # the next run would see a clean tree and read the missing state as a quiet day. So the
+            # push is retried against a moving main, and if it still fails the job goes red rather
+            # than finishing quietly with the record only in the runner's disk.
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase -q origin main && git push -q origin HEAD:main; then pushed=1; break; fi
+              echo "push attempt $attempt failed; retrying"; sleep 5
+            done
+            if [ "$pushed" -ne 1 ]; then
+              echo "::error::the state was committed but could not be pushed; the record is on the runner only. Next run will read the stale state as an interrupted run."
+              exit 1
+            fi
+          fi
+
+      - name: Red when a blocking gate is red
+        run: |
+          if [ "${gate_loop_exit:-1}" != "0" ]; then
+            echo "::error::a blocking gate is red; the state file names which one and since when"
+            exit 1
+          fi
+          echo "every blocking gate passed"

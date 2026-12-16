@@ -1,0 +1,154 @@
+# Repositories this estate cites by URL in its own markdown, verified live on 2026-12-09.
+#
+# `scripts/self-claims.py --only repo` refuses a `github.com/Tawffik/<name>` citation that is not on this
+# list, so a name cannot be cited unless someone resolved it once. Add a name here only after
+# `git ls-remote https://github.com/Tawffik/<name>.git HEAD` answers: the list is the record of that check.
+# owner-words: verified 2026-12-09 23:09, git ls-remote answered HEAD 87b7c3556e8ef653be30471649951ca848e103a1
+owner-words
+# findings: verified 2026-12-09 23:14, git ls-remote answered HEAD eee928761fe260d5f3ae85934166d25c5e6452b9
+findings
+ARTEX
+Agentic-Bug-Hunter
+BugBountyCI
+My-app-
+VulnClaw
+VulnRadar
+agent-lab
+agent-reference
+ai-agent-security-study
+asas-bot
+bb-universal-hunting-methodology
+blog
+bounty-research
+bounty-targets
+bug-bounty-tips-skills
+bug-hunter-targets
+chathub-minimal
+control-panel
+data-for-agent-training-and-improvement
+dorking-results-
+evidence-bench
+exposure-intelligence
+freelance-kit
+hunt-method-layer
+knowledge-platform
+learning
+mattermost-bounty
+money-plan
+money-rank
+notion-backup
+plamen
+pola-furniture-app
+pola-furniture-os
+project-brain
+radar-data
+register
+security-offer
+security-research
+security-research-agent
+security-samples
+security-stack
+security-youtube-channel-plan
+superdrug-bounty
+targets-recon-results
+toolstack
+work-log
+wp-care
+yt-prod
+zero-track-harness
+#
+# Extended 2026-12-10 after all 79 cited names answered the GitHub API get-repo call. The 29 that were not already
+# on this list are appended below with their evidence; the other 51 were verified on 2026-12-09. The evidence
+# establishes repository existence only. It does not establish that a repository is non-empty, and it does not
+# establish that a repository's contents support what a vault file claims about it: that deeper claim stays
+# unmeasured. project-brain is cited by all 66 files under estate/vault/projects/, so this red was one project's
+# bookkeeping rather than 66 separate citation sources.
+# API evidence: full_name=Tawffik/Agentic-Bug-Hunter-claim-grounding; visibility=public; updated_at=2026-11-30T22:35:39Z; repository object returned; cited_files=1.
+Agentic-Bug-Hunter-claim-grounding
+# API evidence: full_name=Tawffik/BugBountyCI-old; visibility=private; updated_at=2026-12-08T23:10:10Z; repository object returned; cited_files=1.
+BugBountyCI-old
+# API evidence: full_name=Tawffik/Tawffik; visibility=public; updated_at=2026-11-30T16:38:20Z; repository object returned; cited_files=1.
+Tawffik
+# API evidence: full_name=Tawffik/Tawffik.github.io; visibility=public; updated_at=2026-11-30T22:25:17Z; repository object returned; cited_files=1.
+Tawffik.github.io
+# API evidence: full_name=Tawffik/asas-backups; visibility=private; updated_at=2026-11-28T22:14:00Z; repository object returned; cited_files=1.
+asas-backups
+# API evidence: full_name=Tawffik/bb-chatbot-support-hunting; visibility=public; updated_at=2026-11-30T22:47:02Z; repository object returned; cited_files=1.
+bb-chatbot-support-hunting
+# API evidence: full_name=Tawffik/bb-info-disclosure; visibility=public; updated_at=2026-11-30T22:47:03Z; repository object returned; cited_files=1.
+bb-info-disclosure
+# API evidence: full_name=Tawffik/bb-recon-exposure; visibility=public; updated_at=2026-11-30T22:47:04Z; repository object returned; cited_files=1.
+bb-recon-exposure
+# API evidence: full_name=Tawffik/bb-report-template; visibility=public; updated_at=2026-11-30T23:55:05Z; repository object returned; cited_files=1.
+bb-report-template
+# API evidence: full_name=Tawffik/bb-scan-playbook; visibility=public; updated_at=2026-11-30T22:47:05Z; repository object returned; cited_files=1.
+bb-scan-playbook
+# API evidence: full_name=Tawffik/bb-ssrf-hunting; visibility=public; updated_at=2026-11-30T22:47:06Z; repository object returned; cited_files=1.
+bb-ssrf-hunting
+# API evidence: full_name=Tawffik/bounty-work; visibility=private; updated_at=2026-12-06T19:44:58Z; repository object returned; cited_files=1.
+bounty-work
+# API evidence: full_name=Tawffik/bug-bounty-tips-playbook; visibility=public; updated_at=2026-11-30T22:47:07Z; repository object returned; cited_files=1.
+bug-bounty-tips-playbook
+# API evidence: full_name=Tawffik/cyberos-download; visibility=private; updated_at=2026-12-01T01:43:07Z; repository object returned; cited_files=1.
+cyberos-download
+# API evidence: full_name=Tawffik/dashboard-control-panel; visibility=private; updated_at=2026-11-29T15:49:20Z; repository object returned; cited_files=1.
+dashboard-control-panel
+# API evidence: full_name=Tawffik/ds-lifecycle-2026; visibility=private; updated_at=2026-12-08T18:14:17Z; repository object returned; cited_files=1.
+ds-lifecycle-2026
+# API evidence: full_name=Tawffik/furniture-commerce-os; visibility=public; updated_at=2026-10-13T17:03:01Z; repository object returned; cited_files=1.
+furniture-commerce-os
+# API evidence: full_name=Tawffik/fuzz-lab; visibility=private; updated_at=2026-12-07T15:38:23Z; repository object returned; cited_files=1.
+fuzz-lab
+# API evidence: full_name=Tawffik/globalhackmap; visibility=public; updated_at=2026-11-28T16:04:39Z; repository object returned; cited_files=1.
+globalhackmap
+# API evidence: full_name=Tawffik/klaw-cross-tenant-poc-2026-12-09; visibility=private; updated_at=2026-12-09T05:00:57Z; repository object returned; cited_files=1.
+klaw-cross-tenant-poc-2026-12-09
+# API evidence: full_name=Tawffik/llm-security-guard; visibility=public; updated_at=2026-09-28T02:05:00Z; repository object returned; cited_files=1.
+llm-security-guard
+# API evidence: full_name=Tawffik/notes-sandbox-7f3a; visibility=private; updated_at=2026-12-06T12:00:41Z; repository object returned; cited_files=1.
+notes-sandbox-7f3a
+# API evidence: full_name=Tawffik/notes-vault-7f3a; visibility=private; updated_at=2026-12-06T12:27:15Z; repository object returned; cited_files=1.
+notes-vault-7f3a
+# API evidence: full_name=Tawffik/predeploy-security-checks; visibility=public; updated_at=2026-12-01T00:27:12Z; repository object returned; cited_files=1.
+predeploy-security-checks
+# API evidence: full_name=Tawffik/security-research-agent-lite; visibility=public; updated_at=2026-09-27T22:01:40Z; repository object returned; cited_files=1.
+security-research-agent-lite
+# API evidence: full_name=Tawffik/web-api-pentest-portfolio; visibility=public; updated_at=2026-11-26T11:21:34Z; repository object returned; cited_files=1.
+web-api-pentest-portfolio
+# API evidence: full_name=Tawffik/writing-rollout; visibility=private; updated_at=2026-12-01T01:00:30Z; repository object returned; cited_files=1.
+writing-rollout
+# API evidence: full_name=Tawffik/zero-track-sec; visibility=public; updated_at=2026-12-08T22:02:08Z; repository object returned; cited_files=1.
+zero-track-sec
+# API evidence: full_name=Tawffik/zero-track-showcase; visibility=public; updated_at=2026-11-05T23:39:20Z; repository object returned; cited_files=1.
+zero-track-showcase
+
+#
+# Re-verified 2026-12-10 15:14 EET by `git ls-remote https://github.com/Tawffik/<name>.git HEAD`, which is the check
+# this list is the record of. All twenty-one names below were already on the list and all twenty-one answered, so this
+# block adds evidence and no name: the allow set is unchanged. The control for the run was two names that must fail -
+# Tawffik/this-name-cannot-exist-zz9 and Tawffik/kubernetes - and both answered `remote: Repository not found`, so a
+# success here is not the credential answering yes to everything. Every name returned a HEAD sha, so none is empty.
+# Existence only: this says nothing about whether a repository's contents support what a vault file claims about it.
+#
+# dashboard-control-panel's default branch is `initial-import`, not `main`; a lane that assumes main finds nothing there.
+# yt-prod: verified 2026-12-10 15:14, git ls-remote answered HEAD 23e9d8cf
+# mattermost-bounty: verified 2026-12-10 15:14, git ls-remote answered HEAD 0a5e1b37
+# bounty-work: verified 2026-12-10 15:14, git ls-remote answered HEAD 40b25762
+# My-app-: verified 2026-12-10 15:14, git ls-remote answered HEAD 7aabc5d4
+# notes-vault-7f3a: verified 2026-12-10 15:14, git ls-remote answered HEAD 6ff9952f
+# notes-sandbox-7f3a: verified 2026-12-10 15:14, git ls-remote answered HEAD 0d7decf8
+# pola-furniture-os: verified 2026-12-10 15:14, git ls-remote answered HEAD d8813c0c
+# bounty-targets: verified 2026-12-10 15:14, git ls-remote answered HEAD 7ddd3256
+# money-plan: verified 2026-12-10 15:14, git ls-remote answered HEAD 685defb6
+# dashboard-control-panel: verified 2026-12-10 15:14, git ls-remote answered HEAD 64177760 (default branch initial-import)
+# asas-bot: verified 2026-12-10 15:14, git ls-remote answered HEAD 5aafd775
+# cyberos-download: verified 2026-12-10 15:14, git ls-remote answered HEAD a795a587
+# pola-furniture-app: verified 2026-12-10 15:14, git ls-remote answered HEAD 51ae5db6
+# writing-rollout: verified 2026-12-10 15:14, git ls-remote answered HEAD 296cd83b
+# money-rank: verified 2026-12-10 15:14, git ls-remote answered HEAD 09f6c1e6
+# security-offer: verified 2026-12-10 15:14, git ls-remote answered HEAD 5d9113f7
+# control-panel: verified 2026-12-10 15:14, git ls-remote answered HEAD 7acaff97
+# asas-backups: verified 2026-12-10 15:14, git ls-remote answered HEAD 40006210
+# freelance-kit: verified 2026-12-10 15:14, git ls-remote answered HEAD bc92091e
+# security-youtube-channel-plan: verified 2026-12-10 15:14, git ls-remote answered HEAD b031ffc1
+# agent-reference: verified 2026-12-10 15:14, git ls-remote answered HEAD da04b844

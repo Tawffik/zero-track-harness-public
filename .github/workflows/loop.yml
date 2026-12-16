@@ -1,0 +1,234 @@
+# The loop: intake -> join -> queue -> seal -> count, unattended.
+#
+# This is the one thing the estate has never had: a chain that runs itself from what the
+# fetch pulled to a queue row and a sealed evidence file, with no human and no agent in the
+# middle. It deliberately stops at the queue. It never opens a candidate folder and never
+# files anything, because filing is the owner's (README rule 1).
+#
+# The measurement is the row count in `_shared/LOOP-LOG.md`, and only this workflow writes
+# those rows. A run that fails writes no row, so a red loop shows up as a gap in time and
+# never as a count.
+name: loop
+
+on:
+  workflow_dispatch:
+    inputs:
+      fixture:
+        description: "true runs the built-in fixture instead of the fetched data"
+        required: false
+        default: "false"
+  schedule:
+    - cron: "37 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: loop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the loop's parts are here before trusting its output
+        run: |
+          set -eu
+          for f in scripts/zt_triage.py scripts/zt_cve.py scripts/zt_fetch.py scripts/ahead.py \
+                   scripts/programme-state.py scripts/zt_harness.py; do
+            test -s "$f" || { echo "::error::$f is missing or empty; nothing ran, so this run must not be green"; exit 1; }
+          done
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import zt_triage" \
+            || { echo "::error::the join does not import; refusing to report a loop from code that cannot run"; exit 1; }
+
+      # Fetch, so the run produces its data instead of reading what another job committed.
+      #
+      # Held since 2026-12-15, and it should have been held since 2026-12-09. This step calls
+      # `scripts/zt_fetch.py`, which leaves the estate: two requests per host to every host a
+      # programme's scope page names. `fetch.yml`'s schedule was commented out for exactly that
+      # reason on 2026-12-09, and this step went on calling the same fetcher from a daily cron
+      # that no record carried. There is no scope argument that makes it safe: the fetcher takes
+      # `--only <slug>`, one programme per run, and its scope is the parsed object at
+      # `programmes/<slug>/scope.json`. Nine roots unattended is the thing the 9 December note
+      # forbids, and nothing in the tree fails if this cron is restored: the `fetch-schedule`
+      # gate that would is spec'd in `_shared/FETCH-SCOPE-EXPOSURE-2026-12-15.md` and is not built.
+      # Until 2026-12-15 this comment claimed `scripts/fetch-schedule-gate.py` fails the tree while
+      # a live schedule runs it; no such file has ever existed here, and `capture.yml`'s live cron
+      # went on firing at zero steps behind that sentence. Restore this as one scoped run per
+      # programme, with a person watching, or not at all.
+      # - name: Fetch, so the run produces its data instead of reading what another job committed
+      #   run: |
+      #     # The fetcher is the estate's own, unchanged: passive CT for subdomains, robots.txt
+      #     # and sitemap.xml for endpoints, two requests per host one second apart. Exit 2 means
+      #     # every source failed, which must be red: a run that fetches nothing looks exactly
+      #     # like a day when nothing changed.
+      #     set -u
+      #     set +e
+      #     python3 -u scripts/zt_fetch.py --repo . --limit 0 --max-endpoint-hosts 25 | tee /tmp/fetch.log
+      #     rc=${PIPESTATUS[0]}
+      #     set -e
+      #     {
+      #       echo "### fetch"
+      #       echo ""
+      #       echo '```'
+      #       cat /tmp/fetch.log
+      #       echo '```'
+      #     } >> "$GITHUB_STEP_SUMMARY"
+      #     if [ "$rc" -eq 2 ]; then
+      #       echo "::error::every CT source failed for every target; this run proves nothing"
+      #       exit 1
+      #     fi
+      #     if [ "$rc" -ne 0 ]; then
+      #       echo "::error::the fetcher exited $rc"
+      #       exit "$rc"
+      #     fi
+
+      - name: The CVE link, from the public advisory database
+        run: |
+          # No key, no account: the GitHub Advisory REST endpoint is public. A feed that
+          # silently writes an empty ledger is a red run, which is why this exits 2.
+          python3 scripts/zt_cve.py --repo . --run-id "$GITHUB_RUN_ID"
+
+      - name: Intake and join
+        run: |
+          # bash -e would abort before the exit code could be read, so the code is inspected.
+          set -u
+          set +e
+          if [ "${{ github.event.inputs.fixture || 'false' }}" = "true" ]; then
+            python3 scripts/zt_triage.py --repo . --run-id "$GITHUB_RUN_ID" --fixture
+          else
+            python3 scripts/zt_triage.py --repo . --run-id "$GITHUB_RUN_ID"
+          fi
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ]; then
+            echo "::error::the join wrote no rows (exit $rc); a loop that produces nothing is red, not quiet"
+            exit "$rc"
+          fi
+
+      - name: Write the record for a programme that has a scope object and none
+        run: |
+          # A programme with a scope object and no STATE.md is a programme nothing judges: the ledger generator takes
+          # only folders that hold a record, so its scope sits there and scope-gate counts it as an open gap on every
+          # run. The record is generated from the object and the ledger compiled from the record, so the gap closes in
+          # the run that opened it. On 2026-12-12 four of them opened while one lane was working, each one a scope the
+          # scope lane had just written.
+          #
+          # Nothing here is a verdict: a record it cannot write is named by the gate, not swallowed here.
+          set -u
+          wrote=0
+          for scope in programmes/*/scope.json; do
+            [ -e "$scope" ] || continue
+            s=$(basename "$(dirname "$scope")")
+            if [ -f "programmes/$s/STATE.md" ]; then
+              continue
+            fi
+            python3 scripts/programme-state.py --repo . --slug "$s" --write
+            python3 scripts/zt_harness.py compile --record . --slug "$s" --out "programmes/$s" || true
+            wrote=$((wrote + 1))
+          done
+          echo "record(s) written this run: $wrote"
+
+      - name: Gate the rows the loop wrote
+        run: python3 scripts/ahead.py --fail-on-stale
+
+      - name: Hand the queued work to a lane, so the night has something behind it
+        id: assign
+        # The check below is a gate: when the queue and the lane table disagree the run must go red. It is
+        # held here rather than left to abort the night so the queue and the sealed evidence still commit,
+        # and the last step in this job turns a failure here into the run's red. That is the harness's own
+        # pattern, and it is why this step is allowed to fail without taking the evidence with it.
+        continue-on-error: true
+        run: |
+          # The chain above ends at the queue. Until this step existed nothing gave a queued row a lane: an
+          # unattended night ran the machinery with no work behind it, and a row could sit held by a lane the
+          # registry calls dormant, stopped, retired or withdrawn. `assign-loop --assign` is the only writer of
+          # `_shared/TASK-QUEUE.md`; it reads `live` from `_shared/LANE-REGISTRY.md` rather than deriving a
+          # second answer, and it gives a row only to the lane the row's own words name, never to a stranger.
+          set -u
+          # No pipe: a pipeline reports the exit code of its last command, so `| tee` turns a failed
+          # assignment into a green step unless the code is dug back out of PIPESTATUS, which is one edit
+          # away from a step that reports success for a night that assigned nothing. The log is a file.
+          set +e
+          python3 scripts/assign-loop.py --repo . --assign --run "$GITHUB_RUN_ID" > /tmp/assign.log 2>&1
+          rc=$?
+          set -e
+          cat /tmp/assign.log
+          {
+            echo "### assign"
+            echo ""
+            echo '```'
+            cat /tmp/assign.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" -eq 2 ]; then
+            echo "::error::assign-loop could not read the queue or the lane table (exit 2), so the night assigned nothing"
+            exit 1
+          fi
+          if [ "$rc" -eq 1 ]; then
+            # A row no live lane can take is a fact about the estate, not a broken run: it is named above, it
+            # is written on the row, and it goes to the morning line. Red here would take the whole loop down
+            # over a state the loop cannot fix.
+            echo "::warning::a queued row is held by no live lane; it is named above and in _shared/TASK-QUEUE.md"
+          fi
+          # The check is the gate and this step's exit code: it refuses a row on a lane that is not in the
+          # table, a benchmark an empty tree would pass, and a task closed without the artifact behind it.
+          python3 scripts/assign-loop.py --repo . --check
+
+      - name: Commit the queue, the log and the evidence
+        run: |
+          set -u
+          git config user.name  "zt-loop"
+          git config user.email "loop@users.noreply.github.com"
+          branch="${GITHUB_REF_NAME:-main}"
+          git add -A programmes _shared/FETCH-LOG.md _shared/FETCH-STATE.json submissions/_QUEUE-TRIAGE.md _shared/LOOP-LOG.md _shared/loop-evidence _shared/CVE-LEDGER.md _shared/TASK-QUEUE.md
+          if git diff --cached --quiet; then
+            echo "the loop produced no change against $branch"
+            exit 0
+          fi
+          git commit -m "loop: unattended run $GITHUB_RUN_ID"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$branch"; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            # A push-triggered run checks out a detached HEAD, where `git pull --rebase`
+            # refuses to work at all: the retry has to fetch and rebase onto FETCH_HEAD.
+            git fetch origin "$branch" \
+              || { echo "::error::could not fetch origin/$branch; the row is not recorded"; exit 1; }
+            git rebase --autostash FETCH_HEAD \
+              || { git rebase --abort || true; echo "::error::could not rebase onto origin/$branch"; exit 1; }
+            sleep $((attempt * 3))
+          done
+          echo "::error::push rejected after 3 attempts; the loop ran but its row is not recorded"
+          exit 1
+
+      - name: Keep the sealed evidence for this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: loop-evidence-${{ github.run_id }}
+          path: _shared/loop-evidence/${{ github.run_id }}.json
+          retention-days: 90
+
+      - name: Red when the assignment or its check did not pass
+        if: always()
+        run: |
+          # The step above is allowed to fail so the queue and the evidence still commit; this is where that
+          # failure becomes the run's red. A night that could not place its work, or whose queue disagrees
+          # with the lane table, must not look green in the morning.
+          outcome="${{ steps.assign.outcome }}"
+          if [ "$outcome" != "success" ]; then
+            echo "::error::the assignment step did not pass ($outcome): the queue and the lane table disagree, or the assignment could not run. The rows are named in that step's summary."
+            exit 1
+          fi
+          echo "the assignment step passed and its check is clean"

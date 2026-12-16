@@ -1,0 +1,142 @@
+Skip to main content  >
+Hai
+Security page
+Program guidelines
+Scope
+Hacktivity
+Thanks
+Updates
+Collaborators
+Program highlights
+Platform Standards
+Fully compliant with Platform Standards. 
+Signal Requirement
+0.0 or higher past-year Signal required, with use of trial reports for hackers below it.
+Collaboration Enabled
+Includes Retesting
+4 weeks, 1 day
+Average time to bounty
+4 weeks, 1 day
+Average time from submission to bounty
+Scope exclusions
+Core Ineligible Findings are out of scope. 
+Learn more 
+Overview
+Last updated on November 19, 2026. View changes 
+Automattic runs WordPress.com, Jetpack, WordPress VIP, Beeper, Akismet, Gravatar, WooCommerce, Tumblr, Simplenote, and more. Find a complete list of projects on our website https://automattic.com/.
+Please, report vulnerabilities in the WordPress, BuddyPress, or bbPress open-source projects through the WordPress HackerOne page.
+Eligibility and Responsible Disclosure
+You are responsible for complying with all applicable laws and must only ever use or otherwise access your own test accounts when researching vulnerabilities in any of our products or services. Access to, or modification of user data is explicitly prohibited without prior consent from the account owner.
+Any public disclosure of issues prior to resolution may result in disqualification from the program. Individuals who we are legally prohibited from paying, such as those residing in a country on a U.S. sanctions list, are ineligible for rewards.
+Rewards
+Severity	WordPress.com	Everything Else
+Critical	$1,000	$500
+High	$600	$300
+Medium	$300	$200
+Low	$100	$100
+The table above outlines the nominal rewards for in-scope assets and bounties could be lower, higher, or be eligible for reputation points only, depending on real world impact and severity. Automattic, at its own discretion, will make a final decision on the bounty for qualifying vulnerabilities. Bounties will be awarded to the first reporter of a vulnerability only. If an asset is not in active development, the awards will be adjusted.
+Amounts may vary depending upon the severity of the issue and quality of the report.
+Crafting a Report
+Before submission, please go through the "Non-Qualifying Vulnerabilities" section. If our security team cannot reproduce and verify an issue, a bounty cannot be awarded. To help streamline our intake process, we ask that submissions include:
+Description of the vulnerability
+Steps to reproduce the reported vulnerability
+Proof of exploitability (e.g. screenshot, video)
+Perceived impact to another user or the organization
+Proposed CVSSv3 Vector & Score (without environmental and temporal modifiers)
+List of URLs and affected parameters
+Other vulnerable URLs, additional payloads, Proof-of-Concept code
+Browser, OS and/or app version used during testing
+Note: Failure to adhere to these minimum requirements may result in the loss of a reward.
+All supporting evidence and other attachments must be stored only within the report you submit. Do not host any files on external services.
+Same Bug, Different Host
+For each report, please allow Automattic sufficient time to patch other host instances. If you find the same bug on a different (unique) host, prior to the report reaching a triaged state, file it within the existing report. Any reports filed separately while we are actively working to resolve the issue will be treated as a duplicate.
+Same Payload, Different Parameter
+In some cases, rewards may be consolidated into a single payout. For example, multiple reports of the same vulnerability across different parameters of a resource, or demonstrations of multiple attack vectors against a fundamental framework issue. We kindly ask you to consolidate reports rather than separate them.
+Qualifying Vulnerabilities
+Any reproducible vulnerability that affects the security of our users is likely to be in scope for the program. Common examples include:
+Cross Site Scripting (XSS)
+Cross Site Request Forgery (CSRF)
+Server Side Request Forgery (SSRF)
+Remote Code Execution (RCE)
+SQL Injection (SQLi)
+Non-Qualifying Vulnerabilities (Out of Scope)
+In general, issues requiring authenticated roles will not be eligible. This can include Contributor+, Shop Manager+, or basically a role that could only be awarded by an admin and involves trust, unless they demonstrate a high severity impact. Most of the authenticated issues will only be eligible for rep points. For example, a clear path to admin escalation (RCE, SQL injection). "Broken access control” or being able to perform function of another authenticated role is ineligible, unless a chained escalation to critical/high severity is demonstrated.
+We would greatly appreciate you focusing on finding high/critical severity issues: Unauthenticated or customer/subscriber+ with an actual security impact, like unauthenticated stored XSS that can run in other visitors’ or admin’s session, bypass paying for products, or RCE as an example.
+We are generally not interested in DoS vulnerabilities that are perceived by a lack of rate-limiting or captcha. As a web-scale service, our threshold for rate limiting is higher than you would probably expect. Of course, if you think you have found an exception to this rule, please let us know.
+"Follow-Ups" WooCommerce extension is out of scope.
+Cross Site Scripting (XSS) is out of scope for all impactless domains where arbitrary HTML / JavaScript is intentionally allowed, e.g. [blog].tumblr.com, cldup.com etc.
+Tabnabbing vulnerabilities are out of scope.
+Missing Best Practices that don't pose a direct security threat will most likely not be accepted.
+Fine Print
+You are expected to comply with all applicable laws in connection with your participation in this program and you are responsible for the payment of any taxes associated with rewards received.
+Top hackers
+See all hackers 
+1
+rafiem
+Reputation: 3k
+2
+foobar7
+Reputation: 3k
+3
+bugra
+Reputation: 748
+4
+reactors08
+Reputation: 705
+5
+xavlimsg
+Reputation: 610
+6
+cliantech
+Reputation: 593
+7
+muhammaddaffa
+Reputation: 473
+8
+hundredpercent
+Reputation: 416
+9
+paulos__
+Reputation: 399
+10
+antaloaalonso
+Reputation: 391
+11
+jaypatel
+Reputation: 384
+12
+fuzzme
+Reputation: 382
+Automattic
+https://automattic.com
+WordPress.com, WooCommerce, WordPress VIP, Jetpack, Beeper, Akismet, Gravatar, Crowdsignal, Tumblr and more!
+Bounty launched in Apr 2014
+Response efficiency: 77%
+Faster triage for your report
+
+Submit your report with the Report Assistant to provide all the information our team needs to
+start working on it right away.
+
+Submit report
+Submit without Report Assistant
+Stats
+Total bounties paid	>$270,000
+Average bounty range	$100 - $150
+Top bounty range	$300 - $3,000
+Bounties paid | 90 days	$15,000 - $20,000
+Reports received | 90 days	1486
+Last report resolved	a day ago
+Hackers thanked	1019
+Assets In Scope	30
+© HackerOne
+Opportunities
+Security
+Leaderboard
+Blog
+Status
+Docs
+Support
+Disclosure Guidelines
+Press
+Privacy
+Terms

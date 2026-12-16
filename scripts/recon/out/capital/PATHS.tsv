@@ -1,0 +1,19 @@
+host	path	tool	source	status
+220-sender.capital.com	/	katana	crawl	
+3.capital.com	/	katana	crawl	
+academy.capital.com	/	httpx	probe	301
+admin-cc.stations-ws.test.capital.com	/	katana	crawl	
+admin-cx.stations-ws.test.capital.com	/	katana	crawl	
+aff.capital.com	/	katana	crawl	
+affiliates.capital.com	/	httpx	probe	502
+affiliates1.capital.com	/	httpx	probe	404
+angelinvestor.capital.com	/	katana	crawl	
+careers.capital.com	/	httpx	probe	403
+go.capital.com	/	httpx	probe	301
+help.capital.com	/	httpx	probe	302
+help.capital.com	/hc	katana	crawl	
+help.capital.com	/hc/en-us	katana	crawl	
+register.capital.com	/	httpx	probe	301
+register.capital.com	/authenticate	katana	crawl	
+register.capital.com	/v2/login/2fa/	katana	crawl	
+relocate-with-us.capital.com	/	katana	crawl	

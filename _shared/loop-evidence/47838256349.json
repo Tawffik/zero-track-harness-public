@@ -1,0 +1,24 @@
+{
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "4612ef5359c2f76b79c5b2657b6e4ecdf662f9e9fbb777645e5ced052da8c122",
+  "finished": "2026-12-07T14:15:34Z",
+  "hosts_read": 106,
+  "mode": "live",
+  "prev_sha256": "8cc25dd031bd94bf3f8b70c4694e55463b075afa78dbccc69d716c19f8698bde",
+  "queue_sha256": "b83bbf6f4901dd8127cfb6c664a71d97d6674e59cf3b45a225f23b080af59abe",
+  "rows": [
+    "| TRI-109 | vinted | aim-marketplace.vinted.com | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |"
+  ],
+  "rows_written": 1,
+  "run_id": "47838256349",
+  "seal_sha256": "e304f256f629c8b2dd6c5b7cd7e7c570df93ea72857c17275e26121c24256e8c",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 106 candidate hosts against scope.md",
+    "queue: 1 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "claims: 0 lane claim(s) copied into submissions/_QUEUE.md as ready",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-07T14:15:34Z"
+}

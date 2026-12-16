@@ -1,0 +1,7 @@
+# Programmes that hold an ATTACK-PLAN.md and owe a recon run page, counted as debt rather than as a red.
+#
+# Seeded 2026-12-09, the day the rule was written (the owner's ruling, relayed at 19:04): a target with no recon
+# record should not read as ready for a hunt path. One line each: the slug, then what it holds today. A line comes
+# out when the first dated run page lands at programmes/<slug>/recon/<date>-<source>.md, and target-recon.py reds a
+# line whose programme no longer holds a plan, so the file cannot quietly become a place to hide a target.
+

@@ -1,0 +1,21 @@
+{
+ "schema": "zt-agent-wake-exempt/1",
+ "what": "Agents that carry no wake on purpose, each with the reason. An agent doing live work carries a wake; one that is finished or one-shot is deleted from the scheduler rather than left standing. This file is the only way to keep an agent with no wake, and the reason is printed by `scripts/agents.py --check` so the exemption is a decision on the record.",
+ "his instruction": "2026-12-12, relayed at 08:03 EET: an agent without a wake is work that only moves when someone happens to touch it, which is the thing to stop. Agents that are genuinely done or one-shot get deleted, not left standing.",
+ "written_by": "the lane that owns the tables; entries are added only when the reason is known, never to make the check green",
+ "agents": [
+  {
+   "agent_id": "agent-01M869HD23HZ0C65SSFWXK74QP",
+   "name": "Agent mail notification manager",
+   "reason": "platform-owned, not ours to schedule",
+   "his instruction": "2026-12-12 08:40 EET: platform-owned agents are not ours to schedule. That is a real exemption with a reason, not a green-wash."
+  },
+  {
+   "agent_id": "agent-01M869HD9DE5PSRG01R2WB14SJ",
+   "name": "Instinct-to-Instinct",
+   "reason": "platform-owned, not ours to schedule",
+   "his instruction": "2026-12-12 08:40 EET: platform-owned agents are not ours to schedule. That is a real exemption with a reason, not a green-wash."
+  }
+ ],
+ "pruned": "2026-12-12 09:48 EET: removed nothing, which is no longer in the scheduler's roster. An exemption for an agent that does not exist would silently cover a later agent that took the same name."
+}

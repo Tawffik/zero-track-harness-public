@@ -1,0 +1,19 @@
+{
+  "finished": "2026-12-06T22:39:49Z",
+  "hosts_read": 1,
+  "mode": "fixture",
+  "prev_sha256": "",
+  "queue_sha256": "7db0ab4d3e8f54b4da6946a0beb56a4581af52326cb16220035b4c86b40a2b61",
+  "rows": [
+    "| TRI-001 | loop-fixture | fixture.loop.invalid | not written | not written: the fetch reads no content | no - not measured | no - not measured | gated - unpark on: class, bar and attacker win written by a lane |  |"
+  ],
+  "rows_written": 1,
+  "run_id": "47711441590",
+  "seal_sha256": "c1ab2cf7e8ad1d48fe6aa087224476d3720a5c8f994875abe30a516a584f6da8",
+  "stages": [
+    "intake: fixture finding (no target touched)",
+    "join: 1 candidate hosts against scope.md",
+    "queue: 1 gated rows written to submissions/_QUEUE-TRIAGE.md"
+  ],
+  "started": "2026-12-06T22:39:49Z"
+}

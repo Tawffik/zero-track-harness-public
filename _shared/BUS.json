@@ -1,0 +1,39 @@
+{
+ "schema": "zt-bus/1",
+ "rule": "Every cross-lane handoff is an edge in this table. An edge is machine when the consumer's own code opens the producer's file - the scan in scripts/lane-bus.py --check proves it, so no row can claim a connection that only exists because a person typed something. An edge is human when no code reads the file, and the row says in one line why it cannot be a file yet. Converting a human edge means writing the consumer's read, not sending a message.",
+ "asked_on": "2026-12-13",
+ "his_word": null,
+ "edges": [
+  {
+   "id": "E01",
+   "from_lane": "L09 radar (the entry gate)",
+   "writes": "radar/TARGET-GATE.json",
+   "to_lane": "L02 bounty-plan-and-depth (the chooser)",
+   "producer": "",
+   "reader": "scripts/target-replace.py",
+   "mode": "machine",
+   "converted_on": "2026-12-13",
+   "note": "the record is written by hand and read by code: --next refuses to name a target the gate has not passed, and prints why it passed each row over"
+  },
+  {
+   "id": "E02",
+   "from_lane": "L09 radar (the entry gate)",
+   "writes": "_shared/bus/gate.verdict.json",
+   "to_lane": "L02 bounty-plan-and-depth",
+   "producer": "scripts/lane-bus.py",
+   "reader": "scripts/lane-bus.py",
+   "mode": "machine",
+   "converted_on": "2026-12-13",
+   "note": "the wire: the producer publishes an envelope, the consumer reads the sequence and writes its decision as an artefact"
+  },
+  {"id": "E03", "from_lane": "scripts/timeline-append.py", "writes": "_shared/TIMELINE.md", "to_lane": "scripts/timeline-path.py", "producer": "scripts/timeline-append.py", "reader": "scripts/timeline-path.py", "mode": "machine"},
+  {"id": "E04", "from_lane": "scripts/registry-counts.py", "writes": "_shared/LANE-REGISTRY.md", "to_lane": "scripts/agents.py", "producer": "scripts/registry-counts.py", "reader": "scripts/agents.py", "mode": "machine"},
+  {"id": "E05", "from_lane": "scripts/programme-record.py", "writes": "submissions/LEDGER.md", "to_lane": "scripts/ledger-count.py", "producer": "scripts/programme-record.py", "reader": "scripts/ledger-count.py", "mode": "machine"},
+  {"id": "E06", "from_lane": "scripts/gate-loop.py", "writes": "_shared/GATE-STATE.json", "to_lane": "scripts/push.py", "producer": "scripts/gate-loop.py", "reader": "scripts/push.py", "mode": "machine"},
+  {"id": "E07", "from_lane": "scripts/report-rule.py", "writes": "_shared/LANE-BRIEF.md", "to_lane": "scripts/read-paths.py", "producer": "scripts/report-rule.py", "reader": "scripts/read-paths.py", "mode": "machine"},
+  {"id": "E08", "from_lane": "scripts/assign-loop.py", "writes": "_shared/AGENT-TASKS.md", "to_lane": "scripts/agent-table.py", "producer": "scripts/assign-loop.py", "reader": "scripts/agent-table.py", "mode": "machine"},
+  {"id": "H01", "from_lane": "scripts/lane-clock.py", "writes": "_shared/LANE-MINUTES.md", "to_lane": "the harness measure (MEASURES.md, zero-track-harness)", "mode": "human", "why_human": "the measure is a page in the other repository and no script there or here opens this file, so the number reaches it when a person reads it and types it"},
+  {"id": "H02", "from_lane": "scripts/state-source-gate.py", "writes": "_shared/ACCOUNTS.md", "to_lane": "any lane that would file", "mode": "human", "why_human": "the account side is his, not ours (his ruling 122470020), and no file in this tree can hold what a platform answered"},
+  {"id": "H03", "from_lane": "scripts/target-structure.py", "writes": "_shared/TARGET-STRUCTURE.md", "to_lane": "L06 chain-s6", "mode": "human", "why_human": "no script opens it: the structure reaches a hunt when a person pastes it into the lane, which is the handoff this table exists to remove"}
+ ]
+}

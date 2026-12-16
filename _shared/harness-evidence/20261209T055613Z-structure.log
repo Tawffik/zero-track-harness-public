@@ -1,0 +1,42 @@
+$ /usr/bin/python3 scripts/target-structure.py --repo . --all --write
+# exit 0 in 0.1s
+
+## stdout
+ably           3 of 6 parts - missing: js, services, attempts
+aiven          4 of 6 parts - missing: js, services
+ankr           2 of 6 parts - missing: endpoints, js, services, attempts
+aswatson       3 of 6 parts - missing: endpoints, services, attempts
+automattic     2 of 6 parts - missing: endpoints, js, services, attempts
+bitwarden      2 of 6 parts - missing: endpoints, js, services, attempts
+capital        3 of 6 parts - missing: js, services, attempts
+cloudinary     3 of 6 parts - missing: js, services, attempts
+doctolib       3 of 6 parts - missing: js, services, attempts
+gitlab         2 of 6 parts - missing: endpoints, js, services, attempts
+google-vrp     2 of 6 parts - missing: endpoints, js, services, attempts
+hookdeck       2 of 6 parts - missing: endpoints, js, services, attempts
+hubstaff       3 of 6 parts - missing: endpoints, js, services
+iciparisxl     2 of 6 parts - missing: endpoints, js, services, attempts
+intigriti      2 of 6 parts - missing: endpoints, js, services, attempts
+litellm        1 of 6 parts - missing: scope, endpoints, js, services, attempts
+make-com       2 of 6 parts - missing: endpoints, js, services, attempts
+marionnaud     2 of 6 parts - missing: endpoints, js, services, attempts
+mattermost     3 of 6 parts - missing: endpoints, js, services
+mcp-use        2 of 6 parts - missing: endpoints, js, services, attempts
+okx            2 of 6 parts - missing: endpoints, js, services, attempts
+perlego        3 of 6 parts - missing: endpoints, js, services
+playerauctions 0 of 6 parts - missing: scope, endpoints, js, flows, services, attempts
+rowi           3 of 6 parts - missing: js, services, attempts
+shopify        4 of 6 parts - missing: endpoints, js
+ssv            2 of 6 parts - missing: endpoints, js, services, attempts
+superdrug      6 of 6 parts
+temu           2 of 6 parts - missing: endpoints, js, services, attempts
+theperfumeshop 2 of 6 parts - missing: endpoints, js, services, attempts
+tiktok         2 of 6 parts - missing: endpoints, js, services, attempts
+vercel         2 of 6 parts - missing: endpoints, js, services, attempts
+vinted         2 of 6 parts - missing: endpoints, js, services, attempts
+volkis         2 of 6 parts - missing: endpoints, js, services, attempts
+wordpress-plugins 3 of 6 parts - missing: js, services, attempts
+target-structure: wrote _shared/TARGET-STRUCTURE.md
+
+## stderr
+

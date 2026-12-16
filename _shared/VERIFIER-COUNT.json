@@ -1,0 +1,8 @@
+{
+  "schema": "zt-verifier-count-pointer/1",
+  "moved_to": "gates/VERIFIER-COUNT.json",
+  "why": "One number, one file. This file used to carry a count of its own, a flag certifying the drawing, and the number of classes it had actually counted - in the same object, so it certified a figure it had not counted. The count now lives in gates/VERIFIER-COUNT.json, which carries the number, the module names and the commit it was counted at. This file carries no number on purpose: a pointer that repeats the number is the next stale copy.",
+  "replaced_on": "2026-12-15",
+  "replaced_by": "the count had two owners; gates/VERIFIER-COUNT.json is the one scripts/verifier-count.py writes (OUT = gates/VERIFIER-COUNT.json), so that is the survivor",
+  "read": "gates/VERIFIER-COUNT.json"
+}

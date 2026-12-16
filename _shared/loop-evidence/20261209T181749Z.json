@@ -1,0 +1,110 @@
+{
+  "already_queued": 587,
+  "cve_advisories": 60,
+  "cve_ledger": "_shared/CVE-LEDGER.md",
+  "cve_ledger_sha256": "91b8b83af3e3de2bc9401368a5ca56d1092f97335ffe8d807eaf35adeced77cf",
+  "finished": "2026-12-09T18:17:51Z",
+  "funnel": [
+    {
+      "hosts": 69,
+      "matched": 12,
+      "not_listed_in_scope": 56,
+      "out_of_scope": 0,
+      "platform": 1,
+      "programme": "aiven",
+      "scope_exact": 16,
+      "scope_wildcard": 0
+    },
+    {
+      "hosts": 165,
+      "matched": 4,
+      "not_listed_in_scope": 159,
+      "out_of_scope": 1,
+      "platform": 1,
+      "programme": "cloudinary",
+      "scope_exact": 7,
+      "scope_wildcard": 0
+    },
+    {
+      "hosts": 545,
+      "matched": 1,
+      "not_listed_in_scope": 544,
+      "out_of_scope": 0,
+      "platform": 0,
+      "programme": "gitlab",
+      "scope_exact": 2,
+      "scope_wildcard": 0
+    },
+    {
+      "hosts": 888,
+      "matched": 0,
+      "not_listed_in_scope": 886,
+      "out_of_scope": 1,
+      "platform": 1,
+      "programme": "mattermost",
+      "scope_exact": 1,
+      "scope_wildcard": 0
+    },
+    {
+      "hosts": 310,
+      "matched": 306,
+      "not_listed_in_scope": 4,
+      "out_of_scope": 0,
+      "platform": 0,
+      "programme": "shopify",
+      "scope_exact": 24,
+      "scope_wildcard": 7
+    },
+    {
+      "hosts": 89,
+      "matched": 85,
+      "not_listed_in_scope": 4,
+      "out_of_scope": 0,
+      "platform": 0,
+      "programme": "superdrug",
+      "scope_exact": 10,
+      "scope_wildcard": 2
+    },
+    {
+      "hosts": 179,
+      "matched": 173,
+      "not_listed_in_scope": 6,
+      "out_of_scope": 0,
+      "platform": 0,
+      "programme": "vercel",
+      "scope_exact": 7,
+      "scope_wildcard": 3
+    },
+    {
+      "hosts": 175,
+      "matched": 6,
+      "not_listed_in_scope": 168,
+      "out_of_scope": 0,
+      "platform": 1,
+      "programme": "vinted",
+      "scope_exact": 17,
+      "scope_wildcard": 1
+    }
+  ],
+  "hosts_fetched": 2420,
+  "hosts_read": 587,
+  "matched": 587,
+  "mode": "live",
+  "prev_sha256": "e304f256f629c8b2dd6c5b7cd7e7c570df93ea72857c17275e26121c24256e8c",
+  "queue_sha256": "6cca7e42dc4f0ddc49fdf03e020b22955fd5ee153b25ec6df1583d2cc8f1083a",
+  "rows": [],
+  "rows_written": 0,
+  "run_id": "20261209T181749Z",
+  "seal_sha256": "368055edc5b6f64c7bbc9f9470bfb523d34971473514445343afe1faf77d0076",
+  "stages": [
+    "intake: programmes/*/subdomains.txt + endpoints.txt",
+    "join: 587 of 2420 fetched hosts matched scope.md",
+    "join: mattermost contributed 0 of 888 fetched hosts (platform 1, out of scope 1, not named in scope.md 886)",
+    "dedupe: 587 of 587 matches were already in the queue, 0 new",
+    "queue: 0 gated rows written to submissions/_QUEUE-TRIAGE.md",
+    "claims: 0 lane claim(s) copied into submissions/_QUEUE.md as ready",
+    "cve: _shared/CVE-LEDGER.md read, 60 advisories"
+  ],
+  "started": "2026-12-09T18:17:51Z",
+  "truncated": 0
+}

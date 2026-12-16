@@ -1,0 +1,16 @@
+$ /usr/bin/python3 scripts/link_verdict.py --link report --output _shared/harness-verdicts/report.json -- python3 scripts/zt_evidence.py --repo .
+# exit 0 in 0.06s
+
+## stdout
+exempt: programmes/aiven/findings/valkey-migration-host-filter - gated - # GATED - was gated; the proof file exists now
+exempt: programmes/gitlab/findings/maven-virtual-registry - gated - GATED - no proof file.
+exempt: programmes/mattermost/findings/MM-1-webhook-url-from-public-playbook - submitted - # SUBMITTED - MM-1
+exempt: programmes/superdrug/findings/S04-loyalty-search - submitted - SUBMITTED 2026-12-06 - awaiting triage.
+exempt: programmes/superdrug/findings/healthera-session-outlives-signout - gated - GATED - SD-EX-16 excludes the class, and there is no machine-runnable proof file.
+exempt: programmes/wordpress-plugins/findings/spectra-blocks-search-posts-by-block - gated - GATED - no proof file.
+exempt: programmes/wordpress-plugins/findings/wc-vendors-vendor-role-order-write - gated - GATED - no proof file.
+zt-evidence/1  candidates backed 7  ready rows backed 0  refused 0
+link-verdict: report PASS exit=0 artifact=_shared/harness-verdicts/report.json
+
+## stderr
+

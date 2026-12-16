@@ -1,0 +1,268 @@
+{
+ "apex": "cloudinary.com",
+ "counts": {
+  "active_requests": 140,
+  "archived_urls_in_scope": 1,
+  "fuzz_targets": 96,
+  "hosts_admitted": 5,
+  "hosts_enumerated": 6125,
+  "hosts_refused": 6120,
+  "live_hosts": 5,
+  "params": 0,
+  "paths": 97,
+  "seeds": 5
+ },
+ "date": "2026-12-10",
+ "events": [
+  {
+   "hosts": 5888,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "subfinder"
+  },
+  {
+   "hosts": 0,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "crt"
+  },
+  {
+   "hosts": 297,
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "certspotter"
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "gau",
+   "urls": 0
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "cdx",
+   "urls": 8000
+  },
+  {
+   "kind": "passive",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "waybackurls",
+   "urls": 52
+  },
+  {
+   "kind": "active",
+   "rc": 0,
+   "requests": 5,
+   "seconds": 5.6,
+   "tool": "httpx"
+  },
+  {
+   "in_scope": 97,
+   "kind": "active",
+   "rc": 0,
+   "seconds": 0.0,
+   "tool": "katana",
+   "urls": 335
+  },
+  {
+   "bundle": "https://api.cloudinary.com/blog/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/bulk-image-resize/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/digital-asset-management/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/e-commerce-platform/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/front-end-development/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/image-effects/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/image-formats/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/guides/marketing-videos/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/javascripts/g/cloudinary_public.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/products/digital_asset_management/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/products/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/solutions/industries/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundle": "https://api.cloudinary.com/v1_1/provisioning/agents/gtm.js",
+   "kind": "active",
+   "tool": "jsminer",
+   "verdict": "not_a_bundle:html"
+  },
+  {
+   "bundles": 13,
+   "candidates": 13,
+   "findings": 0,
+   "kind": "active",
+   "tool": "jsminer"
+  }
+ ],
+ "gate": {
+  "admitted_seeds": [
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://cloudinary.com/console"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://api.cloudinary.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://res.cloudinary.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://mediaflows.cloudinary.com/"
+   },
+   {
+    "allowed": true,
+    "bound_by": "both",
+    "reason": "in_scope",
+    "url": "https://dimensions.cloudinary.com/"
+   }
+  ],
+  "authority": "bbci-measurement",
+  "authority_evidence": "legacy_label_copied_unverified",
+  "refused_hosts_sample": [
+   "253aapi.cloudinary.com",
+   "253acom.multicdn.cloudinary.com",
+   "253acom.san.cloudinary.com",
+   "253ares.cloudinary.com",
+   "253asan.cloudinary.com",
+   "253averkada.com.san.cloudinary.com",
+   "253awidget.cloudinary.com",
+   "2fa4.res.cloudinary.com",
+   "2fapi.cloudinary.com",
+   "2fbigoven-res.cloudinary.com",
+   "2fg5-assets-cld-res.cloudinary.com",
+   "2fklook-res.cloudinary.com",
+   "2fnordot-res.cloudinary.com",
+   "2fpga-tour-res.cloudinary.com",
+   "2fres.cloudinary.com",
+   "2frfathead-res.cloudinary.com",
+   "2fsupport.cloudinary.com",
+   "2fwww-megabad-com-res.cloudinary.com",
+   "3aapi.cloudinary.com",
+   "3acom.multicdn.cloudinary.com",
+   "3acom.san.cloudinary.com",
+   "3ares.cloudinary.com",
+   "3asan.cloudinary.com",
+   "3averkada.com.san.cloudinary.com",
+   "3awidget.cloudinary.com",
+   "3d-info-cf.dimensions.cloudinary.com",
+   "3d-info.dimensions.cloudinary.com",
+   "3d-scene-viewer.cloudinary.com",
+   "5-top.co.uk.multicdn.cloudinary.com",
+   "5rr-res.cloudinary.com",
+   "_cisco-uds._tcp.api.cloudinary.com",
+   "_cisco-uds._tcp.cloudinary.com",
+   "_cisco-uds._tcp.com.multicdn.cloudinary.com",
+   "_cisco-uds._tcp.com.san.cloudinary.com",
+   "_cisco-uds._tcp.res.cloudinary.com",
+   "_cisco-uds._tcp.san.cloudinary.com",
+   "_cisco-uds._tcp.widget.cloudinary.com",
+   "_cisco-uds.api.cloudinary.com",
+   "_cisco-uds.cloudinary.com",
+   "_cisco-uds.com.multicdn.cloudinary.com",
+   "_cisco-uds.com.san.cloudinary.com",
+   "_cisco-uds.res.cloudinary.com",
+   "_cisco-uds.san.cloudinary.com",
+   "_cisco-uds.widget.cloudinary.com",
+   "_collab-edge._tls.cloudinary.com",
+   "_collab-edge._tls.com.multicdn.cloudinary.com",
+   "_collab-edge._tls.com.san.cloudinary.com",
+   "_collab-edge._tls.res.cloudinary.com",
+   "_collab-edge._tls.san.cloudinary.com",
+   "_collab-edge._tls.widget.cloudinary.com"
+  ],
+  "refused_seeds": [],
+  "scope_md": "scope/cloudinary-scope.md",
+  "scope_read": "2026-12-07"
+ },
+ "programme": "cloudinary",
+ "sha256": {
+  "FUZZ-TARGETS.txt": "9053578314918d6d9b2ab9aa999c71d93a0667fbb975786264bd5ff14720aeed",
+  "PARAMS.txt": "63231c87189b7117d99ef86c1459b51e1492b0178c4a526f678e516d866a66e8",
+  "PATHS.tsv": "a5f2dd88d1c4345ace50d3aeb06aa7426690b56d27d203b02410debc1ccb6fcd",
+  "wordlist/PATHS.txt": "0adeb7a34b0fd35abcf4ad4d37c4c94b37606b2bbee44822be6b4ea30f4432fc"
+ },
+ "tools": {
+  "amass": "v5.1.3",
+  "dnsx": "1.3.1",
+  "gau": "2.2.4",
+  "httpx": "v1.13.0",
+  "katana": "v1.9.0",
+  "kr": "Error: unknown flag: --version",
+  "subfinder": "v2.17.0",
+  "waybackurls": "Usage of /home/sandbox/recon/bin/waybackurls:"
+ }
+}

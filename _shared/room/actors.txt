@@ -1,0 +1,16 @@
+# The lanes and agents a need may name. One per line; anything after # is a comment.
+# A need naming something not here is refused rather than written, so add the lane before you need it.
+landing
+submissions
+aiven
+_shared
+api
+eternal
+index
+projects
+capability
+lifecycle
+memory-lane
+state
+harness
+main

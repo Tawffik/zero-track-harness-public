@@ -1,0 +1,107 @@
+# The weekly encrypted snapshot, and the restore test that has to pass.
+#
+# Why this exists: GitHub is the source of truth and its history answers "it got deleted", but a history is only useful
+# if somebody holds a sealed copy of it that does not depend on GitHub being up or being right. This job seals the
+# tracked tree at the commit it ran on, encrypts it before it leaves the runner, and proves it can be opened again.
+#
+# What it deliberately does not do:
+#   - no credential in the repo and none in Actions. The recipient (public) half is committed in
+#     `_shared/snapshot-recipient.txt` and can only encrypt; the identity (private) half is in the owner's vault and
+#     with him.
+#   - no upload to Drive from CI. The archive lands as a run artifact; an agent lane pushes it to his Drive with the
+#     Drive integration, so a broken token cannot fail the build.
+#
+# The restore test is the point. The run generates an ephemeral age identity that exists only for this run, encrypts to
+# it as a second recipient, then decrypts the archive it just made and diffs the extracted tree against
+# `git archive HEAD` of the same commit. If the restore does not match, the job fails and the artifact is not kept.
+
+name: snapshot
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"      # Mondays, 04:00 UTC = 06:00 Cairo
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the estate
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the snapshot tool and the recipient are here
+        run: |
+          set -eu
+          for f in scripts/snapshot.py _shared/snapshot-recipient.txt; do
+            if [ ! -s "$f" ]; then
+              echo "::error::$f is missing or empty. Nothing would be sealed, so this run must not be green."
+              exit 1
+            fi
+          done
+          grep -q '^age1' _shared/snapshot-recipient.txt \
+            || { echo "::error::_shared/snapshot-recipient.txt holds no age recipient; an archive with no recipient is not a backup"; exit 1; }
+
+      - name: Install age
+        run: |
+          set -eu
+          if ! command -v age >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq age \
+              || { curl -sL -o /tmp/age.tgz https://github.com/FiloSottile/age/releases/download/v1.2.0/age-v1.2.0-linux-amd64.tar.gz && tar xzf /tmp/age.tgz -C /tmp && sudo install -m 0755 /tmp/age/age /usr/local/bin/age; }
+          fi
+          age --version
+
+      - name: Make a key for this run only
+        id: eph
+        run: |
+          set -eu
+          age-keygen -o "$RUNNER_TEMP/eph.key" 2>/dev/null
+          recipient="$(age-keygen -y "$RUNNER_TEMP/eph.key")"
+          echo "recipient=$recipient" >> "$GITHUB_OUTPUT"
+          echo "This run can open its own archive with a key that dies with the runner; the long-lived identity is the second recipient."
+
+      - name: Build and seal the archive
+        id: build
+        run: |
+          python3 scripts/snapshot.py build --repo . --out "$RUNNER_TEMP/out" \
+            --recipient-file _shared/snapshot-recipient.txt \
+            --recipient "${{ steps.eph.outputs.recipient }}"
+
+      - name: Restore it and diff against HEAD
+        run: |
+          python3 scripts/snapshot.py verify --repo . \
+            --archive "${{ steps.build.outputs.archive }}" \
+            --identity "$RUNNER_TEMP/eph.key" \
+            --expect-sha256 "${{ steps.build.outputs.sha256 }}"
+
+      - name: Upload the sealed archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-${{ steps.build.outputs.commit }}
+          path: ${{ steps.build.outputs.archive }}
+          retention-days: 90
+          if-no-files-found: error
+
+      - name: Record what was sealed
+        if: always()
+        run: |
+          {
+            echo "### snapshot"
+            echo ""
+            echo "| field | value |"
+            echo "| --- | --- |"
+            echo "| commit | \`${{ steps.build.outputs.commit }}\` |"
+            echo "| entries | ${{ steps.build.outputs.entries }} |"
+            echo "| plaintext sha256 | \`${{ steps.build.outputs.sha256 }}\` |"
+            echo "| recipients | the committed recipient, plus this run's ephemeral key |"
+            echo ""
+            echo "Restore by hand: \`age --decrypt --identity <identity> --output snap.tar.gz <archive>\`, then compare against \`git archive <commit>\`."
+          } >> "$GITHUB_STEP_SUMMARY"

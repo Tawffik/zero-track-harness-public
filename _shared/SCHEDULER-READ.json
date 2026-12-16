@@ -1,0 +1,370 @@
+{
+  "schema": "scheduler-read/1",
+  "read_at": "2026-12-15T11:28:35+02:00",
+  "read_by": "agent-01M80KM63GD47E9MXKG17X0HB3",
+  "read_command": "tools tasks list --json",
+  "scope": "All task agents visible from the main agent of this Instinct. The main agent is not a task agent and does not appear as a row; it is the reader. Every row below was returned by the scheduler in this same call. No agent under another Instinct or another parent is visible from this seat, so absence from this file means absent from this estate, not absent from the platform.",
+  "agent_count": 28,
+  "agents": [
+    {
+      "agent_id": "agent-01M869HCGFD8CDN8ZFG0TVRXVV",
+      "name": "Proactive value creation",
+      "model_mode": "smart",
+      "platform_owned": true,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-15T16:47:35Z",
+      "wake_summaries": [
+        "recurring every 480 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 6:47:35 PM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 0
+    },
+    {
+      "agent_id": "agent-01M869HD23HZ0C65SSFWXK74QP",
+      "name": "Agent mail notification manager",
+      "model_mode": "smart",
+      "platform_owned": true,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 0
+    },
+    {
+      "agent_id": "agent-01M869HD9DE5PSRG01R2WB14SJ",
+      "name": "Instinct-to-Instinct",
+      "model_mode": "smart",
+      "platform_owned": true,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 0
+    },
+    {
+      "agent_id": "agent-01M9PE35CM614P7H8CQCNM6X73",
+      "name": "Web series production Ep0-1",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 3
+    },
+    {
+      "agent_id": "agent-01M9PQCHKBF7AX4DGBSVSB1MNP",
+      "name": "Re-cut Ep 7-9",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 4
+    },
+    {
+      "agent_id": "agent-01M9QA553ECEE4BGEH3P3ZMQJN",
+      "name": "Series lane C: Ep5",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 2
+    },
+    {
+      "agent_id": "agent-01M9QSQBZG0NCHPHBGHHB843F9",
+      "name": "Mechanism episodes s1 s2 s3 s7 s8 s14",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9RDAKFNE70XK8Y5S49E3PPK",
+      "name": "Lane operations: register, month plan, monitor",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-15T12:11:16Z",
+      "wake_summaries": [
+        "recurring every 240 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 2:11:16 PM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9RDNJ8XAVK4FAG4WVK22S0F",
+      "name": "BugBountyCI end-to-end",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 4
+    },
+    {
+      "agent_id": "agent-01M9RDNQMDJAWCAZ17Q959SKP5",
+      "name": "Zero Track on one target",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 3
+    },
+    {
+      "agent_id": "agent-01M9RG3HT57S0Q1HGQKS34SWYB",
+      "name": "Zoho: the four open submissions, chased",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9RTT1RMHFJ7B9MGKCS0XHFF",
+      "name": "Production metrics: continuous",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 2,
+      "next_fire_at": "2026-12-15T09:46:55Z",
+      "wake_summaries": [
+        "recurring every 60 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 11:46:55 AM EET)",
+        "recurring every 240 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 1:59:11 PM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9TBRADF6Y931WWGRDZHX9PE",
+      "name": "gate: rows carry their line ids",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9TTRFVYD54JFM82RFKJPHHB",
+      "name": "lesson criterion calibration",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-15T17:49:12Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9VWJS6C498W5BH8PJ0Q2N93",
+      "name": "Series lane E: Ep2 Ep3 Ep10 (continued)",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-15T09:50:56Z",
+      "wake_summaries": [
+        "recurring every 45 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 11:50:56 AM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9W2G1G87JZZS7FV6D7ETF63",
+      "name": "Lane: Zoho four submissions",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 2,
+      "next_fire_at": "2026-12-15T15:07:41Z",
+      "wake_summaries": [
+        "recurring every 360 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 5:07:41 PM EET)",
+        "one-shot \"at(2026-12-18T07:00:00)\" in Africa/Cairo (next Friday, December 18, 2026, 7:00:00 AM EET), threshold 90 min"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 2
+    },
+    {
+      "agent_id": "agent-01M9W2G3S9TA0AD2B795JZBC05",
+      "name": "Lane: Perlego two reports",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 3,
+      "next_fire_at": "2026-12-15T13:56:29Z",
+      "wake_summaries": [
+        "recurring every 720 minutes, platform-chosen fire times (next Tuesday, December 15, 2026, 3:56:29 PM EET)",
+        "one-shot \"at(2026-12-18T09:00:00)\" in Africa/Cairo (next Friday, December 18, 2026, 9:00:00 AM EET), threshold 120 min",
+        "one-shot \"at(2027-01-01T10:00:00)\" in Africa/Cairo (next Friday, January 1, 2027, 10:00:00 AM EET), threshold 240 min"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 2
+    },
+    {
+      "agent_id": "agent-01M9W75PXG2YMZ1F41W5FCMZN0",
+      "name": "Free heavy-model pool for ARTEX",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9W9YBNA0KQHAN8QTGBZHP5W",
+      "name": "Hookdeck account ready before 17:00",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T07:33:47Z",
+      "wake_count": 1,
+      "next_fire_at": "2026-12-15T15:00:00Z",
+      "wake_summaries": [
+        "one-shot \"at(2026-12-15T17:00:00)\" in Africa/Cairo (next Tuesday, December 15, 2026, 5:00:00 PM EET), threshold 10 min"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WAYF45WC9MBT10WF9XJA8R",
+      "name": "HackerOne: the real result ledger",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T07:51:19Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 3
+    },
+    {
+      "agent_id": "agent-01M9WDGFVX3X4S9YGQNSFGE25D",
+      "name": "Gate 1.2.5: four defects in the instrument",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T08:36:07Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WE0HR9VZ6Q2TMW91D3NJ4B",
+      "name": "Land the finished work: merge what is safe, list what needs him",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T08:44:53Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WF3KQP71WKV98DSAPK28F0",
+      "name": "ZT and BugBountyCI: do they overlap",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T09:04:02Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WF8FEGA8HZZQTFM0PFK64G",
+      "name": "Entry files lane (long-lived)",
+      "model_mode": "fast",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-17T19:18:16Z",
+      "wake_summaries": [
+        "recurring every 10080 minutes, platform-chosen fire times (next Thursday, December 17, 2026, 9:18:16 PM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WF8M6G70XRRCATMV46A8KV",
+      "name": "Cloudinary + Aiven plan lane (long-lived)",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-16T01:56:45Z",
+      "wake_summaries": [
+        "recurring every 1440 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 3:56:45 AM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WF8NAHVG32C3MM3SZRS5CA",
+      "name": "Standoff target pick lane (long-lived)",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": null,
+      "wake_count": 1,
+      "next_fire_at": "2026-12-16T03:26:41Z",
+      "wake_summaries": [
+        "recurring every 1440 minutes, platform-chosen fire times (next Wednesday, December 16, 2026, 5:26:41 AM EET)"
+      ],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    },
+    {
+      "agent_id": "agent-01M9WG7EKS254T9DRKN265B6SA",
+      "name": "AI chatbot coverage in the methodology and harness",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T09:23:37Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 2
+    },
+    {
+      "agent_id": "agent-01M9WGBJHSJ1CTYTHTPK2WM9TF",
+      "name": "public writeups: target chatbot as instrument",
+      "model_mode": "smart",
+      "platform_owned": false,
+      "expires_at": "2026-12-16T09:25:52Z",
+      "wake_count": 0,
+      "next_fire_at": null,
+      "wake_summaries": [],
+      "subscription_count": 0,
+      "linked_todo_count": 1
+    }
+  ]
+}
