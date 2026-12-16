@@ -87,7 +87,10 @@ jobs:
             # than finishing quietly with the record only in the runner's disk.
             pushed=0
             for attempt in 1 2 3 4 5; do
-              if git pull --rebase -q origin main && git push -q origin HEAD:main; then pushed=1; break; fi
+              # --autostash: the run itself leaves the tree dirty (generated files the loop rewrites), and a
+              # plain --rebase refuses to start on unstaged changes, so five retries burned on a rebase that
+              # could never begin. The stash puts the run's own work back after the rebase.
+              if git pull --rebase --autostash -q origin main && git push -q origin HEAD:main; then pushed=1; break; fi
               echo "push attempt $attempt failed; retrying"; sleep 5
             done
             if [ "$pushed" -ne 1 ]; then
