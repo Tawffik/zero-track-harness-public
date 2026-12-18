@@ -10,6 +10,12 @@
 # never as a count.
 name: loop
 
+# The daily cron was removed on 18 December 2026, not fixed, because it had run three times and failed three
+# times: every scheduled run stopped at the assignment step with "the queue and the lane table disagree, or the
+# assignment could not run", and the fetch step that made this a loop is disabled above for scope reasons. A
+# cron that fails every night is a claim that the estate runs itself; until the queue and the lane table agree
+# and the fetch step can be restored as one scoped run per programme, this runs only when someone dispatches it.
+
 on:
   workflow_dispatch:
     inputs:
@@ -17,8 +23,6 @@ on:
         description: "true runs the built-in fixture instead of the fetched data"
         required: false
         default: "false"
-  schedule:
-    - cron: "37 3 * * *"
 
 permissions:
   contents: write
